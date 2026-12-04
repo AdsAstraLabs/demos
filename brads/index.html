@@ -67,7 +67,7 @@ nav.main a:hover{opacity:1;color:var(--lime)}
 .boom .s1::after{display:none}
 .boom .decal{position:absolute;left:8px;top:50%;transform:translateY(-50%);display:flex;align-items:center;gap:4px;font:800 7px/1 Lexend;letter-spacing:.04em;color:#101410;white-space:nowrap}
 .boom .decal svg{width:8px;height:8px}
-.boom .head{position:absolute;right:-50px;top:-9px;width:54px;height:50px}
+.boom .head{position:absolute;right:-70px;top:-13px;width:72px;height:52px}
 /* hero */
 .hero{min-height:100svh;display:grid;align-items:end;padding:0;color:#fff;overflow:hidden;isolation:isolate}
 .hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
@@ -334,6 +334,28 @@ footer ul{list-style:none;display:grid;gap:.4rem}
 @media (max-width:640px){.hero-in{padding-top:124px}.gbig{flex:1 1 100%;justify-content:center}.hero p.sub{font-size:1rem}}
 
 .aw .medal{width:46px;height:56px;flex:none;filter:drop-shadow(0 4px 8px rgba(0,0,0,.4))}
+
+/* round 5: audit fixes */
+.proof img{height:78px}
+.proof-l{font-size:.95rem;color:var(--ink)}
+.reel figcaption{font-size:.84rem}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;grid-auto-flow:dense;gap:.9rem;columns:auto}
+.gal figure{margin:0;height:100%}
+.gal img{height:100%;object-fit:cover}
+.gal .t{grid-row:span 2}.gal .w{grid-column:span 2}
+.film{height:165vh}
+.q-grid>*{min-width:0}
+form.q label{min-width:0}
+form.q input,form.q select,form.q textarea{width:100%;min-width:0}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+@media (max-width:640px){
+ .proof img{height:56px}
+ .gal{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:.6rem}
+ .gal figure:nth-child(n+7){display:none}
+ .stat .rings{opacity:.2}
+ .f-grid{grid-template-columns:1fr 1fr}.f-grid>div:first-child{grid-column:1/-1}
+ .film{height:140vh}
+}
 </style>
 </head>
 <body>
@@ -376,17 +398,31 @@ footer ul{list-style:none;display:grid;gap:.4rem}
   </g></svg>
   <div class="arm" id="arm">
    <div class="sec s1"><span class="decal"><svg viewBox="0 0 6 8"><path d="M3 .3c-1.4 0-2.4 1-2.4 2.2 0 .7.4 1.3 1 1.7-.4.3-.6.7-.6 1.2 0 .9.8 1.5 1.8 1.5h.1V8h.6V6.9h.1c1 0 1.8-.6 1.8-1.5 0-.5-.2-.9-.6-1.2.6-.4 1-1 1-1.7C5.4 1.3 4.4.3 3 .3z" fill="#101410"/></svg>BRAD'S TREE SERVICE · bradstreeservice.ca</span></div><div class="sec s2"></div><div class="sec s3"></div>
-   <svg class="head" viewBox="0 0 54 50">
-    <rect x="31" y="1.5" width="11" height="44" rx="1" fill="#8b6a49"/><path d="M33 4v39M36.5 3v41M40 4v38" stroke="#6e5238" stroke-width=".7"/>
-    <ellipse cx="36.5" cy="2" rx="5.5" ry="1.6" fill="#e7c48f"/><ellipse cx="36.5" cy="45.5" rx="5.5" ry="1.8" fill="#ecc993"/><ellipse cx="36.5" cy="45.5" rx="2.6" ry=".8" fill="none" stroke="#c99a5c" stroke-width=".5"/>
-    <rect x="0" y="11" width="6" height="7" rx="1" fill="#5fae24"/><path d="M3 11c1-4 6-4 7 0M4 18c1 3 5 3 6 0" fill="none" stroke="#1b1d1b" stroke-width=".9"/>
-    <rect x="5" y="9" width="7" height="11" rx="1.2" fill="#2b302c"/><rect x="6.5" y="11" width="4" height="1.2" fill="#555b56"/>
-    <rect x="11.5" y="6" width="15" height="17" rx="1.6" fill="#f26a1b"/><rect x="11.5" y="6" width="15" height="2.2" rx="1" fill="#ff8a45"/><rect x="11.5" y="20.5" width="15" height="2.5" fill="#d9531a"/>
-    <text x="12.8" y="15.6" font-family="Lexend" font-weight="800" font-size="3.6" fill="#141414">CS750</text><text x="13.2" y="19" font-family="Lexend" font-weight="600" font-size="2.2" fill="#141414">smart</text>
-    <path d="M26 8.5h10c5.5 0 8.5 1.6 8.5 4.4 0 1.9-1.4 3-3.4 3h-2.2c1-.9 1.1-2.6-1-3.2-1.2-.4-2.5-.5-3.9-.5H26z" fill="#f26a1b"/><path d="M26 8.5h10c5.5 0 8.5 1.6 8.5 4.4" fill="none" stroke="#ff8a45" stroke-width=".7"/>
-    <path d="M26 24h10c5.5 0 8.5 1.6 8.5 4.4 0 1.9-1.4 3-3.4 3h-2.2c1-.9 1.1-2.6-1-3.2-1.2-.4-2.5-.5-3.9-.5H26z" fill="#f26a1b"/><path d="M26 24h10c5.5 0 8.5 1.6 8.5 4.4" fill="none" stroke="#ff8a45" stroke-width=".7"/>
-    <rect x="17" y="23" width="10.5" height="8" rx="1.2" fill="#e25f17"/><rect x="18" y="25" width="5" height="1" fill="#b84a12"/>
-    <path d="M27 32.6h15" stroke="#cfd5d1" stroke-width="1.6" stroke-linecap="round"/><path d="M28 32.6h13" stroke="#7c837e" stroke-width=".5" stroke-dasharray="1 .8"/>
+   <svg class="head" viewBox="0 0 72 52">
+    <defs>
+     <linearGradient id="csO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a45"/><stop offset=".25" stop-color="#f46a1c"/><stop offset="1" stop-color="#d4530f"/></linearGradient>
+     <linearGradient id="csB" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6f4f33"/><stop offset=".45" stop-color="#9a7550"/><stop offset="1" stop-color="#5e432b"/></linearGradient>
+    </defs>
+    <rect x="55.5" y="3" width="9" height="44" fill="url(#csB)"/><path d="M57.5 6v38M60 4v41M62.6 6v37" stroke="#4d3722" stroke-width=".6" opacity=".8"/>
+    <ellipse cx="60" cy="3" rx="4.5" ry="1.4" fill="#ecc993"/><ellipse cx="60" cy="47" rx="4.5" ry="1.5" fill="#e9c48d"/><ellipse cx="60" cy="47" rx="2.1" ry=".7" fill="none" stroke="#c49152" stroke-width=".5"/>
+    <path d="M55.5 30.6h9" stroke="#f4dcb3" stroke-width=".9"/>
+    <rect x="0" y="12" width="5.5" height="13" rx=".8" fill="#5fae24"/><rect x="0" y="12" width="5.5" height="2" fill="#8ad64a"/>
+    <rect x="5" y="10" width="6.5" height="17" rx="1" fill="#1e2220"/><rect x="6" y="13" width="4.5" height="1.2" fill="#4a504c"/><rect x="6" y="21" width="4.5" height="1.2" fill="#4a504c"/>
+    <path d="M7 10.5C6.5 4 14 2.5 17 7.5M9 10C9 6 13.5 5.5 15 8" fill="none" stroke="#121412" stroke-width="1.4" stroke-linecap="round"/>
+    <rect x="11.5" y="5.5" width="14" height="23.5" rx="1.2" fill="url(#csO)"/><rect x="11.5" y="5.5" width="14" height="1.6" rx=".8" fill="#ffa066"/><rect x="11.5" y="27.2" width="14" height="1.8" fill="#b8480c"/>
+    <rect x="13" y="8" width="3.2" height="2" rx=".3" fill="#f6d40c"/>
+    <text transform="translate(21.6 9.2) rotate(90)" font-family="Lexend" font-weight="800" font-size="4.3" fill="#141414">CS750</text>
+    <text transform="translate(17.4 11) rotate(90)" font-family="Lexend" font-weight="600" font-size="2.4" fill="#141414">smart</text>
+    <rect x="25.3" y="8" width="7.5" height="19" fill="#e45c14"/><rect x="25.3" y="8" width="7.5" height="1.2" fill="#ff8a45"/><path d="M27.3 22.6h3.4l-1.7-3z" fill="#f6d40c" stroke="#141414" stroke-width=".3"/>
+    <path d="M27 9 30 3.5l8.5 1.3L39.5 9z" fill="#e8571a"/><path d="M30 3.5l8.5 1.3" stroke="#ff9a5a" stroke-width=".6"/><circle cx="32.5" cy="6.5" r=".9" fill="#5a2306"/><circle cx="36" cy="7" r=".9" fill="#5a2306"/>
+    <path fill="#f46a1c" fill-rule="evenodd" d="M32.5 9.2H56c6.6 0 9.6 2.4 9.6 6.4 0 3.6-2.6 5.6-6.4 6l-.9-2.8c2.2-.3 3.6-1.4 3.6-3.2 0-2-1.8-3.1-5.9-3.1h-.4V19H32.5zM36.5 11.6c-1.1 0-1.7.7-1.7 1.6v1.9c0 .9.6 1.6 1.7 1.6h12.6c1.4 0 2.1-.8 2.1-2.5s-.7-2.6-2.1-2.6z"/>
+    <path d="M32.5 9.2H56c6.6 0 9.6 2.4 9.6 6.4" fill="none" stroke="#ffa066" stroke-width=".7"/><path d="M32.5 19h19.6" stroke="#b8480c" stroke-width=".8"/>
+    <text x="39" y="18.4" font-family="Lexend" font-weight="800" font-size="2.2" fill="#141414">CS750</text>
+    <rect x="29.5" y="19.5" width="22" height="11.5" rx="1.2" fill="url(#csO)"/><rect x="29.5" y="19.5" width="22" height="1.2" fill="#ff9a5a"/><rect x="29.5" y="29.4" width="22" height="1.6" fill="#a8420a"/>
+    <text x="31" y="23.4" font-family="Lexend" font-weight="800" font-size="2.3" fill="#141414">WESTTECH</text>
+    <rect x="31.2" y="25" width="5.4" height="3" rx=".6" fill="#3d1a05"/><circle cx="40" cy="26.6" r="1.1" fill="#3d1a05"/><circle cx="43" cy="26.6" r="1.1" fill="#3d1a05"/><circle cx="46" cy="26.6" r="1.1" fill="#3d1a05"/>
+    <path d="M16.5 28.5C19 34 27 34 30.5 28.5" fill="none" stroke="#121412" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M51 30.6h14.4" stroke="#d6dbd8" stroke-width="1.5" stroke-linecap="round"/><path d="M52 30.6h11" stroke="#6f7672" stroke-width=".45" stroke-dasharray=".9 .7"/>
    </svg>
   </div>
  </div>
@@ -394,12 +430,12 @@ footer ul{list-style:none;display:grid;gap:.4rem}
 
 <main>
 <section class="hero" id="top">
- <img class="poster" src="media/hero-poster.jpg" alt="Brad's Tree Service arborist cutting a limb with a chainsaw in Barrie" width="1280" height="720">
+ <img class="poster" fetchpriority="high" src="media/hero-poster.jpg" alt="Brad's Tree Service arborist cutting a limb with a chainsaw in Barrie" width="1280" height="720">
  <video id="heroVid" muted loop playsinline preload="none" poster="media/hero-poster.jpg" aria-hidden="true"><source src="media/hero.mp4" type="video/mp4"></video>
  <div class="wrap hero-in">
   <span class="kick">ISA Certified Arborists · Family-run since 2017</span>
   <h1>Barrie's crew for the <em>tough</em> trees.</h1>
-  <p class="sub">Dangerous and difficult removals over houses, pools, garages and power lines, plus pruning, stump grinding and 24/7 storm response across Simcoe County. No tree is too tall, no task too small.</p>
+  <p class="sub">Dangerous removals over houses, pools and power lines, plus pruning, stumps and 24/7 storm response across Simcoe County.</p>
   <div class="cta-row">
    <a class="btn btn-call" href="tel:+17056072684"><svg><use href="#i-phone"/></svg>Call (705) 607-2684</a>
    <a class="btn btn-quote" href="#quote"><svg><use href="#i-clip"/></svg>Get a free estimate</a>
@@ -412,14 +448,13 @@ footer ul{list-style:none;display:grid;gap:.4rem}
    <div class="hb"><div><b>Top 3</b><small>In Barrie since 2017</small></div></div>
   </div>
  </div>
-  <a class="cue" href="#services" aria-label="Scroll down"><span></span></a>
 </section>
 <div class="hivis" aria-hidden="true"></div>
 <div class="proof"><div class="wrap proof-in">
  <span class="proof-l">Certified, insured and award-winning</span>
- <img src="img/isa-logo-800.webp" alt="ISA Certified Arborist" loading="lazy" width="800" height="1229">
- <img src="img/badge-3br-2024.webp" alt="Three Best Rated Best Business of 2024, Barrie" loading="lazy" width="400" height="357">
- <img src="img/ig-rc-2020-800.webp" alt="Barrie Advance Readers' Choice 2020 winner" loading="lazy" width="800" height="600">
+ <img src="img/isa-logo-800.webp" alt="ISA Certified Arborist" loading="lazy" decoding="async" width="800" height="1229">
+ <img src="img/badge-3br-2024.webp" alt="Three Best Rated Best Business of 2024, Barrie" loading="lazy" decoding="async" width="400" height="357">
+ <img src="img/ig-rc-2020-800.webp" alt="Barrie Advance Readers' Choice 2020 winner" loading="lazy" decoding="async" width="800" height="600">
  <a class="proof-g" href="https://maps.google.com/?cid=12201210754367564112" rel="noopener"><svg class="g" viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg><b>4.9</b><span class="st">★★★★★</span><small>811 Google reviews</small></a>
 </div></div>
 
@@ -427,26 +462,26 @@ footer ul{list-style:none;display:grid;gap:.4rem}
  <div class="wrap">
   <div class="sv-head rv">
    <div><span class="kick">What we do</span><h2 style="margin-top:.8rem">Every tree job, start to clean-up.</h2></div>
-   <p class="lede">Free on-site estimates, because every tree and yard is different. We come out, look at it with you, and give you a straight price.</p>
+   <p class="lede">Free on-site estimates and a straight price, every time.</p>
   </div>
   <div class="sv-grid">
-   <article class="sv rv"><figure><img src="img/climber-sky-800.webp" srcset="img/climber-sky-800.webp 800w,img/climber-sky-1600.webp 1600w" sizes="(max-width:640px) 100vw,400px" alt="Brad's Tree Service climber rigging a limb against the sky" loading="lazy" width="800" height="450"><span class="tag hot">Most called for</span></figure>
-    <div class="sv-b"><h3>Dangerous tree removal</h3><p>Leaners over the house, trees by power lines, tight backyards, over pools and garages. Rigged and lowered piece by piece with no damage to your property.</p>
+   <article class="sv rv"><figure><img src="img/climber-sky-800.webp" srcset="img/climber-sky-800.webp 800w,img/climber-sky-1600.webp 1600w" sizes="(max-width:640px) 100vw,400px" alt="Brad's Tree Service climber rigging a limb against the sky" loading="lazy" decoding="async" width="800" height="450"><span class="tag hot">Most called for</span></figure>
+    <div class="sv-b"><h3>Dangerous tree removal</h3><p>Leaners over houses, pools and power lines, lowered piece by piece.</p>
      <a class="more" href="#quote">Free estimate <span aria-hidden="true">&rarr;</span></a></div></article>
-   <article class="sv rv"><figure><img src="img/climber-mitch-800.webp" alt="Arborist pruning a mature tree in Barrie" loading="lazy" width="800" height="533"><span class="tag">ISA Standards</span></figure>
-    <div class="sv-b"><h3>Pruning &amp; hedge trimming</h3><p>Dead and overgrown limbs out, structure in. Pruned to ISA standards to keep your trees healthy and help prevent insects, decay and disease.</p>
+   <article class="sv rv"><figure><img src="img/climber-mitch-800.webp" alt="Arborist pruning a mature tree in Barrie" loading="lazy" decoding="async" width="800" height="533"><span class="tag">ISA Standards</span></figure>
+    <div class="sv-b"><h3>Pruning &amp; hedge trimming</h3><p>Pruned to ISA standards for healthier, safer trees.</p>
      <a class="more" href="#quote">Free estimate <span aria-hidden="true">&rarr;</span></a></div></article>
-   <article class="sv rv"><figure><img src="img/stump-before-after-800.webp" alt="Stump before and after grinding below grade" loading="lazy" width="786" height="386"><span class="tag">Before / after</span></figure>
-    <div class="sv-b"><h3>Stump grinding</h3><p>Ground below grade so you can lay sod or seed. The stump is never pulled, so the ground around it stays intact.</p>
+   <article class="sv rv"><figure><img src="img/stump-cleanup-800.webp" alt="Crew raking stump grindings for a clean finish" loading="lazy" decoding="async" width="800" height="450"><span class="tag">Clean finish</span></figure>
+    <div class="sv-b"><h3>Stump grinding</h3><p>Ground below grade, ready for sod or seed.</p>
      <a class="more" href="#quote">Free estimate <span aria-hidden="true">&rarr;</span></a></div></article>
-   <article class="sv rv"><figure><img src="img/ig-crane-800.webp" alt="Crane lifting a storm-damaged tree off a house after the ice storm" loading="lazy" width="800" height="1000" style="object-position:center 30%"><span class="tag hot">24 / 7</span></figure>
-    <div class="sv-b"><h3>Emergency &amp; storm work</h3><p>Trees on roofs, cars and driveways after wind and ice. We answer around the clock and take the most dangerous calls first.</p>
+   <article class="sv rv"><figure><img src="img/ig-crane-800.webp" alt="Crane lifting a storm-damaged tree off a house after the ice storm" loading="lazy" decoding="async" width="800" height="1000" style="object-position:center 30%"><span class="tag hot">24 / 7</span></figure>
+    <div class="sv-b"><h3>Emergency &amp; storm work</h3><p>Tree on the roof or driveway? We answer around the clock.</p>
      <a class="more" href="#quote">Send photos <span aria-hidden="true">&rarr;</span></a></div></article>
-   <article class="sv rv"><figure><img src="img/chipper-green-800.webp" alt="Brad's commercial brush chipper on a job site" loading="lazy" width="800" height="600"><span class="tag">Clean finish</span></figure>
-    <div class="sv-b"><h3>Wood &amp; brush chipping</h3><p>Commercial chippers on every crew, so brush and wood leave with us and your yard is left raked and clean.</p>
+   <article class="sv rv"><figure><img src="img/chipper-green-800.webp" alt="Brad's commercial brush chipper on a job site" loading="lazy" decoding="async" width="800" height="600"><span class="tag">Chipped on site</span></figure>
+    <div class="sv-b"><h3>Wood &amp; brush chipping</h3><p>Brush and wood leave with us. Your yard is left raked.</p>
      <a class="more" href="#quote">Free estimate <span aria-hidden="true">&rarr;</span></a></div></article>
-   <article class="sv rv"><figure><img src="img/ig-merlo-snow-800.webp" alt="Brad's Merlo telehandler with grapple saw removing a tree in winter" loading="lazy" width="800" height="1000" style="object-position:center 35%"><span class="tag">Machine-assisted</span></figure>
-    <div class="sv-b"><h3>Merlo removals</h3><p>Big trees in tough spots, taken down with our Merlo Roto and grapple saw. Fewer climbs over your roof, faster and tidier jobs.</p>
+   <article class="sv rv"><figure><img src="img/ig-merlo-snow-800.webp" alt="Brad's Merlo telehandler with grapple saw removing a tree in winter" loading="lazy" decoding="async" width="800" height="1000" style="object-position:center 35%"><span class="tag">Machine-assisted</span></figure>
+    <div class="sv-b"><h3>Merlo removals</h3><p>Big trees in tight spots, taken apart from the ground.</p>
      <a class="more" href="#merlo">See it work <span aria-hidden="true">&rarr;</span></a></div></article>
   </div>
   <div class="cta-row rv" style="justify-content:center;margin-top:2.6rem"><a class="btn btn-call" href="tel:+17056072684"><svg><use href="#i-phone"/></svg>Call (705) 607-2684</a><a class="btn btn-quote" href="#quote"><svg><use href="#i-clip"/></svg>Get a free estimate</a></div>
@@ -469,7 +504,7 @@ footer ul{list-style:none;display:grid;gap:.4rem}
    <div class="rv">
     <span class="kick">Meet the Merlo</span>
     <h2 style="margin-top:.8rem">Reach. Grip. Cut. <span>Lower.</span></h2>
-    <p class="lede" style="margin-top:1rem">Our Merlo Roto telehandler with a grapple saw on the boom takes trees apart from the ground. It reaches over fences, houses and pools, holds each piece before it is cut, and sets it down exactly where we want it.</p>
+    <p class="lede" style="margin-top:1rem">Our Merlo Roto and grapple saw take trees apart from the ground. It reaches over the house, grips each piece, cuts it and sets it down exactly where it belongs.</p>
     <div class="cta-row">
      <a class="btn btn-call" href="tel:+17056072684"><svg><use href="#i-phone"/></svg>Ask if your tree is a Merlo job</a>
      <a class="btn btn-quote" href="#quote">Free estimate</a>
@@ -495,15 +530,15 @@ footer ul{list-style:none;display:grid;gap:.4rem}
  <div class="wrap">
   <div class="fam-grid">
    <div class="fam-photos rv">
-    <img class="a" src="img/crew-team-1600.webp" alt="The Brad's Tree Service crew in hi-vis gear" loading="lazy" width="1600" height="900">
-    <img class="b" src="img/ig-brad-trucks-800.webp" alt="Brad and a crew member in front of the Brad's Tree Service truck" loading="lazy" width="800" height="800">
-    <img class="isa" src="img/isa-logo-800.webp" alt="ISA Certified Arborist logo" loading="lazy" width="733" height="1126">
+    <img class="a" src="img/crew-team-1600.webp" alt="The Brad's Tree Service crew in hi-vis gear" loading="lazy" decoding="async" width="1600" height="900">
+    <img class="b" src="img/ig-brad-trucks-800.webp" alt="Brad and a crew member in front of the Brad's Tree Service truck" loading="lazy" decoding="async" width="800" height="800">
+    <img class="isa" src="img/isa-logo-800.webp" alt="ISA Certified Arborist logo" loading="lazy" decoding="async" width="733" height="1126">
    </div>
    <div class="rv">
     <span class="kick">Our family</span>
     <h2 style="margin-top:.8rem">Family first. Then the trees.</h2>
     <p class="lede" style="margin-top:1rem">Brad and his wife Eden planted Brad's Tree Service in 2017, and they still handle every customer personally. Three kids and a lot of hard work later, the business has grown by more than 60 percent, and the crew has grown with it.</p>
-    <p style="margin-top:1rem;color:var(--muted)">Our ISA Certified Arborists carry their certification cards on every job. Ask to see them. We show up with commercial chippers, dump trucks, a stump grinder, a bucket truck and the latest climbing and rigging gear, and we are fully covered by a $5 million liability policy and WSIB. Certificates on site or by email, any time.</p>
+    <p style="margin-top:1rem;color:var(--muted)">ISA Certified Arborists, a full fleet from bucket truck to Merlo, and $5 million liability plus WSIB. Certificates on request.</p>
     <div class="cta-row">
      <a class="btn btn-call" href="tel:+17056072684"><svg><use href="#i-phone"/></svg>Talk to Brad</a>
      <a class="btn btn-quote" href="#quote">Book a free estimate</a>
@@ -601,11 +636,11 @@ footer ul{list-style:none;display:grid;gap:.4rem}
 <section class="roots" id="roots">
  <div class="wrap">
   <div class="roots-card rv">
-   <div class="img"><img src="img/the-guys-1600.webp" alt="Brad's Tree Service crew ready to help a local family" loading="lazy" width="1600" height="1067"></div>
+   <div class="img"><img src="img/the-guys-1600.webp" alt="Brad's Tree Service crew ready to help a local family" loading="lazy" decoding="async" width="1600" height="1067"></div>
    <div class="txt">
     <span class="kick">Roots of Kindness</span>
     <h2 style="margin-top:.8rem">One free tree job, every month, for a family who needs it <span class="heart">♥</span></h2>
-    <p style="margin-top:1rem;color:var(--muted)">Rising costs and recent storms have been hard on a lot of families. Each month we pick one homeowner within about an hour of Barrie and take care of their most urgent tree problem for free: a dangerous removal, storm clean-up or pruning.</p>
+    <p style="margin-top:1rem;color:var(--muted)">Each month we take care of one family's most urgent tree problem for free, anywhere within about an hour of Barrie.</p>
     <div class="how"><div><b>Nominate</b>A friend, neighbour, family member or yourself.</div><div><b>Share their story</b>Tell us why they could use a hand.</div><div><b>Monthly pick</b>We choose one home based on need and safety.</div></div>
     <div class="cta-row"><a class="btn btn-quote" href="#quote" onclick="document.getElementById('svc').value='Roots of Kindness nomination'">Nominate someone</a><a class="btn btn-call" href="tel:+17056072684"><svg><use href="#i-phone"/></svg>Call us</a></div>
    </div>
@@ -614,7 +649,7 @@ footer ul{list-style:none;display:grid;gap:.4rem}
 </section>
 
 <section class="storm" id="storm">
- <img src="img/ig-ice-1600.webp" alt="Ice-coated branches after a Simcoe County ice storm" loading="lazy" width="1024" height="576">
+ <img src="img/ig-ice-1600.webp" alt="Ice-coated branches after a Simcoe County ice storm" loading="lazy" decoding="async" width="1024" height="576">
  <div class="wrap rv">
   <span class="pulse"><i></i>Open 24 hours, 7 days</span>
   <h2 style="margin-top:.9rem">Tree on the house? Call now, not in the morning.</h2>
@@ -632,18 +667,17 @@ footer ul{list-style:none;display:grid;gap:.4rem}
   <div class="sv-head rv"><div><span class="kick">Recent work</span><h2 style="margin-top:.8rem">From the crew's camera roll.</h2></div>
    <div class="cta-row" style="margin-top:0"><a class="btn btn-call" href="tel:+17056072684"><svg><use href="#i-phone"/></svg>Call now</a><a class="btn btn-quote" href="#quote">Free estimate</a></div></div>
   <div class="gal">
-   <figure class="rv"><img src="img/ig-lake-climb-800.webp" alt="Climber ascending a tall tree above Lake Simcoe" loading="lazy" width="800" height="1000"><figcaption>Lakefront climb</figcaption></figure>
-   <figure class="rv"><img src="img/chainsaw-sawdust-800.webp" alt="Chainsaw cutting through a limb with sawdust flying" loading="lazy" width="800" height="450"></figure>
-   <figure class="rv"><img src="img/big-stump-crew-800.webp" alt="Crew beside a massive silver maple stump" loading="lazy" width="596" height="800"><figcaption>Massive silver maple</figcaption></figure>
-   <figure class="rv"><img src="img/bucket-logo-800.webp" alt="Brad's Tree Service bucket truck working a limb" loading="lazy" width="800" height="450"></figure>
-   <figure class="rv"><img src="img/climber-pine-800.webp" alt="Arborist climbing a tall white pine" loading="lazy" width="563" height="1000"><figcaption>Tall pine takedown</figcaption></figure>
-   <figure class="rv"><img src="img/ig-merlo-street-800.webp" alt="Crew cleaning up beside the Merlo on a sunny job" loading="lazy" width="800" height="600"></figure>
-   <figure class="rv"><img src="img/climber-garrett-800.webp" alt="Climber working through a hardwood canopy" loading="lazy" width="800" height="533"></figure>
-   <figure class="rv"><img src="img/ig-canopy-climb-800.webp" alt="Arborist roped into the canopy over a backyard" loading="lazy" width="800" height="1000"></figure>
-   <figure class="rv"><img src="img/log-buck-800.webp" alt="Groundsman bucking a large round with a chainsaw" loading="lazy" width="800" height="596"></figure>
-   <figure class="rv"><img src="img/stump-cleanup-800.webp" alt="Crew raking stump grindings for a clean finish" loading="lazy" width="800" height="450"><figcaption>Raked clean</figcaption></figure>
-   <figure class="rv"><img src="img/ig-felled-800.webp" alt="A felled tree trunk resting in the snow" loading="lazy" width="597" height="800"></figure>
-   <figure class="rv"><img src="img/bucket-truck-barrie-800.webp" alt="Brad's bucket truck and chip truck on a Barrie street" loading="lazy" width="800" height="450"></figure>
+   <figure class="rv t"><img src="img/ig-lake-climb-800.webp" alt="Climber ascending a tall tree above Lake Simcoe" loading="lazy" decoding="async" width="800" height="1000"><figcaption>Lakefront climb</figcaption></figure>
+   <figure class="rv w"><img src="img/chainsaw-sawdust-800.webp" alt="Chainsaw cutting through a limb with sawdust flying" loading="lazy" decoding="async" width="800" height="450"></figure>
+   <figure class="rv t"><img src="img/big-stump-crew-800.webp" alt="Crew beside a massive silver maple stump" loading="lazy" decoding="async" width="596" height="800"><figcaption>Massive silver maple</figcaption></figure>
+   <figure class="rv"><img src="img/bucket-logo-800.webp" alt="Brad's Tree Service bucket truck working a limb" loading="lazy" decoding="async" width="800" height="450"></figure>
+   <figure class="rv t"><img src="img/climber-pine-800.webp" alt="Arborist climbing a tall white pine" loading="lazy" decoding="async" width="563" height="1000"><figcaption>Tall pine takedown</figcaption></figure>
+   <figure class="rv"><img src="img/ig-merlo-street-800.webp" alt="Crew cleaning up beside the Merlo on a sunny job" loading="lazy" decoding="async" width="800" height="600"></figure>
+   <figure class="rv"><img src="img/climber-garrett-800.webp" alt="Climber working through a hardwood canopy" loading="lazy" decoding="async" width="800" height="533"></figure>
+   <figure class="rv t"><img src="img/ig-canopy-climb-800.webp" alt="Arborist roped into the canopy over a backyard" loading="lazy" decoding="async" width="800" height="1000"></figure>
+   <figure class="rv"><img src="img/log-buck-800.webp" alt="Groundsman bucking a large round with a chainsaw" loading="lazy" decoding="async" width="800" height="596"></figure>
+   <figure class="rv"><img src="img/ig-felled-800.webp" alt="A felled tree trunk resting in the snow" loading="lazy" decoding="async" width="597" height="800"></figure>
+   <figure class="rv"><img src="img/bucket-truck-barrie-800.webp" alt="Brad's bucket truck and chip truck on a Barrie street" loading="lazy" decoding="async" width="800" height="450"></figure>
   </div>
  </div>
 </section>
@@ -658,13 +692,13 @@ footer ul{list-style:none;display:grid;gap:.4rem}
    <div class="cta-row"><a class="btn btn-call" href="tel:+17056072684"><svg><use href="#i-phone"/></svg>(705) 607-2684</a><a class="btn btn-quote" href="#quote">Check my address</a></div>
   </div>
   <div class="firewood rv">
-   <img src="img/ig-firewood-800.webp" alt="Stacked seasoned firewood at the Brad's Tree Service yard in Essa" loading="lazy" width="800" height="420">
+   <img src="img/ig-firewood-800.webp" alt="Stacked seasoned firewood at the Brad's Tree Service yard in Essa" loading="lazy" decoding="async" width="800" height="420">
    <div class="fw">
     <span class="kick">Firewood</span>
     <h3 style="margin-top:.6rem;font-size:1.3rem">Seasoned firewood from our own jobs</h3>
     <div class="price"><div><b>$10</b><small>Big bag</small></div><div><b>$170</b><small>Face cord</small></div><div><b>$450</b><small>Bush cord</small></div></div>
-    <p style="color:#b8c8bc;font-size:.92rem">Bags at the end of our driveway at 5413 County Road 90, Essa (cash box on the fence). Cords for pick-up, or delivered for a fee based on location.</p>
-    <div class="cta-row" style="margin-top:1rem"><a class="btn btn-quote" href="#quote" onclick="document.getElementById('svc').value='Firewood order'">Order firewood</a><a class="btn btn-call" href="tel:+17056072684">Call</a></div>
+    <p style="color:#b8c8bc;font-size:.92rem">Bags at the end of our driveway on County Road 90 in Essa. Cords for pick-up or delivery.</p>
+    <div class="cta-row" style="margin-top:1rem"><a class="btn btn-quote" href="#quote" onclick="document.getElementById('svc').value='Firewood order'">Order firewood</a><a class="btn btn-call" href="tel:+17056072684"><svg><use href="#i-phone"/></svg>Call to order</a></div>
    </div>
   </div>
  </div>
@@ -702,11 +736,11 @@ footer ul{list-style:none;display:grid;gap:.4rem}
 <footer>
  <div class="wrap">
   <div class="f-grid">
-   <div><img class="f-logo" src="img/logo-light.png" alt="Brad's Tree Service" width="1160" height="348" loading="lazy">
+   <div><img class="f-logo" src="img/logo-light.png" alt="Brad's Tree Service" width="1160" height="348" loading="lazy" decoding="async">
     <p>Award-winning, family-run tree service. ISA Certified Arborists serving Barrie and Simcoe County since 2017.</p>
     <div class="f-cta"><a class="btn btn-call" href="tel:+17056072684"><svg><use href="#i-phone"/></svg>(705) 607-2684</a><a class="btn btn-quote" href="#quote">Free estimate</a></div></div>
    <div><h4>Services</h4><ul><li><a href="#services">Tree removal</a></li><li><a href="#services">Pruning &amp; hedges</a></li><li><a href="#services">Stump grinding</a></li><li><a href="#storm">24/7 emergency</a></li><li><a href="#merlo">Merlo removals</a></li><li><a href="#areas">Firewood</a></li></ul></div>
-   <div><h4>Contact</h4><ul><li>5413 County Road 90<br>Essa, ON</li><li><a href="mailto:info@bradstreeservice.ca">info@bradstreeservice.ca</a></li><li><a href="mailto:pay@bradstreeservice.ca">pay@bradstreeservice.ca</a></li><li><a href="mailto:rootsofkindness@bradstreeservice.ca">rootsofkindness@bradstreeservice.ca</a></li></ul></div>
+   <div><h4>Contact</h4><ul><li>5413 County Road 90<br>Essa, ON</li><li><a href="mailto:info@bradstreeservice.ca">info@bradstreeservice.ca</a></li><li><a href="mailto:estimates@bradstreeservice.ca">estimates@bradstreeservice.ca</a></li><li><a href="tel:+17056072684">(705) 607-2684</a></li></ul></div>
    <div><h4>Follow the crew</h4><ul><li><a href="https://www.instagram.com/bradstreeservicebarrie/" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/253519798467476" rel="noopener">Facebook</a></li><li><a href="#roots">Roots of Kindness</a></li><li><a href="#reviews">Reviews</a></li></ul></div>
   </div>
   <div class="hire"><span>Now hiring: grounds crew and climbing arborists. Full benefits after 3 months, we promote from within.</span><a class="btn btn-quote" href="mailto:info@bradstreeservice.ca?subject=Job%20application">Apply</a></div>
@@ -721,7 +755,7 @@ footer ul{list-style:none;display:grid;gap:.4rem}
  function onScroll(){
   var y=scrollY,h=document.documentElement.scrollHeight-innerHeight,p=h>0?Math.min(1,y/h):0;
   hd.classList.toggle('solid',y>40);
-  var max=hd.clientWidth-90-54;arm.style.width=(Math.max(6,max*p))+'px';
+  var max=hd.clientWidth-90-72;arm.style.width=(Math.max(6,max*p))+'px';
  }
  addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
  document.querySelectorAll('#nav a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('nav').classList.remove('open')})});
@@ -731,7 +765,7 @@ footer ul{list-style:none;display:grid;gap:.4rem}
  var vio=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){if(v.dataset.src&&!v.src){v.src=v.dataset.src}if(!rm)v.play().catch(function(){})}else{v.pause()}})},{threshold:.25});
  document.querySelectorAll('.reel video,#filmFrame video').forEach(function(v){vio.observe(v)});
  var film=document.getElementById('film'),ff=document.getElementById('filmFrame');
- function filmFx(){var r=film.getBoundingClientRect(),span=r.height-innerHeight,p=span>0?Math.min(1,Math.max(0,-r.top/(span*.62))):1;if(rm)p=1;
+ function filmFx(){var r=film.getBoundingClientRect(),span=r.height-innerHeight,p=span>0?Math.min(1,Math.max(0,-r.top/(span*.8))):1;if(rm)p=1;
   var m=innerWidth<640?.6:1;ff.style.setProperty('--fi',((1-p)*14*m)+'%');ff.style.setProperty('--fj',((1-p)*16*m)+'%');ff.style.setProperty('--fr',((1-p)*16)+'px');ff.style.setProperty('--fp',p);ff.style.setProperty('--fo',Math.min(1,Math.max(0,(p-.55)/.35)))}
  addEventListener('scroll',filmFx,{passive:true});addEventListener('resize',filmFx);filmFx();
  var hv=document.getElementById('heroVid');
