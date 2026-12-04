@@ -1206,6 +1206,41 @@ section:has(.next){padding-bottom:clamp(2.4rem,5vw,3.4rem)}
 #bmap.zoomed .map-back{display:block}
 .map-hint{position:absolute;left:14px;bottom:14px;z-index:500;font:700 .7rem/1 Barlow,sans-serif;letter-spacing:.06em;color:var(--mut);background:rgba(12,14,12,.8);padding:.4rem .65rem;border-radius:999px;border:1px solid var(--line);pointer-events:none;transition:opacity .3s}
 .mapbox:has(#bmap.zoomed) .map-hint{opacity:0}
+/* old way v3: rope headline + day timeline */
+.rope-w{background:repeating-linear-gradient(115deg,#c08a55 0 5px,#8a5f37 5px 10px) 0 100%/100% 7px no-repeat;padding-bottom:.08em}
+.fd{color:#f26a1b}
+.day{margin-top:2.8rem;padding:clamp(1.3rem,3vw,2rem);border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.day-h{display:flex;align-items:baseline;gap:.9rem;flex-wrap:wrap;margin-bottom:1.3rem}
+.day-h b{font:800 clamp(1.3rem,2.2vw,1.6rem)/1.1 Barlow,sans-serif;color:var(--tx);letter-spacing:-.02em}
+.kick-s{font:700 .68rem/1 Barlow,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#f26a1b}
+.hrs{position:relative;height:18px;margin:0 170px 0 150px;border-bottom:1px dashed rgba(255,255,255,.12)}
+.hrs span{position:absolute;left:var(--l);transform:translateX(-50%);font:700 .66rem/1 Barlow,sans-serif;letter-spacing:.08em;color:var(--mut)}
+.hrs span:first-child{transform:none}.hrs span:last-child{transform:translateX(-100%)}
+.tl{display:grid;grid-template-columns:150px 1fr 170px;align-items:center;padding:.9rem 0}
+.tl+.tl{border-top:1px solid var(--line)}
+.tl-l{font:700 .74rem/1.2 Barlow,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.tl-v{text-align:right;font:800 1.05rem/1.1 Barlow,sans-serif}
+.tl-v.old{color:var(--tx)}.tl-v.new{color:#94e04c}
+.segs{position:relative;height:54px}
+.sg{position:absolute;top:0;bottom:0;left:var(--l);width:var(--w);border-radius:8px;padding:.45rem .55rem;overflow:hidden;display:flex;flex-direction:column;justify-content:center;transform:scaleX(0);transform-origin:0 50%;transition:transform .7s cubic-bezier(.2,.7,.2,1);border:1px solid rgba(0,0,0,.35)}
+.sg b{font:800 .78rem/1.1 Barlow,sans-serif;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sg em{font:600 .64rem/1 Barlow,sans-serif;font-style:normal;color:rgba(255,255,255,.65);margin-top:.2rem;white-space:nowrap}
+.o1{background:#5a3d2c}.o2{background:repeating-linear-gradient(-45deg,#7a4f33 0 8px,#6b4530 8px 16px)}.o3{background:#5a3d2c}.o4{background:#4a3226}
+.n1{background:#3f6a22}.n2{background:linear-gradient(90deg,#6fae33,#94e04c)}.n2 b{color:#0b0d0b}.n2 em{color:rgba(0,0,0,.6)}.n3{background:#3f6a22}
+.nx{background:repeating-linear-gradient(-45deg,rgba(148,224,76,.08) 0 8px,transparent 8px 16px);border:1.5px dashed rgba(148,224,76,.6)}.nx b{color:#94e04c}
+.day.in .sg{transform:scaleX(1)}
+.day.in .o2{transition-delay:.25s}.day.in .o3{transition-delay:.5s}.day.in .o4{transition-delay:.7s}
+.day.in .n1{transition-delay:.9s}.day.in .n2{transition-delay:.95s}.day.in .n3{transition-delay:1.3s}.day.in .nx{transition-delay:1.6s}
+.sg em,.sg b{opacity:0;transition:opacity .4s .9s}.day.in .sg b,.day.in .sg em{opacity:1}
+.tl-fine{display:block;margin-top:.35rem;font-size:.78rem;opacity:.7}
+@media (max-width:760px){.hrs{display:none}.tl{grid-template-columns:1fr auto;row-gap:.7rem}.segs{grid-column:1/-1;grid-row:2;height:auto;display:grid;gap:.4rem}
+ .sg{position:relative;left:auto;width:auto;height:auto;flex-direction:row;justify-content:space-between;align-items:center;padding:.6rem .75rem}.sg em{margin:0 0 0 .8rem}}
+@media (prefers-reduced-motion:reduce){.sg{transition:none;transform:none}.sg b,.sg em{transition:none;opacity:1}}
+.cr-ocaa{gap:1rem!important}.ocaa-seal{height:6.2rem!important;filter:drop-shadow(0 8px 18px rgba(0,0,0,.7))!important}
+@media (max-width:640px){.ocaa-seal{height:4.6rem!important}}
+.creds:not(.creds-sm){grid-template-columns:1.25fr 1fr 1fr 1fr 1fr}
+.cr-isa{display:block}.isa-logo{height:6.2rem;width:auto;background:#fff;border-radius:12px;padding:.45rem;box-shadow:0 8px 18px -8px rgba(0,0,0,.7)}
+@media (max-width:900px){.creds:not(.creds-sm){grid-template-columns:1fr 1fr}.creds:not(.creds-sm) .cr:nth-child(5){grid-column:1/-1;border-left:0;border-top:1px solid var(--line)}.isa-logo{height:4.6rem}}
 </style>
 </head>
 <body>
@@ -1284,6 +1319,7 @@ section:has(.next){padding-bottom:clamp(2.4rem,5vw,3.4rem)}
    <div class="cr"><small>National Urban Forestry Specialist</small><b class="cr-mt">Manulift</b><span>Merlo telehandlers in Canada</span></div>
    <div class="cr"><small>Roto specialist</small><b class="cr-merlo">Merlo</b><span>R50.26 to R50.35 S Plus</span></div>
    <div class="cr"><small>Grapple saw</small><b class="cr-wt">Westtech Woodcracker</b><span>CS750</span></div>
+   <div class="cr"><small>Sponsor</small><b class="cr-isa"><img class="isa-logo" src="img/isa-ontario.svg" alt="ISA Ontario logo" width="600" height="599" loading="lazy"></b><span>International Society of Arboriculture, Ontario</span></div>
   </div>
   <p class="crews-line"><span>Running Roto with Greg</span>Brad's Tree Service<i></i>Ontario's Choice<i></i>CLC Tree Services<i></i>All Green Tree Care<i></i>Cam Chitty Arborist</p>
  </div>
@@ -1293,7 +1329,7 @@ section:has(.next){padding-bottom:clamp(2.4rem,5vw,3.4rem)}
 <section id="old" class="chap-old">
  <div class="wrap">
   <div class="old-head rv"><span class="kick">01 · The old way</span>
-   <h2 style="margin-top:.8rem">Ropes, risk and a full day up the tree.</h2>
+   <h2 style="margin-top:.8rem"><span class="rope-w">Ropes</span>, risk and a <span class="fd">full day</span> up the tree.</h2>
    <p class="lede" style="margin-top:1rem">You know the job. A big tree over a roof, a climber tied in for hours, every piece rigged and lowered by hand. It works. Until the day it doesn't.</p></div>
   <div class="pains">
    <div class="pain"><span class="tag">Work at height</span><svg class="pi" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 1v12"/><circle cx="24" cy="17" r="4"/><path d="M24 21v13M24 25l-9 5M24 25l9-7M24 34l-6 11M24 34l6 11"/></svg><b>A climber in the canopy</b><p>Your best guy tied in over a roof, a deck or a power line. For hours.</p></div>
@@ -1301,10 +1337,12 @@ section:has(.next){padding-bottom:clamp(2.4rem,5vw,3.4rem)}
    <div class="pain"><span class="tag">Crew time</span><svg class="pi" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="27" r="17"/><path d="M24 17v10l7 4M18 3h12M24 3v7"/></svg><b>A full day, a full crew</b><p>One big removal eats the day and ties up the whole team. You can only book so many.</p></div>
   </div>
 
-  <div class="vs rv" aria-label="Old way versus Roto">
-   <div class="vs-row"><span class="vs-l">Climb + rig</span><span class="vs-bar old"><i></i></span><span class="vs-v">Up to a full day</span></div>
-   <div class="vs-row"><span class="vs-l">Roto + grapple saw</span><span class="vs-bar new"><i></i></span><span class="vs-v">Hours, not days</span></div>
-   <p class="vs-n">Fastest so far: a schoolside removal in <b>30 minutes</b>. Nobody in the canopy.</p>
+  <div class="day rv" aria-label="Same tree, two crews: climbing and rigging takes the whole day, the Roto is done before lunch">
+   <div class="day-h"><span class="kick-s">Same tree. Two crews.</span><b>Where your day goes</b></div>
+   <div class="hrs" aria-hidden="true"><span style="--l:0%">7am</span><span style="--l:20%">9</span><span style="--l:40%">11</span><span style="--l:60%">1pm</span><span style="--l:80%">3</span><span style="--l:100%">5pm</span></div>
+   <div class="tl"><span class="tl-l">Climb + rig</span><div class="segs"><span class="sg o1" style="--l:0.00%;--w:15.00%"><b>Tie in, set rigging</b><em>7:00 to 8:30</em></span><span class="sg o2" style="--l:15.00%;--w:60.00%"><b>Climb, cut, lower every piece</b><em>8:30 to 2:30</em></span><span class="sg o3" style="--l:75.00%;--w:15.00%"><b>Drag brush</b><em>2:30 to 4:00</em></span><span class="sg o4" style="--l:90.00%;--w:10.00%"><b>Clean up</b><em>4:00 to 5:00</em></span></div><span class="tl-v old">Whole day, one tree</span></div>
+   <div class="tl"><span class="tl-l">Roto + grapple saw</span><div class="segs"><span class="sg n2" style="--l:0.00%;--w:30.00%"><b>Set up, grip, cut, straight to the chipper</b><em>7:00 to 10:00</em></span><span class="sg n3" style="--l:30.00%;--w:10.00%"><b>Clean up</b><em>10:00 to 11:00</em></span><span class="sg nx" style="--l:42.50%;--w:57.50%"><b>The next job</b><em>11:15 onward</em></span></div><span class="tl-v new">Done before lunch</span></div>
+   <p class="vs-n">Fastest so far: a schoolside removal in <b>30 minutes</b>. Nobody in the canopy. <span class="tl-fine">Typical big removal shown. Every job's different, Greg will walk you through yours.</span></p>
   </div>
   <a class="next rv" href="#why"><span>Up next</span><b>The Roto way</b><i aria-hidden="true">&darr;</i></a>
  </div>
