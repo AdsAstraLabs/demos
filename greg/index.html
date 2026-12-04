@@ -1241,6 +1241,24 @@ section:has(.next){padding-bottom:clamp(2.4rem,5vw,3.4rem)}
 .creds:not(.creds-sm){grid-template-columns:1.25fr 1fr 1fr 1fr 1fr}
 .cr-isa{display:block}.isa-logo{height:6.2rem;width:auto;background:#fff;border-radius:12px;padding:.45rem;box-shadow:0 8px 18px -8px rgba(0,0,0,.7)}
 @media (max-width:900px){.creds:not(.creds-sm){grid-template-columns:1fr 1fr}.creds:not(.creds-sm) .cr:nth-child(5){grid-column:1/-1;border-left:0;border-top:1px solid var(--line)}.isa-logo{height:4.6rem}}
+/* trust bar v2: one rhythm per cell: mark, role, detail */
+.tbar{display:grid;grid-template-columns:repeat(5,1fr);margin-top:clamp(2.6rem,5vw,3.8rem);border-block:1px solid var(--line)}
+.tb{display:flex;flex-direction:column;align-items:flex-start;padding:1.4rem 1.3rem;border-left:1px solid var(--line);position:relative;transition:background .35s}
+.tb:first-child{border-left:0;padding-left:0}
+.tb::after{content:"";position:absolute;left:1.3rem;right:1.3rem;top:-1px;height:1px;background:linear-gradient(90deg,#94e04c,#f26a1b);transform:scaleX(0);transform-origin:0 50%;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.tb:hover{background:rgba(255,255,255,.02)}.tb:hover::after{transform:scaleX(1)}
+.tb-m{height:72px;display:flex;align-items:center;gap:.8rem;margin-bottom:.9rem}
+.tb-m b{color:var(--tx);line-height:1;font-family:Barlow,sans-serif}
+.tb-seal{height:72px;width:auto;filter:drop-shadow(0 6px 14px rgba(0,0,0,.6))}
+.tb-isa{height:50px;width:auto}
+.w-ocaa{font-weight:800;font-size:1.55rem;letter-spacing:.2em}
+.w-mt{font:italic 800 1.75rem/1 "Barlow Condensed",sans-serif!important;text-transform:uppercase}
+.w-merlo{font-weight:800;font-size:1.85rem;letter-spacing:-.03em}
+.w-wt{font:700 1.25rem/1.02 "Barlow Condensed",sans-serif!important;letter-spacing:.06em;text-transform:uppercase}
+.tb small{font:700 .64rem/1.2 Barlow,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:#94e04c;white-space:nowrap}
+.tb span{margin-top:.35rem;font-size:.8rem;line-height:1.35;color:var(--mut)}
+@media (max-width:1100px){.tb small{white-space:normal}}
+@media (max-width:900px){.tbar{grid-template-columns:1fr 1fr}.tb{padding:1.2rem 1rem;border-left:1px solid var(--line);border-top:1px solid var(--line)}.tb:nth-child(odd){border-left:0;padding-left:0}.tb:nth-child(-n+2){border-top:0}.tb:nth-child(5){grid-column:1/-1}.tb-m{height:58px;margin-bottom:.7rem}.tb-seal{height:58px}.tb-isa{height:42px}.w-ocaa{font-size:1.3rem}.w-mt{font-size:1.45rem!important}.w-merlo{font-size:1.5rem}.w-wt{font-size:1.05rem!important}}
 </style>
 </head>
 <body>
@@ -1314,12 +1332,12 @@ section:has(.next){padding-bottom:clamp(2.4rem,5vw,3.4rem)}
   </div>
  </div>
  <div class="wrap">
-  <div class="creds rv" aria-label="Credentials">
-   <div class="cr"><small>Board of Directors</small><b class="cr-ocaa"><img class="ocaa-seal" src="img/ocaa-seal.webp" alt="Ontario Commercial Arborists Association seal" width="362" height="480" loading="lazy">OCAA</b><span>Ontario Commercial Arborists Association</span></div>
-   <div class="cr"><small>National Urban Forestry Specialist</small><b class="cr-mt">Manulift</b><span>Merlo telehandlers in Canada</span></div>
-   <div class="cr"><small>Roto specialist</small><b class="cr-merlo">Merlo</b><span>R50.26 to R50.35 S Plus</span></div>
-   <div class="cr"><small>Grapple saw</small><b class="cr-wt">Westtech Woodcracker</b><span>CS750</span></div>
-   <div class="cr"><small>Sponsor</small><b class="cr-isa"><img class="isa-logo" src="img/isa-ontario.svg" alt="ISA Ontario logo" width="600" height="599" loading="lazy"></b><span>International Society of Arboriculture, Ontario</span></div>
+  <div class="tbar rv" aria-label="Credentials">
+   <div class="tb"><div class="tb-m"><img class="tb-seal" src="img/ocaa-seal.webp" alt="Ontario Commercial Arborists Association seal" width="362" height="480" loading="lazy"><b class="w-ocaa">OCAA</b></div><small>Board of Directors</small><span>Ontario Commercial Arborists Association</span></div>
+   <div class="tb"><div class="tb-m"><b class="w-mt">Manulift</b></div><small>Urban Forestry Specialist</small><span>Merlo telehandlers in Canada</span></div>
+   <div class="tb"><div class="tb-m"><b class="w-merlo">Merlo</b></div><small>Roto specialist</small><span>R50.26 to R50.35 S Plus</span></div>
+   <div class="tb"><div class="tb-m"><b class="w-wt">Westtech<br>Woodcracker</b></div><small>Grapple saw</small><span>CS750</span></div>
+   <div class="tb"><div class="tb-m"><img class="tb-isa" src="img/isa-logo.svg" alt="International Society of Arboriculture logo" width="78" height="52" loading="lazy"></div><small>Sponsor</small><span>International Society of Arboriculture</span></div>
   </div>
   <p class="crews-line"><span>Running Roto with Greg</span>Brad's Tree Service<i></i>Ontario's Choice<i></i>CLC Tree Services<i></i>All Green Tree Care<i></i>Cam Chitty Arborist</p>
  </div>
