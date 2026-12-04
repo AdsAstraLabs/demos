@@ -407,3 +407,6 @@ html.mmo .sticky{display:none}
 header .mm .w{display:block;height:auto;align-items:initial}
 /* 2026-11-16 visual QA: CTA rows in the closing card fit the card on phones (French labels overflowed it); sticky bar labels stay on one line */
 @media(max-width:960px){.cta2 .ctas{flex:1 1 100%;width:100%;min-width:0}.cta2 .ctas .btn{min-width:0;white-space:normal;text-align:center}.sticky a{padding-left:.5rem;padding-right:.5rem;white-space:nowrap}}
+
+/* In-content CTA rows (town and service pages, 2026-12-04): keep button colours, not prose link styling */
+.prose .ctas a.btn{text-decoration:none}.prose .ctas a.bp{color:#0b1408}.prose .ctas a.q{color:#fff}
