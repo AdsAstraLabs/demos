@@ -593,6 +593,30 @@ nav.main a{white-space:nowrap}
 .isa-seal{height:50px;width:auto;flex:none;border-radius:3px;margin:-5px 0;box-shadow:0 6px 14px -6px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.25)}
 .seal .isa-seal{height:62px;margin:0}
 @media (max-width:640px){.hb .isa-seal{height:40px}}
+
+/* round 19: on-brand service map + trim bottom space */
+.mapbox{position:relative;margin-top:1.6rem;border-radius:12px;overflow:hidden;background:#e7ece4;box-shadow:0 26px 50px -30px rgba(15,36,22,.6);border:1px solid #dfe5dc}
+#bmap{height:340px;width:100%}
+.map-tag{position:absolute;left:0;top:0;z-index:500;display:flex;align-items:center;gap:.5rem;padding:.55rem 1rem;background:var(--green);color:#fff;font:700 .9rem Lexend;clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%);padding-right:1.6rem}
+.map-tag svg{width:16px;height:16px;color:#cde9c9}
+.map-legend{position:absolute;right:10px;bottom:10px;z-index:500;display:flex;gap:.8rem;background:rgba(255,255,255,.94);padding:.4rem .7rem;border-radius:6px;font-size:.78rem;font-weight:700;color:var(--ink);box-shadow:0 4px 12px -4px rgba(0,0,0,.3)}
+.map-legend span{display:flex;align-items:center;gap:.35rem}
+.lg-pin{width:10px;height:10px;border-radius:50%;background:var(--orange);display:inline-block}
+.lg-area{width:14px;height:10px;border-radius:2px;background:rgba(15,110,13,.25);border:1.5px dashed var(--green);display:inline-block}
+.leaflet-container{font-family:Figtree,sans-serif}
+.leaflet-tile-pane{filter:saturate(.5) brightness(1.05) contrast(.95)}
+.bpin{position:relative;width:58px;height:70px}
+.bpin .pb{position:absolute;left:4px;top:0;width:50px;height:50px;border-radius:50% 50% 50% 4px;transform:rotate(-45deg);background:#fff;box-shadow:0 8px 18px -6px rgba(0,0,0,.55),inset 0 0 0 3px var(--green)}
+.bpin img{position:absolute;left:13px;top:8px;width:32px;height:32px;object-fit:contain}
+.bpin .pr{position:absolute;left:19px;top:52px;width:20px;height:8px;border-radius:50%;background:rgba(242,106,27,.55);animation:pinring 2.2s ease-out infinite}
+@keyframes pinring{0%{transform:scale(.6);opacity:1}100%{transform:scale(2.6);opacity:0}}
+.leaflet-tooltip.town-l{background:none;border:0;box-shadow:none;font:700 .74rem Figtree;color:#0a2109;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 4px #fff;padding:0}
+.leaflet-tooltip.town-l::before{display:none}
+.leaflet-tooltip.yard-l{background:var(--forest);color:#fff;border:0;font:700 .78rem Lexend;padding:.3rem .55rem;border-radius:4px;box-shadow:0 6px 14px -6px rgba(0,0,0,.5)}
+.leaflet-tooltip.yard-l::before{border-top-color:var(--forest)}
+.ft2{padding-bottom:2rem}
+@media (max-width:640px){#bmap{height:280px}.ft2{padding-bottom:6.4rem}.map-legend{font-size:.7rem}}
+@media (prefers-reduced-motion:reduce){.bpin .pr{animation:none}}
 </style>
 </head>
 <body>
@@ -979,6 +1003,11 @@ nav.main a{white-space:nowrap}
    <span class="kick">Free estimate</span>
    <h2 style="margin-top:.8rem">Tell us about your tree.</h2>
    <p class="lede" style="margin-top:1rem">We will book a time to come out and look at it with you. Photos help a lot, especially for storm damage. Prefer to talk? Call or text Brad's line.</p>
+   <div class="mapbox">
+    <div class="map-tag"><svg><use href="#i-leaf"/></svg>Our service area</div>
+    <div id="bmap" role="img" aria-label="Map of Brad's Tree Service area across Barrie and Simcoe County, with the yard on County Road 90 in Essa"></div>
+    <div class="map-legend"><span><i class="lg-pin"></i>Our yard, Essa</span><span><i class="lg-area"></i>Service area</span></div>
+   </div>
    <div class="callcard">
     <div style="font-weight:800;color:#c8d6cb">Call or text</div>
     <a class="num" href="tel:+17056072684">(705) 607-2684</a>
@@ -1059,6 +1088,22 @@ nav.main a{white-space:nowrap}
  var rv=document.querySelector('.revs');if(rv&&!rm){var hov=false,vis=false;rv.addEventListener('mouseenter',function(){hov=true});rv.addEventListener('mouseleave',function(){hov=false});rv.addEventListener('touchstart',function(){hov=true},{passive:true});
   new IntersectionObserver(function(es){vis=es[0].isIntersecting}).observe(rv);
   setInterval(function(){if(hov||!vis)return;var c=rv.querySelector('.rev');var step=c.offsetWidth+16;if(rv.scrollLeft+rv.clientWidth>=rv.scrollWidth-8)rv.scrollTo({left:0,behavior:'smooth'});else rv.scrollBy({left:step,behavior:'smooth'})},4500)}
+
+ var mapEl=document.getElementById('bmap');
+ if(mapEl){var mio=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;mio.disconnect();
+  var l=document.createElement('link');l.rel='stylesheet';l.href='assets/leaflet/leaflet.css';document.head.appendChild(l);
+  var sc=document.createElement('script');sc.src='assets/leaflet/leaflet.js';sc.onload=function(){
+   var touch=matchMedia('(pointer:coarse)').matches;
+   var m=L.map(mapEl,{zoomSnap:.25,scrollWheelZoom:false,dragging:!touch,tap:false,zoomControl:false,attributionControl:true});if(!touch)L.control.zoom({position:'topright'}).addTo(m);
+   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap contributors'}).addTo(m);
+   var area=[[44.62,-79.95],[44.6,-79.62],[44.52,-79.43],[44.36,-79.42],[44.17,-79.46],[44.06,-79.55],[44.06,-79.78],[44.17,-79.98],[44.36,-80.02],[44.52,-80.0]];
+   var poly=L.polygon(area,{color:'#0f6e0d',weight:2.5,dashArray:'7 6',fillColor:'#0f6e0d',fillOpacity:.13}).addTo(m);
+   var towns=[['Barrie',44.3894,-79.6903],['Innisfil',44.3001,-79.611],['Shanty Bay',44.4126,-79.618],['Oro-Medonte',44.4886,-79.5469],['Bradford',44.1146,-79.5626],['Thornton',44.2683,-79.725],['Stroud',44.3233,-79.6158],['Gilford',44.2386,-79.5568],['Utopia',44.3083,-79.835],['Angus',44.3176,-79.8838]];
+   towns.forEach(function(t){L.circleMarker([t[1],t[2]],{radius:4.5,color:'#fff',weight:2,fillColor:'#0f6e0d',fillOpacity:1}).addTo(m).bindTooltip(t[0],{permanent:true,direction:'right',offset:[6,0],className:'town-l'})});
+   var icon=L.divIcon({className:'',html:'<div class="bpin"><span class="pr"></span><span class="pb"></span><img src="img/tree-mark.png" alt=""></div>',iconSize:[58,70],iconAnchor:[29,58]});
+   L.marker([44.3474,-79.8092],{icon:icon,keyboard:false}).addTo(m).bindTooltip("Brad's yard, Essa",{permanent:true,direction:'top',offset:[0,-58],className:'yard-l'});
+   m.fitBounds(poly.getBounds(),{padding:[18,18]});
+  };document.body.appendChild(sc);},{rootMargin:'400px'});mio.observe(mapEl);}
  var hv=document.getElementById('heroVid');
  if(!rm){addEventListener('load',function(){hv.preload='auto';hv.load();hv.play().then(function(){document.querySelector('.hero .poster').style.display='none'}).catch(function(){})})}
 })();
