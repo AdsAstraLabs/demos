@@ -771,6 +771,36 @@ form.q,.q{border-radius:0!important}
 /* map stays under sticky header + mobile bar */
 .mapbox{position:relative;z-index:0;isolation:isolate}
 #bmap{position:relative;z-index:0}
+
+/* v1.4: more Greg branding */
+.kick::before{content:"GSG //"}
+.gsticker{position:absolute;right:clamp(1rem,5vw,5rem);bottom:clamp(7rem,14vw,10rem);width:210px;height:210px;display:grid;place-items:center;z-index:3;filter:drop-shadow(0 18px 30px rgba(0,0,0,.55));transition:transform .3s}
+.gsticker:hover{transform:scale(1.05) rotate(-4deg)}
+.gsticker .ring{position:absolute;inset:0;width:100%;height:100%;animation:spin 22s linear infinite}
+.gsticker .ring text{font:800 15px "JetBrains Mono",monospace;fill:#94e04c;letter-spacing:1px}
+.gsticker img{width:132px;height:132px;border-radius:50%;border:4px solid #94e04c;background:#0c0e0c}
+.gsticker::before{content:"";position:absolute;inset:14px;border-radius:50%;background:rgba(12,14,12,.78);border:1.5px dashed rgba(148,224,76,.55)}
+.gsticker img{position:relative}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero-in{position:relative}
+.take{background:#94e04c;color:#0c0e0c;padding:clamp(2.6rem,6vw,4rem) 0;position:relative;overflow:hidden}
+.take::after{content:"";position:absolute;right:-60px;top:-60px;width:320px;height:320px;background:url(img/greg-badge-480.webp) center/cover;border-radius:50%;opacity:.12;mix-blend-mode:multiply}
+.take-in{display:grid;grid-template-columns:auto 1fr auto;gap:2rem;align-items:center;position:relative;z-index:1}
+.tk-face{width:150px;height:150px;object-fit:cover;object-position:50% 25%;border:4px solid #0c0e0c;box-shadow:8px 8px 0 #f26a1b;border-radius:0}
+.take blockquote{margin:0}
+.take blockquote p{font:800 clamp(1.5rem,2.8vw,2.3rem)/1.08 "Barlow Condensed";text-transform:uppercase;margin:0 0 .9rem;text-wrap:balance}
+.take .tk-by{display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem 1rem}
+.sig{font:700 1.7rem/1 "Brush Script MT","Segoe Script",cursive;transform:rotate(-3deg);display:inline-block}
+.sig-r{font:700 .74rem "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.b-take{display:inline-block;background:#0c0e0c;color:#94e04c;font:800 1.1rem "Barlow Condensed";text-transform:uppercase;letter-spacing:.04em;padding:1rem 1.3rem;text-decoration:none;box-shadow:6px 6px 0 #f26a1b;white-space:nowrap;transition:transform .2s,box-shadow .2s}
+.b-take:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 #f26a1b}
+.wordmark{font:800 clamp(3rem,13.5vw,12.5rem)/.85 "Barlow Condensed";text-transform:uppercase;color:transparent;-webkit-text-stroke:1.5px rgba(148,224,76,.35);white-space:nowrap;text-align:center;margin:2.6rem 0 1rem;overflow:hidden;letter-spacing:-.01em}
+@media (max-width:1100px){.gsticker{width:160px;height:160px;bottom:auto;top:120px}.gsticker img{width:98px;height:98px}.gsticker .ring text{font-size:16px}}
+@media (max-width:900px){.gsticker{display:none}.take-in{grid-template-columns:auto 1fr}.b-take{grid-column:1/-1;justify-self:start}}
+@media (max-width:560px){.take-in{grid-template-columns:1fr}.tk-face{width:110px;height:110px}.wordmark{-webkit-text-stroke-width:1px}}
+@media (prefers-reduced-motion:reduce){.gsticker .ring{animation:none}}
+.kick::before{white-space:nowrap}.kick{flex-wrap:nowrap}
+.wordmark{font-size:min(9.4rem,calc((100vw - 40px)/8.1));overflow:visible}
 </style>
 </head>
 <body>
@@ -807,6 +837,7 @@ form.q,.q{border-radius:0!important}
    <a class="btn btn-call cta2" href="#contact"><span class="ci"><svg><use href="#i-clip"/></svg></span><span class="ct"><b>Book a hands-on demo</b><small>You run the machine, I answer everything</small></span><span class="ca" aria-hidden="true">&rarr;</span></a>
    <a class="btn btn-quote cta2" href="tel:+12267528440"><span class="ci"><svg><use href="#i-phone"/></svg></span><span class="ct"><b>226-752-8440</b><small>Call or text Greg directly</small></span><span class="ca" aria-hidden="true">&rarr;</span></a>
   </div>
+  <a class="gsticker" href="#greg" aria-label="Meet Grapple Saw Greg"><svg class="ring" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="rp" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs><text><textPath href="#rp" textLength="510">GRAPPLE SAW GREG &#183; FORESTRY SPECIALIST &#183; COAST TO COAST &#183; </textPath></text></svg><img src="img/greg-badge-480.webp" alt="" width="480" height="480"></a>
   <div class="plate">
    <div class="pl-h"><span>Spec plate</span><span>Merlo Roto S Plus · Westtech Woodcracker</span></div>
    <div class="pl-g">
@@ -848,6 +879,12 @@ form.q,.q{border-radius:0!important}
  </div>
 </section>
 
+<section class="take" aria-label="Greg's take"><div class="wrap take-in">
+ <img class="tk-face" src="img/greg-hivis.webp" alt="Greg Scott" loading="lazy" width="200" height="200">
+ <blockquote><p>"Nobody should be hanging in a canopy over a roof when a machine can hold the piece. Come sit in the seat, make the cuts yourself, and then decide."</p>
+ <div class="tk-by"><span class="sig">Grapple Saw Greg</span><span class="sig-r">Greg Scott · National Urban Forestry Specialist</span></div></blockquote>
+ <a class="b-take" href="#contact">Book a seat at the next demo &rarr;</a>
+</div></section>
 <section class="machines" id="machines">
  <div class="wrap">
   <div class="sv-head rv"><div><span class="kick">The machines</span><h2 style="margin-top:.8rem">Pick your reach.</h2></div>
@@ -949,6 +986,7 @@ form.q,.q{border-radius:0!important}
    <div><h4>Contact</h4><ul class="ic-l"><li><svg><use href="#i-phone"/></svg><a href="tel:+12267528440"><b>226-752-8440</b></a></li><li><svg><use href="#i-clock"/></svg><span>Call or text, Greg replies personally</span></li></ul></div>
    <div><h4>Greg</h4><ul class="sq"><li>OCAA Board of Directors</li><li>Crews coast to coast</li><li><a href="#demo">Hands-on demos</a></li></ul></div>
   </div>
+  <div class="wordmark" aria-hidden="true">Grapple Saw Greg</div>
   <div class="copy2"><span>&copy; 2026 Grapple Saw Greg</span><span>Serving tree care professionals across Canada</span></div>
  </div>
 </footer>
