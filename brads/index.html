@@ -440,6 +440,13 @@ form.q input,form.q select,form.q textarea{width:100%;min-width:0}
 @media (max-width:640px){.logo{padding:6px 11px 6px 8px}.logo img{height:38px}.hd-in{height:72px}}
 
 @media (max-width:640px){.hero .kick{font-size:.68rem;flex-wrap:wrap;row-gap:.3rem}.hero .kick .fam{white-space:nowrap}.hb{gap:.55rem;padding:.65rem .7rem}.hb small{font-size:.72rem;line-height:1.25}.hi{width:30px;height:30px}.hi svg{width:16px;height:16px}}
+
+/* round 8: service labels pop */
+.sv-b h3{font-size:clamp(1.45rem,2vw,1.75rem);font-weight:700;letter-spacing:-.02em;text-shadow:0 2px 14px rgba(0,0,0,.55)}
+.sv-b h3::before{content:"";display:block;width:34px;height:3px;background:var(--orange);margin-bottom:.6rem;transition:width .4s}
+.sv:hover .sv-b h3::before{width:64px}
+.sv .tag{font-size:.78rem;padding:.45rem .75rem;background:#fff;color:var(--green);box-shadow:0 6px 16px -6px rgba(0,0,0,.5);border-radius:3px;left:14px;top:14px}
+.sv .tag.hot{background:var(--orange);color:#fff}
 </style>
 </head>
 <body>
@@ -568,7 +575,7 @@ form.q input,form.q select,form.q textarea{width:100%;min-width:0}
    <article class="sv rv kb"><figure><img src="img/climber-mitch-800.webp" alt="Arborist pruning a mature tree in Barrie" loading="lazy" decoding="async" width="800" height="533"><span class="tag">ISA Standards</span></figure>
     <div class="sv-b"><h3>Pruning &amp; hedge trimming</h3><p>Pruned to ISA standards for healthier, safer trees.</p>
      <a class="more" href="#quote">Free estimate <span aria-hidden="true">&rarr;</span></a></div></article>
-   <article class="sv rv kb"><figure><img src="img/stump-cleanup-800.webp" alt="Crew raking stump grindings for a clean finish" loading="lazy" decoding="async" width="800" height="450"><span class="tag">Clean finish</span></figure>
+   <article class="sv rv kb"><figure><img src="img/stump-grinder-vermeer-800.webp" alt="Brad's crew grinding a stump with a Vermeer stump grinder" loading="lazy" decoding="async" width="576" height="720" style="object-position:center 35%"><span class="tag">Below grade</span></figure>
     <div class="sv-b"><h3>Stump grinding</h3><p>Ground below grade, ready for sod or seed.</p>
      <a class="more" href="#quote">Free estimate <span aria-hidden="true">&rarr;</span></a></div></article>
    <article class="sv rv kb"><figure><img src="img/ig-crane-800.webp" alt="Crane lifting a storm-damaged tree off a house after the ice storm" loading="lazy" decoding="async" width="800" height="1000" style="object-position:center 30%"><span class="tag hot">24 / 7</span></figure>
