@@ -316,6 +316,22 @@ footer ul{list-style:none;display:grid;gap:.4rem}
  .film{height:160vh}
  .sv{min-height:380px}
 }
+
+/* round 4: hero fits the fold, Google rating in the CTA row */
+.hero-in{padding:104px 0 clamp(1.4rem,4vh,3rem)}
+.hero h1{font-size:clamp(2.2rem,min(6vw,8.4vh),4.6rem);margin:.7rem 0 .8rem}
+.hero p.sub{font-size:clamp(1rem,2.2vh,1.2rem)}
+.hero .cta-row{margin-top:clamp(1.1rem,3vh,1.8rem);align-items:stretch}
+.hbar{margin-top:clamp(1rem,3vh,2.2rem)}
+.hb{padding:clamp(.55rem,1.4vh,.85rem) 1.35rem}
+.gbig{display:flex;align-items:center;gap:.8rem;min-height:54px;padding:.35rem 1.2rem .35rem .45rem;border-radius:8px;background:rgba(6,18,6,.5);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.22);color:#fff;text-decoration:none}
+.gbig:hover{background:rgba(6,18,6,.7)}
+.gbig .gw{width:44px;height:44px;padding:8px;background:#fff;border-radius:50%;box-sizing:border-box;box-shadow:0 2px 10px rgba(0,0,0,.3);flex:none}
+.gbig b{display:block;font-family:Lexend;font-weight:700;font-size:1.45rem;line-height:1.05}
+.gbig .st{color:#fbbc04;font-size:1.05rem;letter-spacing:.06em;vertical-align:2px}
+.gbig small{display:block;font-weight:700;font-size:.98rem;color:#e3ece3}
+@media (max-height:860px){.cue{display:none}}
+@media (max-width:640px){.hero-in{padding-top:124px}.gbig{flex:1 1 100%;justify-content:center}.hero p.sub{font-size:1rem}}
 </style>
 </head>
 <body>
@@ -379,13 +395,13 @@ footer ul{list-style:none;display:grid;gap:.4rem}
  <img class="poster" src="media/hero-poster.jpg" alt="Brad's Tree Service arborist cutting a limb with a chainsaw in Barrie" width="1280" height="720">
  <video id="heroVid" muted loop playsinline preload="none" poster="media/hero-poster.jpg" aria-hidden="true"><source src="media/hero.mp4" type="video/mp4"></video>
  <div class="wrap hero-in">
-  <a class="grt" href="https://maps.google.com/?cid=12201210754367564112" rel="noopener"><svg class="g gw" viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg><b>4.9</b><span class="st" aria-hidden="true">★★★★★</span><span>811 Google reviews</span></a>
   <span class="kick">ISA Certified Arborists · Family-run since 2017</span>
   <h1>Barrie's crew for the <em>tough</em> trees.</h1>
   <p class="sub">Dangerous and difficult removals over houses, pools, garages and power lines, plus pruning, stump grinding and 24/7 storm response across Simcoe County. No tree is too tall, no task too small.</p>
   <div class="cta-row">
    <a class="btn btn-call" href="tel:+17056072684"><svg><use href="#i-phone"/></svg>Call (705) 607-2684</a>
    <a class="btn btn-quote" href="#quote"><svg><use href="#i-clip"/></svg>Get a free estimate</a>
+   <a class="gbig" href="https://maps.google.com/?cid=12201210754367564112" rel="noopener"><svg class="g gw" viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg><span><b>4.9 <span class="st" aria-hidden="true">★★★★★</span></b><small>811 Google reviews</small></span></a>
   </div>
   <div class="hbar">
    <div class="hb"><div><b>ISA</b><small>Certified Arborists</small></div></div>
