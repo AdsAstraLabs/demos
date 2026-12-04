@@ -1181,6 +1181,9 @@ section:has(.next){padding-bottom:clamp(2.4rem,5vw,3.4rem)}
 @media (max-width:1000px){#why .why-side{margin-top:1rem}}
 @media (max-width:640px){.gcs{grid-template-columns:1fr}.gcs li{border-left:0;border-top:1px solid var(--line);display:grid;grid-template-columns:26px 1fr;column-gap:.8rem;align-items:center}.gcs li:first-child{border-top:0}.gcs i{margin:0;grid-row:span 2}.gcs span{margin-top:.1rem}.why2{grid-template-columns:1fr}#why .time{min-height:170px}}
 @media (prefers-reduced-motion:reduce){.gcs li::after{transition:none;transform:scaleX(1)}}
+/* logo badge clipped at top of hero: give the transparent header room */
+#hd:not(.solid) .hd-in{height:auto;padding-top:22px;padding-bottom:6px;min-height:110px}
+@media (max-width:640px){#hd:not(.solid) .hd-in{padding-top:14px;min-height:80px}}
 </style>
 </head>
 <body>
