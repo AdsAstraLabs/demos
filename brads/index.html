@@ -20,7 +20,7 @@
 :root{--forest:#0a2109;--forest2:#11300f;--green:#0f6e0d;--green2:#0c5a0a;--lime:#6fc96c;--mlime:#76d12e;--orange:#f26a1b;--orange2:#d95a10;--paper:#f6f5f1;--paper2:#eceae3;--ink:#121612;--muted:#556055;--steel:#d5dadb;--r:10px;--max:1200px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:90px;overflow-x:clip}
-body{font-family:Figtree,system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{font-family:Figtree,system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
 img,video{display:block;max-width:100%;height:auto}
 a{color:inherit}
 h1,h2,h3,.disp{font-family:Lexend,Figtree,sans-serif;line-height:1.08;letter-spacing:-.025em;text-wrap:balance}
@@ -67,13 +67,13 @@ nav.main a:hover{opacity:1;color:var(--lime)}
 .boom .s1::after{display:none}
 .boom .decal{position:absolute;left:8px;top:50%;transform:translateY(-50%);display:flex;align-items:center;gap:4px;font:800 7px/1 Lexend;letter-spacing:.04em;color:#101410;white-space:nowrap}
 .boom .decal svg{width:8px;height:8px}
-.boom .head{position:absolute;right:-17px;top:3px;width:32px;height:46px}
+.boom .head{position:absolute;right:-50px;top:-9px;width:54px;height:50px}
 /* hero */
 .hero{min-height:100svh;display:grid;align-items:end;padding:0;color:#fff;overflow:hidden;isolation:isolate}
 .hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,26,15,.55) 0%,rgba(10,26,15,.25) 35%,rgba(10,26,15,.88) 100%),linear-gradient(90deg,rgba(10,26,15,.7),rgba(10,26,15,0) 70%)}
 .hero-in{padding:140px 0 clamp(2.5rem,6vw,4.5rem)}
-.hero .kick{color:var(--lime)}
+.hero .kick{color:var(--lime);text-shadow:0 1px 10px rgba(0,0,0,.7)}
 .hero h1{font-size:clamp(2.3rem,6vw,4.7rem);font-weight:700;max-width:15ch;margin:1rem 0 1.1rem;text-shadow:0 2px 30px rgba(0,0,0,.35)}
 .hero h1 em{font-style:normal;background:linear-gradient(transparent 82%,var(--orange) 82%,var(--orange) 94%,transparent 94%)}
 .hero p.sub{font-size:clamp(1.05rem,1.7vw,1.25rem);max-width:52ch;color:#e3ece4;text-shadow:0 1px 12px rgba(0,0,0,.5)}
@@ -253,6 +253,69 @@ footer ul{list-style:none;display:grid;gap:.4rem}
  .boom .decal{font-size:6px}
  .boom{transform:scale(.86);transform-origin:left bottom}
 }
+
+/* round 3: editorial polish */
+.hero-in>*{animation:up 1s cubic-bezier(.2,.7,.2,1) both}
+.hero-in>*:nth-child(2){animation-delay:.06s}.hero-in>*:nth-child(3){animation-delay:.14s}.hero-in>*:nth-child(4){animation-delay:.24s}.hero-in>*:nth-child(5){animation-delay:.34s}.hero-in>*:nth-child(6){animation-delay:.44s}
+@keyframes up{from{opacity:0;transform:translateY(26px)}}
+.grt{display:flex;width:max-content;max-width:100%;align-items:center;gap:.55rem;margin-bottom:1.1rem;padding:.45rem .9rem .45rem .45rem;border-radius:999px;background:rgba(6,18,6,.5);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.18);color:#fff;text-decoration:none;font-weight:700;font-size:.95rem}
+.grt .gw{width:30px;height:30px;padding:6px;background:#fff;border-radius:50%;box-sizing:border-box;box-shadow:0 2px 8px rgba(0,0,0,.28)}
+.grt b{font-family:Lexend;font-size:1.15rem}
+.grt .st{color:#fbbc04;letter-spacing:.06em}
+.grt:hover{background:rgba(6,18,6,.7)}
+.hbar{display:grid;grid-template-columns:repeat(4,auto);margin-top:2.4rem;background:rgba(6,18,6,.42);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.14);border-radius:12px;width:max-content;max-width:100%}
+.hb{display:flex;align-items:center;gap:.7rem;padding:.9rem 1.5rem;border-left:1px solid rgba(255,255,255,.12)}
+.hb:first-child{border-left:0}
+.hb b{display:block;font-family:Lexend;font-weight:700;font-size:1.15rem;line-height:1.1}
+.hb small{color:#cfdccf;font-weight:600;font-size:.82rem}
+.proof-g .st{color:#fbbc04;font-size:.9rem;letter-spacing:.06em}
+.cue{position:absolute;left:50%;bottom:22px;width:26px;height:42px;border:2px solid rgba(255,255,255,.55);border-radius:14px;transform:translateX(-50%)}
+.cue span{position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:cue 1.8s infinite}
+@keyframes cue{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+.proof{background:#fff;border-bottom:1px solid #e7e5de}
+.proof-in{display:flex;align-items:center;justify-content:space-between;gap:1.5rem 2.2rem;padding:1.2rem 0;flex-wrap:wrap}
+.proof-l{font-weight:700;color:var(--muted);font-size:.9rem;letter-spacing:.02em}
+.proof img{height:62px;width:auto;object-fit:contain}
+.proof-g{display:flex;align-items:center;gap:.45rem;text-decoration:none;color:var(--ink)}.proof-g .g{width:26px;height:26px}.proof-g b{font-family:Lexend;font-size:1.25rem}.proof-g small{color:var(--muted);font-weight:700}
+.sv{position:relative;min-height:440px;justify-content:flex-end;color:#fff;isolation:isolate;background:#0a2109;border-radius:12px}
+.sv figure{position:absolute;inset:0;aspect-ratio:auto;z-index:-2}
+.sv figure img{height:100%}
+.sv::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(5,16,5,.05) 30%,rgba(5,16,5,.55) 58%,rgba(5,16,5,.93) 100%)}
+.sv-b{flex:0;padding:1.6rem 1.5rem 1.5rem;gap:.55rem}
+.sv-b h3{font-size:1.3rem}
+.sv-b p{color:#dbe6db;flex:0}
+.sv .more{display:inline-flex;align-items:center;gap:.45rem;width:max-content;margin-top:.4rem;font-weight:700;color:#fff;text-decoration:none;padding-bottom:3px;border-bottom:2px solid var(--orange);transition:gap .25s}
+.sv:hover .more{gap:.8rem}
+.film{height:190vh;padding:0;background:var(--forest);overflow:visible}
+.film-sticky{position:sticky;top:0;height:100vh;overflow:hidden}
+.film-frame{position:absolute;inset:0;clip-path:inset(var(--fi,14%) var(--fj,16%) round var(--fr,16px));will-change:clip-path}
+.film-frame video{width:100%;height:100%;object-fit:cover;transform:scale(calc(1.12 - var(--fp,0)*.12))}
+.film-frame::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,16,5,.78),rgba(5,16,5,.2) 60%),linear-gradient(0deg,rgba(5,16,5,.6),transparent 40%);opacity:var(--fo,0)}
+.film-cap{position:absolute;left:0;right:0;bottom:0;z-index:2;color:#fff;padding:0 max(16px,calc((100vw - 1200px)/2)) clamp(2.5rem,7vh,5rem);opacity:var(--fo,0);transform:translateY(calc((1 - var(--fo,0))*24px))}
+.film-cap h2{max-width:17ch;margin-top:.8rem;font-size:clamp(2rem,4.6vw,3.6rem)}
+.film-cap .kick{color:var(--lime)}
+.process{background:var(--paper2)}
+.proc{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem;counter-reset:pc;margin-top:.5rem}
+.proc li{border-top:2px solid #cfccc1;padding-top:1.3rem;transition:border-color .3s}
+.proc li:hover{border-color:var(--orange)}
+.proc li::before{counter-increment:pc;content:"0" counter(pc);display:block;font:700 2.8rem/1 Lexend;color:var(--green);margin-bottom:1rem;letter-spacing:-.03em}
+.proc p{color:var(--muted);margin-top:.5rem;font-size:.98rem}
+.rv{transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.sv-grid .rv:nth-child(3n+2),.proc .rv:nth-child(2),.stats .rv:nth-child(2){transition-delay:.08s}
+.sv-grid .rv:nth-child(3n),.proc .rv:nth-child(3),.stats .rv:nth-child(3){transition-delay:.16s}
+.proc .rv:nth-child(4),.stats .rv:nth-child(4){transition-delay:.24s}
+@media (prefers-reduced-motion:reduce){.hero-in>*{animation:none}.cue span{animation:none}.film{height:auto}.film-sticky{position:relative;height:80vh}.film-frame{clip-path:none}.film-frame::after,.film-cap{opacity:1;transform:none}}
+@media (max-width:1000px){.proc{grid-template-columns:1fr 1fr}.sv{min-height:400px}}
+@media (max-width:640px){
+ .hbar{grid-template-columns:1fr 1fr;width:100%}.hb{padding:.8rem .9rem;border-left:0}.hb:nth-child(2n){border-left:1px solid rgba(255,255,255,.12)}.hb:nth-child(n+3){border-top:1px solid rgba(255,255,255,.12)}
+ .hb b{font-size:1.05rem}
+ .grt{font-size:.85rem}
+ .cue{display:none}
+ .proof-in{justify-content:center}.proof-l{width:100%;text-align:center}.proof img{height:48px}
+ .proc{grid-template-columns:1fr}
+ .film{height:160vh}
+ .sv{min-height:380px}
+}
 </style>
 </head>
 <body>
@@ -287,19 +350,25 @@ footer ul{list-style:none;display:grid;gap:.4rem}
    <path d="M17 15.5 90 9.5v10L17 22.5z" fill="#76d12e"/><path d="M17 22.5 90 19.5v1.6L17 24z" fill="#4f9a1c"/>
    <circle cx="18.5" cy="19" r="2.4" fill="#2b302c"/>
    <path d="M48 26 63 17" stroke="#c9d0cc" stroke-width="2.6"/><path d="M48 26 55 22" stroke="#7c837e" stroke-width="3.4"/>
-   <g transform="translate(57 12)"><path d="M3 .3c-1.4 0-2.4 1-2.4 2.2 0 .7.4 1.3 1 1.7-.4.3-.6.7-.6 1.2 0 .9.8 1.5 1.8 1.5h.1V8h.6V6.9h.1c1 0 1.8-.6 1.8-1.5 0-.5-.2-.9-.6-1.2.6-.4 1-1 1-1.7C5.4 1.3 4.4.3 3 .3z" fill="#101410"/></g>
-   <text x="64" y="17" font-family="Lexend" font-weight="800" font-size="4" fill="#101410">705.607.2684</text>
+   <g transform="translate(51 12.6)"><path d="M3 .3c-1.4 0-2.4 1-2.4 2.2 0 .7.4 1.3 1 1.7-.4.3-.6.7-.6 1.2 0 .9.8 1.5 1.8 1.5h.1V8h.6V6.9h.1c1 0 1.8-.6 1.8-1.5 0-.5-.2-.9-.6-1.2.6-.4 1-1 1-1.7C5.4 1.3 4.4.3 3 .3z" fill="#101410"/></g>
+   <text x="57.5" y="17.6" font-family="Lexend" font-weight="800" font-size="4" fill="#101410">705.607.2684</text>
    <rect x="38" y="5" width="21" height="20.5" rx="4" fill="#1b1f1c"/><rect x="40.2" y="7.2" width="16.6" height="11" rx="2.2" fill="#a9c9d8"/><path d="M41 8.5h5l-4 8.5h-1z" fill="#fff" opacity=".35"/>
    <rect x="39" y="18.5" width="19" height="7" rx="1.5" fill="#76d12e"/><text x="40.6" y="23.4" font-family="Lexend" font-weight="800" font-size="3.1" fill="#101410">BRAD'S</text>
    <rect x="39" y="3.6" width="19" height="2.2" rx="1" fill="#76d12e"/><circle cx="55" cy="2.6" r="1.4" fill="#f5a623"/>
   </g></svg>
   <div class="arm" id="arm">
    <div class="sec s1"><span class="decal"><svg viewBox="0 0 6 8"><path d="M3 .3c-1.4 0-2.4 1-2.4 2.2 0 .7.4 1.3 1 1.7-.4.3-.6.7-.6 1.2 0 .9.8 1.5 1.8 1.5h.1V8h.6V6.9h.1c1 0 1.8-.6 1.8-1.5 0-.5-.2-.9-.6-1.2.6-.4 1-1 1-1.7C5.4 1.3 4.4.3 3 .3z" fill="#101410"/></svg>BRAD'S TREE SERVICE · bradstreeservice.ca</span></div><div class="sec s2"></div><div class="sec s3"></div>
-   <svg class="head" viewBox="0 0 32 46"><rect x="10" y="0" width="6" height="7" rx="1" fill="#5fae24"/><rect x="8.5" y="6.5" width="9" height="4" rx="1.2" fill="#3a3f3b"/>
-    <rect x="9.5" y="13" width="9" height="30" rx="1" fill="#a8743f"/><path d="M10.5 15v26M17 14v27" stroke="#83592f" stroke-width=".8"/><ellipse cx="14" cy="43" rx="4.5" ry="1.7" fill="#ecc993"/><ellipse cx="14" cy="43" rx="2.2" ry=".8" fill="none" stroke="#c99a5c" stroke-width=".5"/>
-    <rect x="6" y="10" width="16" height="17" rx="2" fill="#f26a1b"/><rect x="7.5" y="12" width="13" height="2" fill="#d9531a"/>
-    <path d="M7 15C1 15.5 1 24 7 25M21 15c6 .5 6 9 0 10" fill="none" stroke="#e2491c" stroke-width="3"/><path d="M7 15C1 15.5 1 24 7 25" fill="none" stroke="#fff" stroke-width=".8" opacity=".5"/>
-    <path d="M21 28h9" stroke="#c9d0cc" stroke-width="2.2" stroke-linecap="round"/><rect x="18" y="26" width="5" height="4" rx="1" fill="#2b302c"/>
+   <svg class="head" viewBox="0 0 54 50">
+    <rect x="31" y="1.5" width="11" height="44" rx="1" fill="#8b6a49"/><path d="M33 4v39M36.5 3v41M40 4v38" stroke="#6e5238" stroke-width=".7"/>
+    <ellipse cx="36.5" cy="2" rx="5.5" ry="1.6" fill="#e7c48f"/><ellipse cx="36.5" cy="45.5" rx="5.5" ry="1.8" fill="#ecc993"/><ellipse cx="36.5" cy="45.5" rx="2.6" ry=".8" fill="none" stroke="#c99a5c" stroke-width=".5"/>
+    <rect x="0" y="11" width="6" height="7" rx="1" fill="#5fae24"/><path d="M3 11c1-4 6-4 7 0M4 18c1 3 5 3 6 0" fill="none" stroke="#1b1d1b" stroke-width=".9"/>
+    <rect x="5" y="9" width="7" height="11" rx="1.2" fill="#2b302c"/><rect x="6.5" y="11" width="4" height="1.2" fill="#555b56"/>
+    <rect x="11.5" y="6" width="15" height="17" rx="1.6" fill="#f26a1b"/><rect x="11.5" y="6" width="15" height="2.2" rx="1" fill="#ff8a45"/><rect x="11.5" y="20.5" width="15" height="2.5" fill="#d9531a"/>
+    <text x="12.8" y="15.6" font-family="Lexend" font-weight="800" font-size="3.6" fill="#141414">CS750</text><text x="13.2" y="19" font-family="Lexend" font-weight="600" font-size="2.2" fill="#141414">smart</text>
+    <path d="M26 8.5h10c5.5 0 8.5 1.6 8.5 4.4 0 1.9-1.4 3-3.4 3h-2.2c1-.9 1.1-2.6-1-3.2-1.2-.4-2.5-.5-3.9-.5H26z" fill="#f26a1b"/><path d="M26 8.5h10c5.5 0 8.5 1.6 8.5 4.4" fill="none" stroke="#ff8a45" stroke-width=".7"/>
+    <path d="M26 24h10c5.5 0 8.5 1.6 8.5 4.4 0 1.9-1.4 3-3.4 3h-2.2c1-.9 1.1-2.6-1-3.2-1.2-.4-2.5-.5-3.9-.5H26z" fill="#f26a1b"/><path d="M26 24h10c5.5 0 8.5 1.6 8.5 4.4" fill="none" stroke="#ff8a45" stroke-width=".7"/>
+    <rect x="17" y="23" width="10.5" height="8" rx="1.2" fill="#e25f17"/><rect x="18" y="25" width="5" height="1" fill="#b84a12"/>
+    <path d="M27 32.6h15" stroke="#cfd5d1" stroke-width="1.6" stroke-linecap="round"/><path d="M28 32.6h13" stroke="#7c837e" stroke-width=".5" stroke-dasharray="1 .8"/>
    </svg>
   </div>
  </div>
@@ -310,6 +379,7 @@ footer ul{list-style:none;display:grid;gap:.4rem}
  <img class="poster" src="media/hero-poster.jpg" alt="Brad's Tree Service arborist cutting a limb with a chainsaw in Barrie" width="1280" height="720">
  <video id="heroVid" muted loop playsinline preload="none" poster="media/hero-poster.jpg" aria-hidden="true"><source src="media/hero.mp4" type="video/mp4"></video>
  <div class="wrap hero-in">
+  <a class="grt" href="https://maps.google.com/?cid=12201210754367564112" rel="noopener"><svg class="g gw" viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg><b>4.9</b><span class="st" aria-hidden="true">★★★★★</span><span>811 Google reviews</span></a>
   <span class="kick">ISA Certified Arborists · Family-run since 2017</span>
   <h1>Barrie's crew for the <em>tough</em> trees.</h1>
   <p class="sub">Dangerous and difficult removals over houses, pools, garages and power lines, plus pruning, stump grinding and 24/7 storm response across Simcoe County. No tree is too tall, no task too small.</p>
@@ -317,14 +387,23 @@ footer ul{list-style:none;display:grid;gap:.4rem}
    <a class="btn btn-call" href="tel:+17056072684"><svg><use href="#i-phone"/></svg>Call (705) 607-2684</a>
    <a class="btn btn-quote" href="#quote"><svg><use href="#i-clip"/></svg>Get a free estimate</a>
   </div>
-  <div class="trust">
-   <span class="chip"><svg><use href="#i-clock"/></svg>24/7 emergency call-outs</span>
-   <span class="chip"><svg><use href="#i-shield"/></svg>$5M liability + WSIB</span>
-   <span class="chip"><svg><use href="#i-award"/></svg>Barrie's Top 3 Tree Service since 2017</span>
+  <div class="hbar">
+   <div class="hb"><div><b>ISA</b><small>Certified Arborists</small></div></div>
+   <div class="hb"><div><b>$5M</b><small>Liability + WSIB</small></div></div>
+   <div class="hb"><div><b>24/7</b><small>Emergency service</small></div></div>
+   <div class="hb"><div><b>Top 3</b><small>In Barrie since 2017</small></div></div>
   </div>
  </div>
+  <a class="cue" href="#services" aria-label="Scroll down"><span></span></a>
 </section>
 <div class="hivis" aria-hidden="true"></div>
+<div class="proof"><div class="wrap proof-in">
+ <span class="proof-l">Certified, insured and award-winning</span>
+ <img src="img/isa-logo-800.webp" alt="ISA Certified Arborist" loading="lazy" width="800" height="1229">
+ <img src="img/badge-3br-2024.webp" alt="Three Best Rated Best Business of 2024, Barrie" loading="lazy" width="400" height="357">
+ <img src="img/ig-rc-2020-800.webp" alt="Barrie Advance Readers' Choice 2020 winner" loading="lazy" width="800" height="600">
+ <a class="proof-g" href="https://maps.google.com/?cid=12201210754367564112" rel="noopener"><svg class="g" viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg><b>4.9</b><span class="st">★★★★★</span><small>811 Google reviews</small></a>
+</div></div>
 
 <section id="services">
  <div class="wrap">
@@ -335,22 +414,33 @@ footer ul{list-style:none;display:grid;gap:.4rem}
   <div class="sv-grid">
    <article class="sv rv"><figure><img src="img/climber-sky-800.webp" srcset="img/climber-sky-800.webp 800w,img/climber-sky-1600.webp 1600w" sizes="(max-width:640px) 100vw,400px" alt="Brad's Tree Service climber rigging a limb against the sky" loading="lazy" width="800" height="450"><span class="tag hot">Most called for</span></figure>
     <div class="sv-b"><h3>Dangerous tree removal</h3><p>Leaners over the house, trees by power lines, tight backyards, over pools and garages. Rigged and lowered piece by piece with no damage to your property.</p>
-     <div class="sv-cta"><a class="btn btn-call" href="tel:+17056072684">Call now</a><a class="btn btn-quote" href="#quote">Free estimate</a></div></div></article>
+     <a class="more" href="#quote">Free estimate <span aria-hidden="true">&rarr;</span></a></div></article>
    <article class="sv rv"><figure><img src="img/climber-mitch-800.webp" alt="Arborist pruning a mature tree in Barrie" loading="lazy" width="800" height="533"><span class="tag">ISA Standards</span></figure>
     <div class="sv-b"><h3>Pruning &amp; hedge trimming</h3><p>Dead and overgrown limbs out, structure in. Pruned to ISA standards to keep your trees healthy and help prevent insects, decay and disease.</p>
-     <div class="sv-cta"><a class="btn btn-call" href="tel:+17056072684">Call now</a><a class="btn btn-quote" href="#quote">Free estimate</a></div></div></article>
+     <a class="more" href="#quote">Free estimate <span aria-hidden="true">&rarr;</span></a></div></article>
    <article class="sv rv"><figure><img src="img/stump-before-after-800.webp" alt="Stump before and after grinding below grade" loading="lazy" width="786" height="386"><span class="tag">Before / after</span></figure>
     <div class="sv-b"><h3>Stump grinding</h3><p>Ground below grade so you can lay sod or seed. The stump is never pulled, so the ground around it stays intact.</p>
-     <div class="sv-cta"><a class="btn btn-call" href="tel:+17056072684">Call now</a><a class="btn btn-quote" href="#quote">Free estimate</a></div></div></article>
+     <a class="more" href="#quote">Free estimate <span aria-hidden="true">&rarr;</span></a></div></article>
    <article class="sv rv"><figure><img src="img/ig-crane-800.webp" alt="Crane lifting a storm-damaged tree off a house after the ice storm" loading="lazy" width="800" height="1000" style="object-position:center 30%"><span class="tag hot">24 / 7</span></figure>
     <div class="sv-b"><h3>Emergency &amp; storm work</h3><p>Trees on roofs, cars and driveways after wind and ice. We answer around the clock and take the most dangerous calls first.</p>
-     <div class="sv-cta"><a class="btn btn-call" href="tel:+17056072684">Call 24/7</a><a class="btn btn-quote" href="#quote">Send photos</a></div></div></article>
+     <a class="more" href="#quote">Send photos <span aria-hidden="true">&rarr;</span></a></div></article>
    <article class="sv rv"><figure><img src="img/chipper-green-800.webp" alt="Brad's commercial brush chipper on a job site" loading="lazy" width="800" height="600"><span class="tag">Clean finish</span></figure>
     <div class="sv-b"><h3>Wood &amp; brush chipping</h3><p>Commercial chippers on every crew, so brush and wood leave with us and your yard is left raked and clean.</p>
-     <div class="sv-cta"><a class="btn btn-call" href="tel:+17056072684">Call now</a><a class="btn btn-quote" href="#quote">Free estimate</a></div></div></article>
+     <a class="more" href="#quote">Free estimate <span aria-hidden="true">&rarr;</span></a></div></article>
    <article class="sv rv"><figure><img src="img/ig-merlo-snow-800.webp" alt="Brad's Merlo telehandler with grapple saw removing a tree in winter" loading="lazy" width="800" height="1000" style="object-position:center 35%"><span class="tag">Machine-assisted</span></figure>
     <div class="sv-b"><h3>Merlo removals</h3><p>Big trees in tough spots, taken down with our Merlo Roto and grapple saw. Fewer climbs over your roof, faster and tidier jobs.</p>
-     <div class="sv-cta"><a class="btn btn-call" href="tel:+17056072684">Call now</a><a class="btn btn-quote" href="#merlo">See it work</a></div></div></article>
+     <a class="more" href="#merlo">See it work <span aria-hidden="true">&rarr;</span></a></div></article>
+  </div>
+  <div class="cta-row rv" style="justify-content:center;margin-top:2.6rem"><a class="btn btn-call" href="tel:+17056072684"><svg><use href="#i-phone"/></svg>Call (705) 607-2684</a><a class="btn btn-quote" href="#quote"><svg><use href="#i-clip"/></svg>Get a free estimate</a></div>
+ </div>
+</section>
+
+<section class="film" id="film" aria-label="Brad's Merlo at work">
+ <div class="film-sticky">
+  <div class="film-frame" id="filmFrame">
+   <video muted loop playsinline preload="none" poster="media/merlo-film.jpg" data-src="media/merlo-film.mp4"></video>
+   <div class="film-cap"><span class="kick">On the job in Simcoe County</span><h2>The machine that changes how big trees come down.</h2>
+    <div class="cta-row"><a class="btn btn-call" href="tel:+17056072684"><svg><use href="#i-phone"/></svg>Call (705) 607-2684</a><a class="btn btn-quote" href="#quote">Free estimate</a></div></div>
   </div>
  </div>
 </section>
@@ -408,6 +498,19 @@ footer ul{list-style:none;display:grid;gap:.4rem}
    <div class="stat rv"><svg class="rings"><use href="#rings"/></svg><div class="n">$5M</div><div class="l">Liability coverage, plus WSIB</div></div>
    <div class="stat rv"><svg class="rings"><use href="#rings"/></svg><div class="n">24/7</div><div class="l">Emergency call-outs, every day</div></div>
   </div>
+ </div>
+</section>
+
+<section class="process" id="process">
+ <div class="wrap">
+  <div class="sv-head rv"><div><span class="kick">How it works</span><h2 style="margin-top:.8rem">From first call to a clean yard.</h2></div>
+   <div class="cta-row" style="margin-top:0"><a class="btn btn-call" href="tel:+17056072684"><svg><use href="#i-phone"/></svg>Call now</a><a class="btn btn-quote" href="#quote">Free estimate</a></div></div>
+  <ol class="proc">
+   <li class="rv"><h3>Call, text or send photos</h3><p>Tell us what is going on. For storm damage, photos help us triage the most dangerous jobs first.</p></li>
+   <li class="rv"><h3>Free on-site estimate</h3><p>Brad comes out, looks at the tree with you and gives you a straight price. Every tree and yard is different, so we never quote blind.</p></li>
+   <li class="rv"><h3>Crew day</h3><p>A full crew with chippers, trucks, climbing and rigging gear and, when the job suits it, the Merlo.</p></li>
+   <li class="rv"><h3>Clean yard</h3><p>Brush chipped, wood hauled or stacked if you want it, everything raked. Stumps ground below grade on request.</p></li>
+  </ol>
  </div>
 </section>
 
@@ -558,7 +661,7 @@ footer ul{list-style:none;display:grid;gap:.4rem}
  function onScroll(){
   var y=scrollY,h=document.documentElement.scrollHeight-innerHeight,p=h>0?Math.min(1,y/h):0;
   hd.classList.toggle('solid',y>40);
-  var max=hd.clientWidth-92-34;arm.style.width=(Math.max(6,max*p))+'px';
+  var max=hd.clientWidth-90-54;arm.style.width=(Math.max(6,max*p))+'px';
  }
  addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
  document.querySelectorAll('#nav a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('nav').classList.remove('open')})});
@@ -566,7 +669,11 @@ footer ul{list-style:none;display:grid;gap:.4rem}
  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
  var vio=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){if(v.dataset.src&&!v.src){v.src=v.dataset.src}if(!rm)v.play().catch(function(){})}else{v.pause()}})},{threshold:.25});
- document.querySelectorAll('.reel video').forEach(function(v){vio.observe(v)});
+ document.querySelectorAll('.reel video,#filmFrame video').forEach(function(v){vio.observe(v)});
+ var film=document.getElementById('film'),ff=document.getElementById('filmFrame');
+ function filmFx(){var r=film.getBoundingClientRect(),span=r.height-innerHeight,p=span>0?Math.min(1,Math.max(0,-r.top/(span*.62))):1;if(rm)p=1;
+  var m=innerWidth<640?.6:1;ff.style.setProperty('--fi',((1-p)*14*m)+'%');ff.style.setProperty('--fj',((1-p)*16*m)+'%');ff.style.setProperty('--fr',((1-p)*16)+'px');ff.style.setProperty('--fp',p);ff.style.setProperty('--fo',Math.min(1,Math.max(0,(p-.55)/.35)))}
+ addEventListener('scroll',filmFx,{passive:true});addEventListener('resize',filmFx);filmFx();
  var hv=document.getElementById('heroVid');
  if(!rm){addEventListener('load',function(){hv.preload='auto';hv.load();hv.play().then(function(){document.querySelector('.hero .poster').style.display='none'}).catch(function(){})})}
 })();
