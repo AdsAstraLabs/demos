@@ -1202,6 +1202,10 @@ section:has(.next){padding-bottom:clamp(2.4rem,5vw,3.4rem)}
 @media (prefers-reduced-motion:reduce){.pain{animation:none}}
 #bmap{height:440px}
 @media (max-width:640px){#bmap{height:320px}}
+.map-back{display:none;font:700 .78rem/1 Barlow,sans-serif;color:#0b0d0b;background:#94e04c;border:0;border-radius:999px;padding:.5rem .8rem;cursor:pointer;box-shadow:0 6px 14px -6px rgba(0,0,0,.7)}
+#bmap.zoomed .map-back{display:block}
+.map-hint{position:absolute;left:14px;bottom:14px;z-index:500;font:700 .7rem/1 Barlow,sans-serif;letter-spacing:.06em;color:var(--mut);background:rgba(12,14,12,.8);padding:.4rem .65rem;border-radius:999px;border:1px solid var(--line);pointer-events:none;transition:opacity .3s}
+.mapbox:has(#bmap.zoomed) .map-hint{opacity:0}
 </style>
 </head>
 <body>
@@ -1415,7 +1419,7 @@ section:has(.next){padding-bottom:clamp(2.4rem,5vw,3.4rem)}
    <span class="kick">08 · Book a demo</span>
    <h2 style="margin-top:.8rem">Let's talk machines.</h2>
    <p class="lede" style="margin-top:1rem">Tell me about your crew and the trees you take down. I'll set you up with a hands-on demo and real numbers for your business.</p>
-   <div class="mapbox"><div class="map-tag"><svg><use href="#i-leaf"/></svg>Coast to coast</div><div id="bmap" role="img" aria-label="Map of Canada showing Roto crews and demo locations"></div><div class="map-legend"><span><i class="lg-pin"></i>Merlo crews &amp; demo days</span></div></div>
+   <div class="mapbox"><div class="map-tag"><svg><use href="#i-leaf"/></svg>Coast to coast</div><div id="bmap" role="img" aria-label="Map of Canada showing Roto crews and demo locations"></div><div class="map-hint">Hover Ontario to zoom in</div><div class="map-legend"><span><i class="lg-pin"></i>Merlo crews &amp; demo days</span></div></div>
    <div class="callcard"><div style="font-weight:800;color:#c8d6cb">Call or text Greg</div><a class="num" href="tel:+12267528440">226-752-8440</a><dl><dt>Email</dt><dd><a href="mailto:gregory.scott@manulift.ca">gregory.scott@manulift.ca</a></dd><dt>Instagram</dt><dd><a href="https://www.instagram.com/grapplesawgreg.merlo/">@grapplesawgreg.merlo</a></dd><dt>Facebook</dt><dd><a href="https://www.facebook.com/1105215669333204">Grapple Saw Greg</a></dd></dl></div>
   </div>
   <form class="q rv" onsubmit="event.preventDefault();var b=this.querySelector('button');b.textContent='Demo only, not sent';b.disabled=true">
@@ -1514,6 +1518,15 @@ section:has(.next){padding-bottom:clamp(2.4rem,5vw,3.4rem)}
    var icon=L.divIcon({className:'',html:'<div class="bpin"><span class="pr"></span><span class="pb"></span><img src="img/greg-face-256.png" alt=""></div>',iconSize:[58,70],iconAnchor:[29,58]});
    m.createPane('gregp').style.zIndex=350;L.marker([43.68,-79.9],{icon:icon,keyboard:false,pane:'gregp'}).addTo(m).bindTooltip('Greg, Southern Ontario',{permanent:true,direction:'top',offset:[0,-58],className:'yard-l'});
    m.fitBounds(grp,{padding:[30,30]});
+   /* hover (or tap) Southern Ontario to zoom in on the Ontario crews */
+   var home=null;m.whenReady(function(){home={c:m.getCenter(),z:m.getZoom()}});
+   var onB=L.latLngBounds([[42.0,-83.6],[46.2,-74.8]]),onZ=false;
+   var hitB=L.latLngBounds([[41.6,-84.6],[46.8,-74.2]]);
+   function zin(){if(onZ)return;onZ=true;m.flyToBounds(onB,{padding:[24,24],duration:.9});mapEl.classList.add('zoomed')}
+   function zout(){if(!onZ||!home)return;onZ=false;m.flyTo(home.c,home.z,{duration:.8});mapEl.classList.remove('zoomed')}
+   var t=null;function over(ll){if(hitB.contains(ll)){clearTimeout(t);t=null;zin()}else if(onZ&&!t){t=setTimeout(function(){t=null;zout()},350)}}
+   m.on('mousemove',function(e){over(e.latlng)});m.on('click',function(e){if(hitB.contains(e.latlng))zin()});m.getContainer().addEventListener('mouseleave',function(){clearTimeout(t);t=null;zout()});
+   var rb=L.control({position:'bottomleft'});rb.onAdd=function(){var d=L.DomUtil.create('button','map-back');d.type='button';d.textContent='← All of Canada';L.DomEvent.on(d,'click',function(e){L.DomEvent.stop(e);zout()});return d};rb.addTo(m);
   };document.body.appendChild(sc);},{rootMargin:'400px'});mio.observe(mapEl);}
  var hv=document.getElementById('heroVid');
  if(!rm){addEventListener('load',function(){hv.preload='auto';hv.load();hv.play().then(function(){document.querySelector('.hero .poster').style.display='none'}).catch(function(){})})}
