@@ -1091,6 +1091,68 @@ section:has(.next){padding-bottom:clamp(2.4rem,5vw,3.4rem)}
 .next{margin-top:clamp(2.2rem,4.5vw,3.2rem)}
 @media (max-width:760px){.pains{grid-template-columns:1fr}.pain .pn{font-size:2.1rem}}
 @media (prefers-reduced-motion:reduce){.next i{animation:none}}
+/* v6: PROLOGUE + PREMIUM CREDENTIALS + OLD-WAY COMPARISON (Luke: "badges look cheap", "cannot feel cheap") */
+.trust-b{display:none!important}
+.intro{background:radial-gradient(60% 70% at 15% 40%,rgba(148,224,76,.07),transparent 60%),var(--bg2)!important;padding:clamp(4.5rem,9vw,7rem) 0 clamp(3rem,6vw,4.5rem)}
+.intro-grid{display:grid;grid-template-columns:auto 1fr;gap:clamp(2.5rem,6vw,6rem);align-items:center;max-width:1080px}
+.in-av{position:relative;display:flex;flex-direction:column;align-items:center;gap:1.1rem}
+.in-av .pf-ring{width:clamp(200px,22vw,280px);padding:3px}
+.in-av .pf-ring::before{animation-duration:14s}
+.in-av .pf-ring{height:clamp(200px,22vw,280px);flex:none}
+.in-av .pf-ring img{border:6px solid var(--bg2);width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 22%;display:block}
+.in-badge{position:absolute;right:-14px;top:clamp(130px,15vw,190px);width:clamp(78px,8vw,98px);height:auto;border-radius:50%;box-shadow:0 0 0 3px var(--bg2),0 14px 30px -10px rgba(0,0,0,.8);transform:rotate(-8deg);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.in-av:hover .in-badge{transform:rotate(4deg) scale(1.06)}
+.in-h{font-size:clamp(2.3rem,5vw,3.9rem)!important;margin:.9rem 0 1.1rem;max-width:13ch}
+.in-gsg{color:#94e04c;background:linear-gradient(#f26a1b,#f26a1b) 0 92%/0 4px no-repeat;transition:background-size 1.2s .5s cubic-bezier(.2,.7,.2,1)}
+.rv.in .in-gsg{background-size:100% 4px}
+.in-p{font-size:clamp(1.05rem,1.4vw,1.2rem);line-height:1.6;color:var(--mut);max-width:54ch}
+.in-stats{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,auto);justify-content:start;margin:2rem 0 0;border-top:1px solid var(--line)}
+.in-stats li{padding:1.1rem 2.4rem 0 0;margin-right:2.4rem;border-right:1px solid var(--line)}
+.in-stats li:last-child{border-right:0;margin-right:0}
+.in-stats b{display:block;font:800 clamp(1.6rem,2.6vw,2.2rem)/1 Barlow,sans-serif;letter-spacing:-.04em;color:var(--tx)}
+.in-stats b .ct-n{font:inherit;color:inherit}
+.in-stats small{display:block;margin-top:.45rem;font:700 .68rem/1.2 Barlow,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.in-cta{display:flex;flex-wrap:wrap;align-items:center;gap:1.4rem;margin-top:2rem}
+.in-handle{display:inline-flex;align-items:center;gap:.5rem;color:var(--tx);text-decoration:none;font-weight:600;opacity:.8;transition:opacity .2s,color .2s}
+.in-handle svg{width:18px;height:18px}
+.in-handle:hover{opacity:1;color:#94e04c}
+/* credentials plate: typographic, hairline, no icon blobs */
+.creds{display:grid;grid-template-columns:repeat(4,1fr);margin-top:clamp(3rem,6vw,4.5rem);border-block:1px solid var(--line)}
+.cr{position:relative;padding:1.5rem 1.4rem;border-left:1px solid var(--line);transition:background .35s}
+.cr:first-child{border-left:0}
+.cr::after{content:"";position:absolute;left:1.4rem;right:1.4rem;top:-1px;height:1px;background:linear-gradient(90deg,#94e04c,#f26a1b);transform:scaleX(0);transform-origin:0 50%;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.cr:hover{background:rgba(255,255,255,.02)}.cr:hover::after{transform:scaleX(1)}
+.cr small{display:block;font:700 .64rem/1.2 Barlow,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#94e04c;margin-bottom:.55rem}
+.cr b{display:block;color:var(--tx);line-height:1;font-family:Barlow,sans-serif}
+.cr span{display:block;margin-top:.5rem;font-size:.8rem;line-height:1.35;color:var(--mut)}
+.cr-ocaa{font-weight:800!important;font-size:1.65rem;letter-spacing:.22em}
+.cr-mt{font:italic 800 1.7rem/1 "Barlow Condensed",sans-serif!important;letter-spacing:.02em;text-transform:uppercase}
+.cr-merlo{font-weight:800!important;font-size:1.75rem;letter-spacing:-.03em}
+.cr-wt{font:700 1.35rem/1.05 "Barlow Condensed",sans-serif!important;letter-spacing:.06em;text-transform:uppercase}
+.creds-sm{margin-top:1.8rem;grid-template-columns:repeat(4,1fr)}
+.creds-sm .cr{padding:1.1rem .9rem}.creds-sm .cr::after{left:.9rem;right:.9rem}
+.creds-sm .cr-ocaa{font-size:1.25rem}.creds-sm .cr-mt{font-size:1.3rem}.creds-sm .cr-merlo{font-size:1.35rem}.creds-sm .cr-wt{font-size:1.05rem}
+.crews-line{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.5rem 1rem;margin-top:1.8rem;color:var(--tx);font-weight:700;font-size:.92rem;opacity:.85}
+.crews-line span{width:100%;text-align:center;font:700 .64rem/1 Barlow,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin-bottom:.3rem}
+.crews-line i{width:4px;height:4px;border-radius:50%;background:#94e04c}
+/* chapter 01: quieter pain cards + comparison */
+.pain .pn{font:700 .72rem/1 Barlow,sans-serif!important;letter-spacing:.16em;color:#f26a1b!important;-webkit-text-stroke:0!important;margin-bottom:1rem}
+.pain .pn{text-transform:uppercase}.pain .pn::before{content:"Pain ";}
+.vs{margin-top:2.6rem;padding:clamp(1.4rem,3vw,2rem);border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.vs-row{display:grid;grid-template-columns:170px 1fr 150px;align-items:center;gap:1.2rem;padding:.7rem 0}
+.vs-l{font:700 .78rem/1.2 Barlow,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.vs-v{font:800 1.05rem/1 Barlow,sans-serif;color:var(--tx);text-align:right}
+.vs-bar{height:10px;border-radius:999px;background:rgba(255,255,255,.05);overflow:hidden}
+.vs-bar i{display:block;height:100%;width:0;border-radius:999px;transition:width 1.6s cubic-bezier(.2,.7,.2,1) .2s}
+.vs-bar.old i{background:repeating-linear-gradient(-45deg,#6b4a36 0 8px,#5a3d2c 8px 16px)}
+.vs-bar.new i{background:linear-gradient(90deg,#94e04c,#c6f58f);box-shadow:0 0 14px rgba(148,224,76,.5);transition-delay:.7s}
+.vs.in .vs-bar.old i{width:100%}.vs.in .vs-bar.new i{width:24%}
+.vs-row:nth-child(2) .vs-v{color:#94e04c}
+.vs-n{margin-top:1rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--mut);font-size:.95rem}
+.vs-n b{color:var(--tx)}
+@media (max-width:900px){.intro-grid{grid-template-columns:1fr;justify-items:center;text-align:center}.in-h{margin-inline:auto}.in-p{margin-inline:auto}.in-stats{justify-content:center}.in-cta{justify-content:center}.creds,.creds-sm{grid-template-columns:1fr 1fr}.cr:nth-child(3){border-left:0}.cr:nth-child(n+3){border-top:1px solid var(--line)}}
+@media (max-width:640px){.in-stats li{padding-right:1rem;margin-right:1rem}.in-stats b{font-size:1.35rem}.in-stats small{font-size:.58rem}.vs-row{grid-template-columns:1fr auto;gap:.5rem .8rem}.vs-bar{grid-column:1/-1;grid-row:2}.cr{padding:1.1rem .9rem}.cr-ocaa{font-size:1.3rem}.cr-mt{font-size:1.35rem}.cr-merlo{font-size:1.4rem}.cr-wt{font-size:1.05rem}}
+@media (prefers-reduced-motion:reduce){.vs-bar i{transition:none}.in-gsg{transition:none;background-size:100% 4px}}
 @media (max-width:640px){.gsays{border-radius:18px}.hivest{height:12px}.hivest::before{height:4px}}
 @media (prefers-reduced-motion:reduce){.hivest::after,.machines::after,.greg::after{animation:none}}
 @media (prefers-reduced-motion:reduce){.pf-ring,.pf-hl span,.mc,.btn{transition:none}.btn-call::after,.pf-ring::before,.kick::before,.pf-live i,.hero video,.hero .poster{animation:none!important}.hero .btn-call.cta2,.hd-call,.pf-btns .btn-call,.mbar .btn-call,.tapcall,#contact form.q button{animation:none!important}}
@@ -1120,6 +1182,7 @@ section:has(.next){padding-bottom:clamp(2.4rem,5vw,3.4rem)}
 
 <main>
 <nav class="rail" aria-label="Chapters">
+ <a href="#hi" data-c="hi"><i></i><span>Prologue</span></a>
  <a href="#old" data-c="old"><i></i><span>01 The old way</span></a>
  <a href="#why" data-c="why"><i></i><span>02 The shift</span></a>
  <a href="#stories" data-c="stories"><i></i><span>03 The proof</span></a>
@@ -1146,40 +1209,33 @@ section:has(.next){padding-bottom:clamp(2.4rem,5vw,3.4rem)}
 </section>
 <div class="ticker" aria-label="Recent job times"><div><span><b>30 min</b>tree removal, schoolside</span><span><b>52 min</b>tactical maple</span><span><b>1.5 hr</b>roadside poplar</span><span><b>120 ft</b>from tree to chipper</span><span><b>First</b>R50.35 S Plus on tree removal in Canada</span><span><b>One lane</b>no shoulder, no problem</span><span><b>Fresh</b>grapple saws ready for delivery</span><span><b>30 min</b>tree removal, schoolside</span><span><b>52 min</b>tactical maple</span><span><b>1.5 hr</b>roadside poplar</span><span><b>120 ft</b>from tree to chipper</span><span><b>First</b>R50.35 S Plus on tree removal in Canada</span><span><b>One lane</b>no shoulder, no problem</span><span><b>Fresh</b>grapple saws ready for delivery</span></div></div>
 
-<section class="prof" aria-label="Grapple Saw Greg profile">
- <div class="wrap">
-  <div class="pf rv">
-   <a class="pf-av" href="#greg" aria-label="Meet Greg"><span class="pf-ring"><img src="img/greg-truck.webp" alt="Greg Scott" width="640" height="800"></span></a>
-   <div class="pf-main">
-    <div class="pf-top">
-     <h2 class="pf-name">grapplesawgreg<span>.merlo</span><em class="pf-tag">Merlo specialist</em></h2>
-     <span class="pf-live"><i></i>Booking demo days now</span>
-     <div class="pf-btns"><a class="btn btn-call" href="#contact"><svg><use href="#i-clip"/></svg>Book a demo</a><a class="btn btn-quote" href="sms:+12267528440">Message</a><a class="btn btn-quote pf-ig" href="https://www.instagram.com/grapplesawgreg.merlo/" rel="noopener" aria-label="Follow on Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>Follow</a></div>
-    </div>
-    <ul class="pf-stats">
-     <li><b><span data-count="30" data-from="90">30</span> min</b><span>fastest removal</span></li>
-     <li><b>R50.26&ndash;35</b><span>Roto S Plus range</span></li>
-     <li><b>BC &rarr; NS</b><span>coast to coast</span></li>
-    </ul>
-    <p class="pf-bio"><b>Greg Scott</b> &middot; National Urban Forestry Specialist<br>Merlo Roto + CS750 grapple saw for Canadian tree pros. Hands-on demos, straight answers. OCAA Board of Directors.<br><a href="tel:+12267528440">Call or text 226-752-8440</a></p>
-    <p class="pf-crews"><span class="pf-dots" aria-hidden="true"><i></i><i></i><i></i></span>Running Roto: <b>Brad's Tree Service</b>, <b>Ontario's Choice</b>, <b>CLC Tree Services</b>, <b>All Green Tree Care</b> + <b>Cam Chitty Arborist</b></p>
-   </div>
+<section class="intro" id="hi" aria-label="Meet Grapple Saw Greg">
+ <div class="wrap intro-grid">
+  <div class="in-av rv">
+   <span class="pf-ring"><img src="img/greg-truck.webp" alt="Greg Scott, Grapple Saw Greg" width="640" height="800"></span>
+   <img class="in-badge" src="img/greg-badge-480.webp" alt="" width="480" height="480" loading="lazy">
+   <span class="pf-live"><i></i>Booking demo days now</span>
   </div>
-  <nav class="pf-hl rv" aria-label="Highlights">
-   <a href="#why"><span><img src="img/grapple-trunk-800.webp" alt="" loading="lazy"></span>Why Roto</a>
-   <a href="#machines"><span><img src="img/roto-outriggers-800.webp" alt="" loading="lazy"></span>Machines</a>
-   <a href="#stories"><span><img src="img/roto-sunset-lift-800.webp" alt="" loading="lazy"></span>Stories</a>
-   <a href="#demo"><span><img src="img/ig-184.webp" alt="" loading="lazy"></span>Demo days</a>
-   <a href="#reels"><span><img src="img/ig-111.webp" alt="" loading="lazy"></span>Reels</a>
-   <a href="#greg"><span><img src="img/greg-hivis.webp" alt="" loading="lazy"></span>Meet Greg</a>
-  </nav>
-  <ul class="trust-b tb-strip rv" aria-label="Greg's affiliations">
- <li><span class="tb-i"><svg><use href="#i-award"/></svg></span><span><b>OCAA Board of Directors</b><small>Ontario Commercial Arborists Association</small></span></li>
- <li><span class="tb-i"><svg><use href="#i-shield"/></svg></span><span><b>Manulift Telescopic</b><small>National Urban Forestry Specialist</small></span></li>
- <li><span class="tb-i"><svg><use href="#i-check"/></svg></span><span><b>Merlo Roto specialist</b><small>R50.26 to R50.35 S Plus</small></span></li>
- <li><span class="tb-i"><svg><use href="#i-leaf"/></svg></span><span><b>Westtech Woodcracker</b><small>CS750 grapple saw</small></span></li>
- <li><span class="tb-i"><svg><use href="#i-clip"/></svg></span><span><b>Certified used Merlo</b><small>Deals on Roto + fixed chassis</small></span></li>
-</ul>
+  <div class="in-txt rv">
+   <span class="kick">Prologue · Hey, I'm Greg</span>
+   <h2 class="in-h">They call me <span class="in-gsg">Grapple Saw Greg.</span></h2>
+   <p class="in-p">I spend my days on job sites across Canada with crews putting a Merlo Roto and a grapple saw to work. Fewer climbs, faster removals, safer crews. This is how tree removal is changing, and how your crew gets in the seat.</p>
+   <ul class="in-stats">
+    <li><b><span class="ct-n" data-count="30" data-from="90">30</span> min</b><small>Fastest removal so far</small></li>
+    <li><b>R50.26&ndash;35</b><small>Roto S Plus range</small></li>
+    <li><b>BC &rarr; NS</b><small>Crews coast to coast</small></li>
+   </ul>
+   <div class="in-cta"><a class="btn btn-call" href="#contact"><svg><use href="#i-clip"/></svg>Book a demo</a><a class="in-handle" href="https://www.instagram.com/grapplesawgreg.merlo/" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>@grapplesawgreg.merlo</a></div>
+  </div>
+ </div>
+ <div class="wrap">
+  <div class="creds rv" aria-label="Credentials">
+   <div class="cr"><small>Board of Directors</small><b class="cr-ocaa">OCAA</b><span>Ontario Commercial Arborists Association</span></div>
+   <div class="cr"><small>National Urban Forestry Specialist</small><b class="cr-mt">Manulift</b><span>Merlo telehandlers in Canada</span></div>
+   <div class="cr"><small>Roto specialist</small><b class="cr-merlo">Merlo</b><span>R50.26 to R50.35 S Plus</span></div>
+   <div class="cr"><small>Grapple saw</small><b class="cr-wt">Westtech Woodcracker</b><span>CS750</span></div>
+  </div>
+  <p class="crews-line"><span>Running Roto with Greg</span>Brad's Tree Service<i></i>Ontario's Choice<i></i>CLC Tree Services<i></i>All Green Tree Care<i></i>Cam Chitty Arborist</p>
  </div>
 </section>
 <div class="hivest" aria-hidden="true"></div>
@@ -1193,6 +1249,12 @@ section:has(.next){padding-bottom:clamp(2.4rem,5vw,3.4rem)}
    <div class="pain"><span class="pn">01</span><b>A climber in the canopy</b><p>Your best guy hanging over a roof, a deck or a power line, for hours.</p></div>
    <div class="pain"><span class="pn">02</span><b>Every piece rigged</b><p>Ropes, blocks and a ground crew on every cut. Slow, heavy and one mistake from a claim.</p></div>
    <div class="pain"><span class="pn">03</span><b>A full day, a full crew</b><p>Big removals eat the whole day and tie up the whole team. You can only book so many.</p></div>
+  </div>
+
+  <div class="vs rv" aria-label="Old way versus Roto">
+   <div class="vs-row"><span class="vs-l">Climb + rig</span><span class="vs-bar old"><i></i></span><span class="vs-v">Up to a full day</span></div>
+   <div class="vs-row"><span class="vs-l">Roto + grapple saw</span><span class="vs-bar new"><i></i></span><span class="vs-v">Hours, not days</span></div>
+   <p class="vs-n">Fastest so far: a schoolside removal in <b>30 minutes</b>. Nobody in the canopy.</p>
   </div>
   <a class="next rv" href="#why"><span>Up next</span><b>The shift</b><i aria-hidden="true">&darr;</i></a>
  </div>
@@ -1277,13 +1339,7 @@ section:has(.next){padding-bottom:clamp(2.4rem,5vw,3.4rem)}
    <span class="kick">06 · Your guide</span>
    <h2 style="margin-top:.8rem">Grapple Saw Greg.</h2>
    <p class="lede" style="margin-top:1rem">Greg Scott is a National Urban Forestry Specialist building a community of like-minded pros who use a Merlo Roto to revolutionize their tree removal operations. He spends his days on job sites with crews, not behind a desk.</p>
-   <ul class="trust-b tb-grid" aria-label="Greg's affiliations">
- <li><span class="tb-i"><svg><use href="#i-award"/></svg></span><span><b>OCAA Board of Directors</b><small>Ontario Commercial Arborists Association</small></span></li>
- <li><span class="tb-i"><svg><use href="#i-shield"/></svg></span><span><b>Manulift Telescopic</b><small>National Urban Forestry Specialist</small></span></li>
- <li><span class="tb-i"><svg><use href="#i-check"/></svg></span><span><b>Merlo Roto specialist</b><small>R50.26 to R50.35 S Plus</small></span></li>
- <li><span class="tb-i"><svg><use href="#i-leaf"/></svg></span><span><b>Westtech Woodcracker</b><small>CS750 grapple saw</small></span></li>
- <li><span class="tb-i"><svg><use href="#i-clip"/></svg></span><span><b>Certified used Merlo</b><small>Deals on Roto + fixed chassis</small></span></li>
-</ul>
+   <div class="creds creds-sm"><div class="cr"><small>Board of Directors</small><b class="cr-ocaa">OCAA</b></div><div class="cr"><small>Forestry Specialist</small><b class="cr-mt">Manulift</b></div><div class="cr"><small>Roto specialist</small><b class="cr-merlo">Merlo</b></div><div class="cr"><small>Grapple saw</small><b class="cr-wt">Woodcracker</b></div></div>
    <div class="cta-row"><a class="btn btn-call" href="tel:+12267528440"><svg><use href="#i-phone"/></svg>Call or text Greg</a><a class="btn btn-quote" href="https://www.instagram.com/grapplesawgreg.merlo/" rel="noopener">Follow on Instagram</a></div>
   </div>
  </div>
@@ -1403,7 +1459,7 @@ section:has(.next){padding-bottom:clamp(2.4rem,5vw,3.4rem)}
  (function(){
   var h=document.querySelector('.hero h1');
   if(h&&!rm){var d=0;(function walk(n){[].slice.call(n.childNodes).forEach(function(c){if(c.nodeType===3){var f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(function(t){if(!t)return;if(/^\s+$/.test(t)){f.appendChild(document.createTextNode(t));return}var w=document.createElement('span');w.className='w';var i=document.createElement('i');i.textContent=t;i.style.animationDelay=(0.15+d*0.07)+'s';d++;w.appendChild(i);f.appendChild(w)});c.parentNode.replaceChild(f,c)}else if(c.nodeType===1)walk(c)})})(h)}
-  var groups=['.pf-hl','.trust-b','.reels','.times','.mgrid','.why-list','.checks','.stories2'];
+  var groups=['.creds','.in-stats','.reels','.times','.mgrid','.why-list','.checks','.stories2'];
   groups.forEach(function(sel){document.querySelectorAll(sel).forEach(function(g){g.classList.add('stg');[].slice.call(g.children).forEach(function(c,i){c.style.transitionDelay=(i*0.07)+'s'});
    if(rm){g.classList.add('in');return}
    var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){g.classList.add('in');o.disconnect();setTimeout(function(){[].slice.call(g.children).forEach(function(c){c.style.transitionDelay=''})},1600)}},{rootMargin:'0px 0px -10% 0px'});o.observe(g)})});
