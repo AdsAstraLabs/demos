@@ -801,6 +801,176 @@ form.q,.q{border-radius:0!important}
 @media (prefers-reduced-motion:reduce){.gsticker .ring{animation:none}}
 .kick::before{white-space:nowrap}.kick{flex-wrap:nowrap}
 .wordmark{font-size:min(9.4rem,calc((100vw - 40px)/8.1));overflow:visible}
+
+/* ============ v2: PRO PASS (Luke 12-04: less clunky, more pro, IG-ish but Greg; buttons black w/ orange accents) ============ */
+:root{--ink2:#0c0e0c;--o:#f26a1b;--l:#94e04c;--rad:18px;--soft:0 1px 2px rgba(12,14,12,.06),0 18px 44px -24px rgba(12,14,12,.35);--soft-d:0 24px 60px -30px rgba(0,0,0,.85)}
+::selection{background:#94e04c;color:#0c0e0c}
+html{scrollbar-color:#94e04c #0c0e0c}
+body{background:#f7f7f4;letter-spacing:-.003em}
+section{padding:clamp(4.5rem,9vw,7.5rem) 0}
+/* type: sentence case, tight, confident */
+h1,h2,.disp,.ft-h{font-family:Barlow,system-ui,sans-serif!important;font-weight:800;text-transform:none!important;letter-spacing:-.04em;line-height:1}
+h2{font-size:clamp(2.1rem,4.4vw,3.4rem)}
+.hero h1{font-size:clamp(2.7rem,6.6vw,5.4rem);max-width:14ch;letter-spacing:-.045em}
+.hero h1 em{background:none;color:#94e04c}
+.why-list b,.mc h3,.story .sc b,.ocaa b,.take blockquote p,.time b,.tapcall b,.b-take,.logo-g b{font-family:Barlow,sans-serif!important;text-transform:none!important}
+.why-list b{font-size:1.12rem;font-weight:800;letter-spacing:-.01em}
+.mc h3{font-size:1.45rem;font-weight:800;letter-spacing:-.02em}
+.story .sc b{font-size:1.2rem;font-weight:800;letter-spacing:-.01em}
+.time b{font-weight:800;letter-spacing:-.04em}
+.logo-g b{font-weight:800;letter-spacing:-.01em;font-size:1.2rem}
+/* eyebrow: quiet pill with a live lime dot (replaces GSG // mono) */
+.kick{font:700 .76rem/1 Barlow,sans-serif!important;letter-spacing:.12em;text-transform:uppercase;padding:.5rem .85rem;border-radius:999px;background:rgba(47,122,12,.09);color:#2f7a0c;gap:.5rem}
+.kick::before{content:""!important;width:7px!important;height:7px!important;border-radius:50%;background:#94e04c!important;box-shadow:0 0 0 3px rgba(148,224,76,.25);flex:none}
+.rv .kick::before,.rv.in .kick::before{width:7px}
+.hero .kick,.machines .kick,.greg .kick,.ft2 .kick{background:rgba(148,224,76,.12);color:#b6ef7f;text-shadow:none!important;backdrop-filter:blur(8px)}
+.hero .kick .fam{background:none;padding:0;color:#fff}
+/* buttons: black + orange accents */
+.btn{border-radius:999px;font-weight:700;letter-spacing:-.005em;transition:transform .25s cubic-bezier(.2,.7,.2,1),background .25s,border-color .25s,box-shadow .25s}
+.btn-call,.hero .btn-call,.dk .btn-call{background:#0c0e0c;color:#fff;border:1.5px solid rgba(242,106,27,.9);box-shadow:0 12px 28px -16px rgba(242,106,27,.75),inset 0 1px 0 rgba(255,255,255,.06)}
+.btn-call svg{color:#f26a1b}
+.btn-call:hover{background:#17191a;border-color:#ff8a45;transform:translateY(-2px);box-shadow:0 18px 34px -16px rgba(242,106,27,.85)}
+.btn-call::after,.tapcall::before{display:none!important}
+.hd-call,.hero .btn-call.cta2{animation:none!important}
+.btn-quote,.dk .btn-quote,.storm .btn-quote{background:#fff;color:#0c0e0c;border:1.5px solid #deded7;box-shadow:0 1px 2px rgba(12,14,12,.05)}
+.btn-quote:hover,.dk .btn-quote:hover{background:#fff;border-color:#0c0e0c;transform:translateY(-2px)}
+.hero .btn-quote,.machines .btn-quote,.greg .btn-quote,.ft2 .btn-quote,.mbar .btn-quote,.ft2 .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1.5px solid rgba(255,255,255,.22);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.hero .btn-quote:hover,.machines .btn-quote:hover,.greg .btn-quote:hover,.ft2 .btn-ghost:hover{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.5)}
+.btn-quote:not(.cta2):not(.ft-q)::after{color:#f26a1b}
+.cta2{border-radius:20px;min-height:68px}
+.cta2 .ci{border-radius:50%;background:#f26a1b!important;color:#0c0e0c}
+.cta2 .ci svg{color:#0c0e0c}
+.btn-quote.cta2 .ci{background:rgba(242,106,27,.16)!important;color:#f26a1b}
+.btn-quote.cta2 .ci svg{color:#f26a1b}
+.cta2 .ca{color:#f26a1b}
+.b-take{background:#0c0e0c;color:#fff;border-radius:999px;box-shadow:0 14px 30px -14px rgba(0,0,0,.6);font-size:1rem;font-weight:700;letter-spacing:0;padding:1rem 1.5rem;border:1.5px solid #f26a1b}
+.b-take:hover{transform:translateY(-2px);box-shadow:0 20px 36px -14px rgba(0,0,0,.7)}
+/* header: slim glass bar, thin brand progress line */
+#hd.solid{background:rgba(12,14,12,.74);backdrop-filter:saturate(160%) blur(18px);-webkit-backdrop-filter:saturate(160%) blur(18px);box-shadow:none;border-bottom:1px solid rgba(255,255,255,.07)}
+nav.main a{font-weight:600;opacity:.78;position:relative}
+nav.main a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;border-radius:2px;background:#f26a1b;transform:scaleX(0);transition:transform .25s}
+nav.main a:hover{color:#fff;opacity:1}nav.main a:hover::after{transform:scaleX(1)}
+.hd-call{min-height:42px;font-size:.92rem}
+.prog{height:2px;bottom:0;background:transparent}
+.prog i{background:linear-gradient(90deg,#94e04c,#f26a1b);box-shadow:0 0 12px rgba(148,224,76,.6)}
+.haz,.ft-haz,.ticker{display:none!important}
+/* surfaces: one radius, soft depth, no hard offset shadows */
+.mc,.story,.time,.reels a,.demo-img,.mapbox,.q-side .callcard,form.q,.q,.greg-cut img.g1,.greg-cut img.g3{border-radius:var(--rad)!important}
+.mc,.mc.hl{box-shadow:var(--soft-d);border:1px solid rgba(255,255,255,.07);overflow:hidden;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.mc.hl{border:1.5px solid rgba(242,106,27,.7)}
+.mc:hover{transform:translateY(-6px)}
+.mc figure img,.time img,.story img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.mc:hover figure img,.time:hover img{transform:scale(1.05)}
+.mc .spec span,.mc .badge{border-radius:999px}
+.time{box-shadow:var(--soft)}
+.why-list .wi{border-radius:12px;background:#0c0e0c;color:#94e04c}
+.checks li svg{border-radius:50%;background:#0c0e0c;color:#94e04c;padding:4px}
+.q-side .callcard{border:1px solid rgba(255,255,255,.06);box-shadow:var(--soft-d)}
+form.q,.q{border:1px solid #ebeae4!important;border-top:1px solid #ebeae4!important;box-shadow:var(--soft)!important}
+form.q input,form.q select,form.q textarea{border-radius:12px;border:1.5px solid #e2e2dc;background:#fafaf8;transition:border-color .2s,box-shadow .2s,background .2s}
+form.q input:focus,form.q select:focus,form.q textarea:focus{border-color:#0c0e0c;background:#fff;box-shadow:0 0 0 4px rgba(148,224,76,.3)}
+.mapbox{border:1px solid #e3e3dc!important;box-shadow:var(--soft)!important;overflow:hidden}
+.greg-cut img.g1{border:0;box-shadow:var(--soft-d)}
+.greg-cut img.g3{border:4px solid #0c0e0c;box-shadow:0 0 0 2px #94e04c,var(--soft-d)}
+.demo-img{box-shadow:var(--soft)}
+/* Greg's take: circle avatar with brand ring, softer quote */
+.take blockquote p{font-weight:800;letter-spacing:-.03em;font-size:clamp(1.45rem,2.6vw,2.1rem);line-height:1.15}
+.tk-face{border-radius:50%!important;border:4px solid #94e04c;box-shadow:0 0 0 3px #0c0e0c,0 18px 40px -18px rgba(0,0,0,.6)!important}
+/* reels: IG-style tiles */
+.reels{gap:.5rem}
+.reels a{box-shadow:var(--soft)}
+.reels a img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.reels a::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(0,0,0,.35),transparent 40%);opacity:0;transition:opacity .3s}
+.reels a:hover::before{opacity:1}
+.reels a::after{z-index:2;filter:drop-shadow(0 1px 3px rgba(0,0,0,.6))}
+/* footer: black call pill with orange accents */
+.tapcall{background:#0c0e0c;color:#fff;border:1.5px solid #f26a1b;border-radius:999px;box-shadow:0 18px 40px -18px rgba(242,106,27,.7);padding:.6rem 1.3rem .6rem .6rem}
+.tapcall:hover{transform:translateY(-2px);box-shadow:0 24px 44px -18px rgba(242,106,27,.85)}
+.tapcall small{font-family:Barlow,sans-serif;color:#b9c4b8;letter-spacing:.1em}
+.tapcall b{color:#fff;font-size:2rem;font-weight:800;letter-spacing:-.03em}
+.tapcall .tc-ic{background:#f26a1b;color:#0c0e0c;border-radius:50%}
+.tapcall .tc-ar{background:transparent;color:#f26a1b}
+.ft2 h4{font-family:Barlow,sans-serif;letter-spacing:.12em;color:#94e04c}
+.ft2 .ft-top{padding-top:clamp(3.5rem,7vw,5.5rem)}
+.mbar{background:rgba(12,14,12,.86)!important;backdrop-filter:saturate(160%) blur(18px)!important;border-top:1px solid rgba(255,255,255,.08)}
+/* profile strip (IG-like, Greg-branded) */
+.prof{background:#fff;padding:clamp(2.6rem,5vw,3.8rem) 0 clamp(2.2rem,4vw,3rem);border-bottom:1px solid #ecebe5}
+.pf{display:grid;grid-template-columns:auto 1fr;gap:clamp(1.6rem,5vw,4.5rem);align-items:center;max-width:960px;margin:0 auto}
+.pf-av{text-decoration:none;display:block}
+.pf-ring{display:block;width:clamp(110px,15vw,164px);aspect-ratio:1;border-radius:50%;padding:4px;background:conic-gradient(from 200deg,#94e04c,#c9f39c,#f26a1b,#94e04c);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.pf-av:hover .pf-ring{transform:rotate(-6deg) scale(1.03)}
+.pf-ring img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;border-radius:50%;border:4px solid #fff}
+.pf-top{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.4rem}
+.pf-name{font:700 clamp(1.35rem,2.2vw,1.75rem)/1.1 Barlow,sans-serif!important;letter-spacing:-.02em!important;display:flex;align-items:center;flex-wrap:wrap;gap:.25rem .6rem;color:#0c0e0c}
+.pf-name>span{color:#8b928a;font-weight:600;margin-left:-.6rem}
+.pf-tag{font-style:normal;font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:#0c0e0c;color:#94e04c;padding:.32rem .6rem;border-radius:999px}
+.pf-btns{display:flex;gap:.5rem;flex-wrap:wrap}
+.pf-btns .btn{min-height:42px;padding:0 1.15rem;font-size:.92rem;border-radius:12px}
+.pf-btns .btn svg{width:18px;height:18px}
+.pf-btns .btn-quote::after{display:none}
+.pf-stats{list-style:none;display:flex;gap:clamp(1.4rem,3.4vw,2.8rem);margin:1.2rem 0 1rem;padding:0}
+.pf-stats b{display:block;font:800 1.3rem/1.1 Barlow,sans-serif;letter-spacing:-.03em;color:#0c0e0c}
+.pf-stats span{color:#6d756c;font-size:.88rem;font-weight:500}
+.pf-bio{font-size:.98rem;line-height:1.55;color:#2a2f2a;max-width:58ch}
+.pf-bio a{color:#c9520e;font-weight:700;text-decoration:none}
+.pf-bio a:hover{text-decoration:underline}
+.pf-crews{margin-top:.8rem;font-size:.86rem;color:#6d756c;display:flex;align-items:center;flex-wrap:wrap;gap:.2rem .3rem}
+.pf-crews b{color:#0c0e0c;font-weight:700}
+.pf-dots{display:inline-flex;margin-right:.45rem;padding-left:6px}
+.pf-dots i{width:22px;height:22px;border-radius:50%;border:2px solid #fff;margin-left:-7px;background:#ddd center/cover}
+.pf-dots i:nth-child(1){background-image:url(img/roto-outriggers-800.webp)}.pf-dots i:nth-child(2){background-image:url(img/grapple-trunk-800.webp)}.pf-dots i:nth-child(3){background-image:url(img/roto-sunset-lift-800.webp)}
+.pf-hl{display:flex;justify-content:center;gap:clamp(1.1rem,3.6vw,2.8rem);margin:2.4rem auto 0;max-width:960px;overflow-x:auto;scrollbar-width:none;padding:.35rem .25rem .2rem}
+.pf-hl::-webkit-scrollbar{display:none}
+.pf-hl a{display:flex;flex-direction:column;align-items:center;gap:.55rem;text-decoration:none;font-weight:600;font-size:.84rem;color:#2a2f2a;flex:none}
+.pf-hl span{width:80px;height:80px;border-radius:50%;padding:3px;background:#e3e3dc;transition:transform .3s cubic-bezier(.2,.7,.2,1),background .3s}
+.pf-hl img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:3px solid #fff}
+.pf-hl a:hover span{background:conic-gradient(from 200deg,#94e04c,#f26a1b,#94e04c);transform:translateY(-3px)}
+@media (max-width:640px){
+ .pf{grid-template-columns:1fr;justify-items:center;text-align:center;gap:1rem}
+ .pf-top{justify-content:center;flex-direction:column;gap:.8rem}
+ .pf-name{justify-content:center}
+ .pf-btns{display:grid;grid-template-columns:1.4fr 1fr 1fr;width:100%}
+ .pf-btns .btn{padding:0 .6rem;font-size:.88rem}
+ .pf-stats{justify-content:space-around;width:100%;border-block:1px solid #ecebe5;padding:.9rem 0;margin:1rem 0}
+ .pf-stats b{font-size:1.15rem}.pf-stats span{font-size:.78rem}
+ .pf-bio{margin:0 auto}
+ .pf-crews{justify-content:center}
+ .pf-hl{justify-content:flex-start;margin-top:1.6rem;gap:1rem;margin-inline:-16px;padding-inline:16px}
+ .pf-hl span{width:68px;height:68px}
+ .pf-hl a{font-size:.78rem}
+ h2{font-size:clamp(1.9rem,8vw,2.4rem)}
+}
+.btn,.tapcall{clip-path:none!important}
+.pf-crews{display:block}
+.pf-dots{vertical-align:middle}
+.map-tag{clip-path:none!important;border-radius:999px;left:12px!important;top:12px!important;background:#0c0e0c!important;color:#94e04c!important;font-size:.82rem!important;padding:.45rem .85rem!important;box-shadow:var(--soft)}
+/* v2b: ALIVE (Luke: "things should feel alive, turn key operation") - refined motion, not clunky */
+.btn-call{position:relative;overflow:hidden;isolation:isolate}
+.btn-call::after{display:block!important;content:"";position:absolute;top:0;bottom:0;width:45%;left:-70%;z-index:-1;background:linear-gradient(100deg,transparent,rgba(242,106,27,.38),transparent);animation:sheen 5.5s ease-in-out infinite}
+@keyframes breathe{0%{box-shadow:0 0 0 0 rgba(242,106,27,.55),0 12px 28px -16px rgba(242,106,27,.75)}70%{box-shadow:0 0 0 14px rgba(242,106,27,0),0 12px 28px -16px rgba(242,106,27,.75)}100%{box-shadow:0 0 0 0 rgba(242,106,27,0),0 12px 28px -16px rgba(242,106,27,.75)}}
+.hero .btn-call.cta2,.hd-call,.pf-btns .btn-call,.mbar .btn-call,.tapcall,#contact form.q button{animation:breathe 2.6s ease-out infinite!important}
+.tapcall{position:relative;overflow:hidden}
+.kick::before{animation:dot 2s ease-out infinite}
+@keyframes dot{0%{box-shadow:0 0 0 0 rgba(148,224,76,.7)}80%,100%{box-shadow:0 0 0 7px rgba(148,224,76,0)}}
+/* rotating story ring */
+.pf-ring{position:relative;background:none!important;isolation:isolate}
+.pf-ring::before{content:"";position:absolute;inset:0;border-radius:50%;z-index:-1;background:conic-gradient(from 0deg,#94e04c,#c9f39c,#f26a1b,#ffb27a,#94e04c);animation:spin 7s linear infinite}
+.pf-hl a:hover span{animation:spin 2.4s linear infinite}
+.pf-hl a:hover img{animation:spin 2.4s linear infinite reverse}
+/* live status chip */
+.pf-live{display:inline-flex;align-items:center;gap:.45rem;font:700 .8rem/1 Barlow,sans-serif;color:#2f7a0c;background:rgba(148,224,76,.16);padding:.4rem .7rem;border-radius:999px}
+.pf-live i{width:8px;height:8px;border-radius:50%;background:#3fbf2a;animation:dot 1.8s ease-out infinite}
+/* slim live ticker */
+.ticker{display:block!important;background:#0c0e0c;border:0;padding:.85rem 0;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.ticker div{animation-duration:55s}
+.ticker span{font:600 .98rem/1 Barlow,sans-serif;letter-spacing:-.005em;text-transform:none;color:#e9efe6;gap:2.2rem}
+.ticker span b{color:#94e04c;font-weight:800;margin-right:.35rem}
+.ticker span::after{width:6px;height:6px;border-radius:50%;transform:none;background:#f26a1b}
+.ticker:hover div{animation-play-state:paused}
+/* hero video breathes in slowly */
+.hero video,.hero .poster{animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.07)}}
+@media (prefers-reduced-motion:reduce){.pf-ring,.pf-hl span,.mc,.btn{transition:none}.btn-call::after,.pf-ring::before,.kick::before,.pf-live i,.hero video,.hero .poster{animation:none!important}.hero .btn-call.cta2,.hd-call,.pf-btns .btn-call,.mbar .btn-call,.tapcall,#contact form.q button{animation:none!important}}
 </style>
 </head>
 <body>
@@ -838,23 +1008,39 @@ form.q,.q{border-radius:0!important}
    <a class="btn btn-quote cta2" href="tel:+12267528440"><span class="ci"><svg><use href="#i-phone"/></svg></span><span class="ct"><b>226-752-8440</b><small>Call or text Greg directly</small></span><span class="ca" aria-hidden="true">&rarr;</span></a>
   </div>
   <a class="gsticker" href="#greg" aria-label="Meet Grapple Saw Greg"><svg class="ring" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="rp" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs><text><textPath href="#rp" textLength="510">GRAPPLE SAW GREG &#183; FORESTRY SPECIALIST &#183; COAST TO COAST &#183; </textPath></text></svg><img src="img/greg-badge-480.webp" alt="" width="480" height="480"></a>
-  <div class="plate">
-   <div class="pl-h"><span>Spec plate</span><span>Merlo Roto S Plus · Westtech Woodcracker</span></div>
-   <div class="pl-g">
-    <div><small>Machines</small><b>R50.26 to R50.35</b></div>
-    <div><small>Attachment</small><b>CS750 grapple saw</b></div>
-    <div><small>Territory</small><b>BC to Nova Scotia</b></div>
-    <div><small>Industry</small><b>OCAA Board</b></div>
-   </div>
-  </div>
  </div>
 </section>
-<div class="haz" aria-hidden="true"></div>
-<div class="ticker" aria-label="Recent job times"><div><span>30 min tree, schoolside</span><span>52 min tactical maple</span><span>1.5 hr roadside poplar</span><span>120' from tree to chipper</span><span>First R50.35 S Plus for tree removal in Canada</span><span>One lane, no shoulder, no problem</span><span>Fresh grapple saws ready for delivery</span><span>30 min tree, schoolside</span><span>52 min tactical maple</span><span>1.5 hr roadside poplar</span><span>120' from tree to chipper</span><span>First R50.35 S Plus for tree removal in Canada</span><span>One lane, no shoulder, no problem</span><span>Fresh grapple saws ready for delivery</span></div></div>
-<div class="cust"><div class="wrap cust-in">
- <span class="cust-l">Crews running Roto + grapple saw</span>
- <span class="c"><i></i>Brad's Tree Service</span><span class="c"><i></i>Ontario's Choice Tree Service</span><span class="c"><i></i>CLC Tree Services</span><span class="c"><i></i>All Green Tree Care</span><span class="c"><i></i>Cam Chitty Arborist</span>
-</div></div>
+<div class="ticker" aria-label="Recent job times"><div><span><b>30 min</b>tree removal, schoolside</span><span><b>52 min</b>tactical maple</span><span><b>1.5 hr</b>roadside poplar</span><span><b>120 ft</b>from tree to chipper</span><span><b>First</b>R50.35 S Plus on tree removal in Canada</span><span><b>One lane</b>no shoulder, no problem</span><span><b>Fresh</b>grapple saws ready for delivery</span><span><b>30 min</b>tree removal, schoolside</span><span><b>52 min</b>tactical maple</span><span><b>1.5 hr</b>roadside poplar</span><span><b>120 ft</b>from tree to chipper</span><span><b>First</b>R50.35 S Plus on tree removal in Canada</span><span><b>One lane</b>no shoulder, no problem</span><span><b>Fresh</b>grapple saws ready for delivery</span></div></div>
+
+<section class="prof" aria-label="Grapple Saw Greg profile">
+ <div class="wrap">
+  <div class="pf rv">
+   <a class="pf-av" href="#greg" aria-label="Meet Greg"><span class="pf-ring"><img src="img/greg-truck.webp" alt="Greg Scott" width="640" height="800"></span></a>
+   <div class="pf-main">
+    <div class="pf-top">
+     <h2 class="pf-name">grapplesawgreg<span>.merlo</span><em class="pf-tag">Merlo specialist</em></h2>
+     <span class="pf-live"><i></i>Booking demo days now</span>
+     <div class="pf-btns"><a class="btn btn-call" href="#contact"><svg><use href="#i-clip"/></svg>Book a demo</a><a class="btn btn-quote" href="sms:+12267528440">Message</a><a class="btn btn-quote pf-ig" href="https://www.instagram.com/grapplesawgreg.merlo/" rel="noopener" aria-label="Follow on Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>Follow</a></div>
+    </div>
+    <ul class="pf-stats">
+     <li><b>30 min</b><span>fastest removal</span></li>
+     <li><b>R50.26&ndash;35</b><span>Roto S Plus range</span></li>
+     <li><b>BC &rarr; NS</b><span>coast to coast</span></li>
+    </ul>
+    <p class="pf-bio"><b>Greg Scott</b> &middot; National Urban Forestry Specialist<br>Merlo Roto + CS750 grapple saw for Canadian tree pros. Hands-on demos, straight answers. OCAA Board of Directors.<br><a href="tel:+12267528440">Call or text 226-752-8440</a></p>
+    <p class="pf-crews"><span class="pf-dots" aria-hidden="true"><i></i><i></i><i></i></span>Running Roto: <b>Brad's Tree Service</b>, <b>Ontario's Choice</b>, <b>CLC Tree Services</b>, <b>All Green Tree Care</b> + <b>Cam Chitty Arborist</b></p>
+   </div>
+  </div>
+  <nav class="pf-hl rv" aria-label="Highlights">
+   <a href="#why"><span><img src="img/grapple-trunk-800.webp" alt="" loading="lazy"></span>Why Roto</a>
+   <a href="#machines"><span><img src="img/roto-outriggers-800.webp" alt="" loading="lazy"></span>Machines</a>
+   <a href="#stories"><span><img src="img/roto-sunset-lift-800.webp" alt="" loading="lazy"></span>Stories</a>
+   <a href="#demo"><span><img src="img/ig-184.webp" alt="" loading="lazy"></span>Demo days</a>
+   <a href="#reels"><span><img src="img/ig-111.webp" alt="" loading="lazy"></span>Reels</a>
+   <a href="#greg"><span><img src="img/greg-hivis.webp" alt="" loading="lazy"></span>Meet Greg</a>
+  </nav>
+ </div>
+</section>
 
 <section id="why">
  <div class="wrap why-grid">
