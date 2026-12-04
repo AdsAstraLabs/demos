@@ -970,6 +970,101 @@ form.q input:focus,form.q select:focus,form.q textarea:focus{border-color:#0c0e0
 /* hero video breathes in slowly */
 .hero video,.hero .poster{animation:kb 24s ease-in-out infinite alternate}
 @keyframes kb{from{transform:scale(1)}to{transform:scale(1.07)}}
+/* ============ v3: ONE DARK SYSTEM (Luke: "whole site runs different levels/versions of dark mode") ============
+   base #0b0d0b / raised #121512 / card #181c18 / line rgba(255,255,255,.08); text #eef2ec / muted #9ba69a; accents lime #94e04c + orange #f26a1b */
+:root{--bg:#0b0d0b;--bg2:#121512;--card:#181c18;--line:rgba(255,255,255,.08);--tx:#eef2ec;--mut:#9ba69a}
+html,body{background:var(--bg);color:var(--tx)}
+section,.prof,.demo,.machines,.greg,#why,#stories,#reels,#contact,.ft2,footer,.ticker{background:var(--bg)!important;color:var(--tx)}
+.prof,.demo,#reels,.machines{background:var(--bg2)!important}
+.machines,.greg,.demo,#reels,.prof,#stories,#contact,#why{border-top:1px solid var(--line)}
+.greg{background:radial-gradient(60% 80% at 25% 60%,rgba(148,224,76,.10),transparent 60%),var(--bg)!important}
+h1,h2,h3,.pf-name,.pf-stats b,.pf-crews b,.why-list b,.checks li,.mc h3,.ocaa b,form.q h3,form.q label,.pf-bio b{color:var(--tx)!important}
+.lede,.why-list span,.pf-bio,.pf-crews,.pf-stats span,.mc p,.greg-txt .lede,.ocaa small,form.q .fine,.machines p[style]{color:var(--mut)!important}
+.pf-name>span{color:#6f7a6e}
+.pf-hl a{color:var(--tx)}
+.pf-hl span{background:#2a302a}
+.pf-ring img,.pf-hl img{border-color:var(--bg2)}
+.pf-dots i{border-color:var(--bg2)}
+.pf-stats{border-color:var(--line)!important}
+.pf-tag{background:#94e04c;color:#0b0d0b}
+.pf-live{background:rgba(148,224,76,.12);color:#b6ef7f}
+.pf-bio a{color:#ff8a45}
+.kick{background:rgba(148,224,76,.1)!important;color:#b6ef7f!important}
+/* cards all on the same raised tone */
+.mc,.time,.story,.q-side .callcard,.ocaa,.reels a,.demo-img{background:var(--card)}
+.mc{border:1px solid var(--line)!important}
+.mc.hl{border:1.5px solid rgba(242,106,27,.75)!important}
+form.q,.q{background:var(--card)!important;border:1px solid var(--line)!important;box-shadow:0 30px 70px -40px rgba(0,0,0,.9)!important}
+form.q input,form.q select,form.q textarea{background:#0f120f;border:1.5px solid #2a302a;color:var(--tx)}
+form.q input::placeholder,form.q textarea::placeholder{color:#6f7a6e}
+form.q input:focus,form.q select:focus,form.q textarea:focus{background:#0f120f;border-color:#94e04c;box-shadow:0 0 0 4px rgba(148,224,76,.18)}
+form.q select option{background:#181c18}
+.mapbox{border:1px solid var(--line)!important;box-shadow:0 30px 70px -40px rgba(0,0,0,.9)!important;background:#0f120f}
+.leaflet-container{background:#0f120f}
+#bmap .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.82) contrast(.92) saturate(.35)}
+.yard-l{background:#181c18!important;color:var(--tx)!important;border:1px solid var(--line)!important}
+.why-list .wi,.checks li svg{background:#181c18;border:1px solid var(--line)}
+/* one secondary button style everywhere (dark glass) */
+.btn-quote,.dk .btn-quote,.storm .btn-quote,.ft-q,.ft2 .btn-ghost{background:rgba(255,255,255,.06)!important;color:var(--tx)!important;border:1.5px solid rgba(255,255,255,.18)!important;box-shadow:none!important}
+.btn-quote:hover,.ft-q:hover,.ft2 .btn-ghost:hover{background:rgba(255,255,255,.12)!important;border-color:rgba(255,255,255,.4)!important}
+.pf-btns .btn-quote{border-radius:12px}
+/* Greg's take stays the one lime moment */
+.take{background:#94e04c!important;color:#0b0d0b}
+.take blockquote p,.take .sig,.take .sig-r{color:#0b0d0b!important}
+.take{border:0}
+/* ---------- MORE GREG ---------- */
+/* hi-vis vest stripe: fluorescent lime with a reflective silver band and a passing glint */
+.hivest{height:16px;position:relative;overflow:hidden;background:#b8f03a;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),inset 0 -1px 0 rgba(0,0,0,.25)}
+.hivest::before{content:"";position:absolute;left:0;right:0;top:50%;height:6px;transform:translateY(-50%);background:linear-gradient(180deg,#eef1f2,#aab2b5 45%,#d9dee0 55%,#f4f6f7)}
+.hivest::after{content:"";position:absolute;top:0;bottom:0;width:220px;left:-260px;background:linear-gradient(100deg,transparent,rgba(255,255,255,.95),transparent);animation:shine 4.8s ease-in-out infinite}
+/* "Greg says" bubbles */
+.gsays{display:flex;align-items:center;gap:.7rem;margin-top:1.1rem;max-width:520px;padding:.55rem .95rem .55rem .55rem;border-radius:999px 999px 999px 14px;background:var(--card);border:1px solid var(--line);box-shadow:0 14px 30px -20px rgba(0,0,0,.9)}
+.gsays img{width:40px;height:40px;border-radius:50%;object-fit:cover;border:2px solid #94e04c;flex:none;background:#0b0d0b}
+.gsays span{font-size:.95rem;line-height:1.35;color:var(--tx)}
+.gsays b{display:block;font:800 .68rem/1 Barlow,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#94e04c;margin-bottom:.25rem}
+.sv-head .gsays{margin-bottom:0}
+/* signature sign-off on the form */
+.fsig{grid-column:1/-1;text-align:center;margin-top:.4rem}
+.fsig .sig{color:#94e04c;font-size:1.9rem}
+/* spinning badge watermark behind machines + meet greg */
+.machines,.greg{isolation:isolate}
+.machines::after,.greg::after{content:"";position:absolute;z-index:-1;width:min(620px,70vw);aspect-ratio:1;right:-140px;top:-120px;background:url(img/greg-badge-480.webp) center/cover;border-radius:50%;opacity:.045;filter:grayscale(1) brightness(2);animation:spin 90s linear infinite;pointer-events:none}
+.greg::after{left:-180px;right:auto;top:auto;bottom:-200px}
+/* trust badges: gradient-edged, glinting in sequence */
+.trust-b{list-style:none;padding:0;display:grid;gap:.75rem}
+.tb-strip{grid-template-columns:repeat(5,1fr);max-width:1100px;margin:2.4rem auto 0}
+.tb-grid{grid-template-columns:1fr 1fr;margin-top:1.6rem}
+.trust-b li{position:relative;display:flex;align-items:center;gap:.75rem;padding:.8rem .95rem;border-radius:16px;background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(135deg,rgba(148,224,76,.75),rgba(255,255,255,.06) 45%,rgba(242,106,27,.75)) border-box;border:1.5px solid transparent;overflow:hidden;transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s;box-shadow:0 16px 34px -22px rgba(0,0,0,.9)}
+.trust-b li:hover{transform:translateY(-3px);box-shadow:0 22px 40px -20px rgba(148,224,76,.35)}
+.trust-b li::after{content:"";position:absolute;top:0;bottom:0;width:60%;left:-80%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.13),transparent);animation:tbglint 7s ease-in-out infinite}
+.trust-b li:nth-child(2)::after{animation-delay:.35s}.trust-b li:nth-child(3)::after{animation-delay:.7s}.trust-b li:nth-child(4)::after{animation-delay:1.05s}.trust-b li:nth-child(5)::after{animation-delay:1.4s}
+@keyframes tbglint{0%,55%{left:-80%}80%,100%{left:130%}}
+.tb-i{width:42px;height:42px;flex:none;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle at 30% 30%,#c6f58f,#94e04c 55%,#5fa62a);color:#0b0d0b;box-shadow:0 0 0 3px rgba(148,224,76,.18),0 6px 16px -6px rgba(148,224,76,.7)}
+.tb-i svg{width:21px;height:21px}
+.trust-b li:nth-child(2) .tb-i,.trust-b li:nth-child(5) .tb-i{background:radial-gradient(circle at 30% 30%,#ffc08f,#f26a1b 55%,#b8470a);box-shadow:0 0 0 3px rgba(242,106,27,.18),0 6px 16px -6px rgba(242,106,27,.7)}
+.trust-b b{display:block;font:800 .95rem/1.15 Barlow,sans-serif;color:var(--tx);letter-spacing:-.01em}
+.trust-b small{display:block;font-size:.78rem;line-height:1.3;color:var(--mut);margin-top:.15rem}
+.tb-grid li:last-child{grid-column:1/-1}
+.greg-cut img.g1{width:min(460px,100%)}
+@media (max-width:1000px){.tb-strip{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:640px){.tb-strip,.tb-grid{grid-template-columns:1fr}.tb-strip{margin-top:1.8rem}.tb-grid li:last-child{grid-column:auto}}
+@media (prefers-reduced-motion:reduce){.trust-b li::after{animation:none}}
+/* v4: PRO MOTION */
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.06em;margin-bottom:-.06em}
+.hero h1 .w>i{display:inline-block;font-style:normal;transform:translateY(105%);animation:wup .9s cubic-bezier(.2,.75,.15,1) forwards}
+@keyframes wup{to{transform:none}}
+.hero h1{animation:none!important}
+.stg>*{opacity:0;transform:translateY(22px) scale(.98);filter:blur(6px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1),filter .7s}
+.stg.in>*{opacity:1;transform:none;filter:none}
+.spot{--mx:50%;--my:50%}
+.spot::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;border-radius:inherit;background:radial-gradient(420px circle at var(--mx) var(--my),rgba(148,224,76,.13),transparent 45%);opacity:0;transition:opacity .3s}
+.spot:hover::before{opacity:1}
+.mc{transform-style:preserve-3d;will-change:transform}
+.mc.tilt{transition:transform .12s linear,box-shadow .35s}
+.btn.mag{transition:transform .2s cubic-bezier(.2,.7,.2,1),background .25s,border-color .25s,box-shadow .25s}
+@media (prefers-reduced-motion:reduce){.hero h1 .w>i{transform:none;animation:none}.stg>*{opacity:1;transform:none;filter:none;transition:none}}
+@media (max-width:640px){.gsays{border-radius:18px}.hivest{height:12px}.hivest::before{height:4px}}
+@media (prefers-reduced-motion:reduce){.hivest::after,.machines::after,.greg::after{animation:none}}
 @media (prefers-reduced-motion:reduce){.pf-ring,.pf-hl span,.mc,.btn{transition:none}.btn-call::after,.pf-ring::before,.kick::before,.pf-live i,.hero video,.hero .poster{animation:none!important}.hero .btn-call.cta2,.hd-call,.pf-btns .btn-call,.mbar .btn-call,.tapcall,#contact form.q button{animation:none!important}}
 </style>
 </head>
@@ -1023,7 +1118,7 @@ form.q input:focus,form.q select:focus,form.q textarea:focus{border-color:#0c0e0
      <div class="pf-btns"><a class="btn btn-call" href="#contact"><svg><use href="#i-clip"/></svg>Book a demo</a><a class="btn btn-quote" href="sms:+12267528440">Message</a><a class="btn btn-quote pf-ig" href="https://www.instagram.com/grapplesawgreg.merlo/" rel="noopener" aria-label="Follow on Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>Follow</a></div>
     </div>
     <ul class="pf-stats">
-     <li><b>30 min</b><span>fastest removal</span></li>
+     <li><b><span data-count="30" data-from="90">30</span> min</b><span>fastest removal</span></li>
      <li><b>R50.26&ndash;35</b><span>Roto S Plus range</span></li>
      <li><b>BC &rarr; NS</b><span>coast to coast</span></li>
     </ul>
@@ -1039,14 +1134,22 @@ form.q input:focus,form.q select:focus,form.q textarea:focus{border-color:#0c0e0
    <a href="#reels"><span><img src="img/ig-111.webp" alt="" loading="lazy"></span>Reels</a>
    <a href="#greg"><span><img src="img/greg-hivis.webp" alt="" loading="lazy"></span>Meet Greg</a>
   </nav>
+  <ul class="trust-b tb-strip rv" aria-label="Greg's affiliations">
+ <li><span class="tb-i"><svg><use href="#i-award"/></svg></span><span><b>OCAA Board of Directors</b><small>Ontario Commercial Arborists Association</small></span></li>
+ <li><span class="tb-i"><svg><use href="#i-shield"/></svg></span><span><b>Manulift Telescopic</b><small>National Urban Forestry Specialist</small></span></li>
+ <li><span class="tb-i"><svg><use href="#i-check"/></svg></span><span><b>Merlo Roto specialist</b><small>R50.26 to R50.35 S Plus</small></span></li>
+ <li><span class="tb-i"><svg><use href="#i-leaf"/></svg></span><span><b>Westtech Woodcracker</b><small>CS750 grapple saw</small></span></li>
+ <li><span class="tb-i"><svg><use href="#i-clip"/></svg></span><span><b>Certified used Merlo</b><small>Deals on Roto + fixed chassis</small></span></li>
+</ul>
  </div>
 </section>
+<div class="hivest" aria-hidden="true"></div>
 
 <section id="why">
  <div class="wrap why-grid">
   <div class="rv">
    <span class="kick">Why a Roto + grapple saw</span>
-   <h2 style="margin-top:.8rem">Grip it. Cut it. Set it down.</h2>
+   <h2 style="margin-top:.8rem">Grip it. Cut it. Set it down.</h2><p class="gsays rv"><img src="img/greg-face-256.png" alt="" width="40" height="40"><span><b>Greg says</b>The grapple holds the piece before the saw cuts. That's the whole game.</span></p>
    <p class="lede" style="margin-top:1rem">A rotating telehandler with a grapple saw takes trees apart from the ground. Nobody hangs in the canopy over a roof, nothing free-falls, and every piece lands where you want it.</p>
    <ul class="why-list">
     <li><span class="wi"><svg><use href="#i-shield"/></svg></span><div><b>Safer crews</b><span>Fewer climbs and less rigging. The grapple holds each piece before the saw cuts.</span></div></li>
@@ -1073,7 +1176,7 @@ form.q input:focus,form.q select:focus,form.q textarea:focus{border-color:#0c0e0
 </div></section>
 <section class="machines" id="machines">
  <div class="wrap">
-  <div class="sv-head rv"><div><span class="kick">The machines</span><h2 style="margin-top:.8rem">Pick your reach.</h2></div>
+  <div class="sv-head rv"><div><span class="kick">The machines</span><h2 style="margin-top:.8rem">Pick your reach.</h2><p class="gsays rv"><img src="img/greg-face-256.png" alt="" width="40" height="40"><span><b>Greg says</b>Most arborist crews land on the 50.30. Ask me why.</span></p></div>
    <div class="cta-row" style="margin-top:0"><a class="btn btn-call" href="#contact"><svg><use href="#i-clip"/></svg>Spec a machine with Greg</a></div></div>
   <div class="mgrid">
    <article class="mc rv"><figure><img src="img/summer-roto-800.webp" alt="Merlo Roto working on a summer lawn" loading="lazy" decoding="async"></figure><div class="mb"><span class="badge" style="background:#3d8f10">Compact</span><h3>R50.26 S Plus</h3><div class="spec"><span>5 t class</span><span>~26 m lift</span></div><p>The compact Roto for tight residential lots and crews stepping into machine-assisted removals.</p></div></article>
@@ -1087,7 +1190,7 @@ form.q input:focus,form.q select:focus,form.q textarea:focus{border-color:#0c0e0
 
 <section id="stories">
  <div class="wrap">
-  <div class="sv-head rv"><div><span class="kick">Real crews, real removals</span><h2 style="margin-top:.8rem">Hear it from the owners.</h2></div>
+  <div class="sv-head rv"><div><span class="kick">Real crews, real removals</span><h2 style="margin-top:.8rem">Hear it from the owners.</h2><p class="gsays rv"><img src="img/greg-face-256.png" alt="" width="40" height="40"><span><b>Greg says</b>Don't take my word for it. These owners run one.</span></p></div>
    <div class="cta-row" style="margin-top:0"><a class="btn btn-call" href="#contact"><svg><use href="#i-clip"/></svg>Book a demo</a></div></div>
   <div class="stories2">
    <div class="st-main"><div class="story rv"><button class="yt" data-yt="72XeIt7DxCU" aria-label="Play Ontario's Choice Tree Service story"><img src="img/roto-sunset-lift-800.webp" alt="" loading="lazy"><span class="play"></span></button><div class="sc"><b>Ontario's Choice Tree Service</b><small>Roto 50.30 testimonial</small></div></div><div class="st-pair"><div class="story rv"><button class="yt" data-yt="MtKpj-oTYOE" aria-label="Play Brad's Tree Service story"><img src="media/story-MtKpj-oTYOE.jpg" alt="" loading="lazy"><span class="play"></span></button><div class="sc"><b>Brad's Tree Service</b><small>Merlo Roto for arborists</small></div></div><div class="story rv"><button class="yt" data-yt="aKDpUzQ3kV4" aria-label="Play Cracking the code of the tree industry"><img src="img/sunset-grapple-800.webp" alt="" loading="lazy"><span class="play"></span></button><div class="sc"><b>Cracking the code</b><small>Roto in the tree industry</small></div></div></div></div>
@@ -1101,7 +1204,7 @@ form.q input:focus,form.q select:focus,form.q textarea:focus{border-color:#0c0e0
   <div class="demo-img rv"><img src="img/ig-184.webp" alt="Greg at a hands-on Roto and grapple saw demo day in Erin, Ontario" loading="lazy" decoding="async"></div>
   <div class="rv">
    <span class="kick">Hands-on demo days</span>
-   <h2 style="margin-top:.8rem">Sit in the seat. Cut 'em down.</h2>
+   <h2 style="margin-top:.8rem">Sit in the seat. Cut 'em down.</h2><p class="gsays rv"><img src="img/greg-face-256.png" alt="" width="40" height="40"><span><b>Greg says</b>Come cut 'em down yourself. Coffee's on us.</span></p>
    <p class="lede" style="margin-top:1rem">The best way to know if a Roto fits your business is to run one. Book a slot at the next demo day or ask about a demo on your own job.</p>
    <ul class="checks"><li><svg><use href="#i-check"/></svg>You get to cut 'em down yourself</li><li><svg><use href="#i-check"/></svg>Owner/operators on site to talk shop</li><li><svg><use href="#i-check"/></svg>Plenty of food and coffee</li><li><svg><use href="#i-check"/></svg>Straight answers on production and payback</li></ul>
    <div class="cta-row"><a class="btn btn-call cta2" href="#contact"><span class="ci"><svg><use href="#i-clip"/></svg></span><span class="ct"><b>Book my demo slot</b><small>Tell me your preferred day</small></span><span class="ca" aria-hidden="true">&rarr;</span></a><a class="btn btn-quote" href="sms:+12267528440">Text 226-752-8440</a></div>
@@ -1111,12 +1214,18 @@ form.q input:focus,form.q select:focus,form.q textarea:focus{border-color:#0c0e0
 
 <section class="greg" id="greg">
  <div class="wrap greg-grid">
-  <div class="greg-cut rv"><img class="g1" src="img/greg-truck.webp" alt="Greg Scott in his truck with a Merlo Roto behind him" width="640" height="800" loading="lazy" decoding="async"><img class="g3" src="img/greg-hivis.webp" alt="Greg Scott in a hi-vis vest" loading="lazy" decoding="async"><img class="g2" src="img/greg-badge-480.webp" alt="" loading="lazy"></div>
+  <div class="greg-cut rv"><img class="g1" src="img/greg-truck.webp" alt="Greg Scott in his truck with a Merlo Roto behind him" width="640" height="800" loading="lazy" decoding="async"></div>
   <div class="greg-txt rv">
    <span class="kick">Meet Greg</span>
    <h2 style="margin-top:.8rem">Grapple Saw Greg.</h2>
    <p class="lede" style="margin-top:1rem">Greg Scott is a National Urban Forestry Specialist building a community of like-minded pros who use a Merlo Roto to revolutionize their tree removal operations. He spends his days on job sites with crews, not behind a desk.</p>
-   <div class="ocaa"><img src="img/ig-061.webp" alt="" loading="lazy"><div><b>Ontario Commercial Arborists Association</b><small>Board of Directors</small></div></div>
+   <ul class="trust-b tb-grid" aria-label="Greg's affiliations">
+ <li><span class="tb-i"><svg><use href="#i-award"/></svg></span><span><b>OCAA Board of Directors</b><small>Ontario Commercial Arborists Association</small></span></li>
+ <li><span class="tb-i"><svg><use href="#i-shield"/></svg></span><span><b>Manulift Telescopic</b><small>National Urban Forestry Specialist</small></span></li>
+ <li><span class="tb-i"><svg><use href="#i-check"/></svg></span><span><b>Merlo Roto specialist</b><small>R50.26 to R50.35 S Plus</small></span></li>
+ <li><span class="tb-i"><svg><use href="#i-leaf"/></svg></span><span><b>Westtech Woodcracker</b><small>CS750 grapple saw</small></span></li>
+ <li><span class="tb-i"><svg><use href="#i-clip"/></svg></span><span><b>Certified used Merlo</b><small>Deals on Roto + fixed chassis</small></span></li>
+</ul>
    <div class="cta-row"><a class="btn btn-call" href="tel:+12267528440"><svg><use href="#i-phone"/></svg>Call or text Greg</a><a class="btn btn-quote" href="https://www.instagram.com/grapplesawgreg.merlo/" rel="noopener">Follow on Instagram</a></div>
   </div>
  </div>
@@ -1124,7 +1233,7 @@ form.q input:focus,form.q select:focus,form.q textarea:focus{border-color:#0c0e0
 
 <section id="reels">
  <div class="wrap">
-  <div class="sv-head rv"><div><span class="kick">From the job sites</span><h2 style="margin-top:.8rem">Watch the Roto work.</h2></div>
+  <div class="sv-head rv"><div><span class="kick">From the job sites</span><h2 style="margin-top:.8rem">Watch the Roto work.</h2><p class="gsays rv"><img src="img/greg-face-256.png" alt="" width="40" height="40"><span><b>Greg says</b>More job site reels on my Instagram.</span></p></div>
    <div class="cta-row" style="margin-top:0"><a class="btn btn-quote" href="https://www.instagram.com/grapplesawgreg.merlo/" rel="noopener">See all reels on Instagram</a><a class="btn btn-call" href="#contact">Book a demo</a></div></div>
   <div class="reels rv">
    <a href="https://www.instagram.com/grapplesawgreg.merlo/" rel="noopener" aria-label="Watch on Instagram"><img src="img/ig-111.webp" alt="" loading="lazy" decoding="async"></a><a href="https://www.instagram.com/grapplesawgreg.merlo/" rel="noopener" aria-label="Watch on Instagram"><img src="img/ig-106.webp" alt="" loading="lazy" decoding="async"></a><a href="https://www.instagram.com/grapplesawgreg.merlo/" rel="noopener" aria-label="Watch on Instagram"><img src="img/ig-119.webp" alt="" loading="lazy" decoding="async"></a><a href="https://www.instagram.com/grapplesawgreg.merlo/" rel="noopener" aria-label="Watch on Instagram"><img src="img/ig-105.webp" alt="" loading="lazy" decoding="async"></a><a href="https://www.instagram.com/grapplesawgreg.merlo/" rel="noopener" aria-label="Watch on Instagram"><img src="img/ig-113.webp" alt="" loading="lazy" decoding="async"></a><a href="https://www.instagram.com/grapplesawgreg.merlo/" rel="noopener" aria-label="Watch on Instagram"><img src="img/ig-125.webp" alt="" loading="lazy" decoding="async"></a><a href="https://www.instagram.com/grapplesawgreg.merlo/" rel="noopener" aria-label="Watch on Instagram"><img src="img/ig-108.webp" alt="" loading="lazy" decoding="async"></a><a href="https://www.instagram.com/grapplesawgreg.merlo/" rel="noopener" aria-label="Watch on Instagram"><img src="img/ig-059.webp" alt="" loading="lazy" decoding="async"></a><a href="https://www.instagram.com/grapplesawgreg.merlo/" rel="noopener" aria-label="Watch on Instagram"><img src="img/ig-115.webp" alt="" loading="lazy" decoding="async"></a><a href="https://www.instagram.com/grapplesawgreg.merlo/" rel="noopener" aria-label="Watch on Instagram"><img src="img/ig-198.webp" alt="" loading="lazy" decoding="async"></a><a href="https://www.instagram.com/grapplesawgreg.merlo/" rel="noopener" aria-label="Watch on Instagram"><img src="img/ig-097.webp" alt="" loading="lazy" decoding="async"></a><a href="https://www.instagram.com/grapplesawgreg.merlo/" rel="noopener" aria-label="Watch on Instagram"><img src="img/ig-040.webp" alt="" loading="lazy" decoding="async"></a>
@@ -1152,12 +1261,14 @@ form.q input:focus,form.q select:focus,form.q textarea:focus{border-color:#0c0e0
    <label class="full">Timeline<select><option>Just researching</option><option>Next 6 months</option><option>Next season</option><option>Ready now</option></select></label>
    <label class="full">Anything else?<textarea placeholder="Crew size, typical trees, questions for Greg"></textarea></label>
    <button class="btn btn-call" type="submit">Request my demo</button>
+   <p class="fsig"><span class="sig">Talk soon, Greg</span></p>
    <p class="fine">Greg replies personally. Prefer to talk? Call or text 226-752-8440.</p>
   </form>
  </div>
 </section>
 </main>
 
+<div class="hivest" aria-hidden="true"></div>
 <footer class="ft2">
  <div class="haz ft-haz" aria-hidden="true"></div>
  <div class="wrap">
@@ -1227,6 +1338,24 @@ form.q input:focus,form.q select:focus,form.q textarea:focus{border-color:#0c0e0
  if(!rm){addEventListener('load',function(){hv.preload='auto';hv.load();hv.play().then(function(){document.querySelector('.hero .poster').style.display='none'}).catch(function(){})})}
 
  document.querySelectorAll('.yt').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.title='Video';f.style.cssText='position:absolute;inset:0;width:100%;height:100%;border:0';b.innerHTML='';b.appendChild(f)},{once:true})});
+
+ /* v4 pro motion */
+ (function(){
+  var h=document.querySelector('.hero h1');
+  if(h&&!rm){var d=0;(function walk(n){[].slice.call(n.childNodes).forEach(function(c){if(c.nodeType===3){var f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(function(t){if(!t)return;if(/^\s+$/.test(t)){f.appendChild(document.createTextNode(t));return}var w=document.createElement('span');w.className='w';var i=document.createElement('i');i.textContent=t;i.style.animationDelay=(0.15+d*0.07)+'s';d++;w.appendChild(i);f.appendChild(w)});c.parentNode.replaceChild(f,c)}else if(c.nodeType===1)walk(c)})})(h)}
+  var groups=['.pf-hl','.trust-b','.reels','.times','.mgrid','.why-list','.checks','.stories2'];
+  groups.forEach(function(sel){document.querySelectorAll(sel).forEach(function(g){g.classList.add('stg');[].slice.call(g.children).forEach(function(c,i){c.style.transitionDelay=(i*0.07)+'s'});
+   if(rm){g.classList.add('in');return}
+   var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){g.classList.add('in');o.disconnect();setTimeout(function(){[].slice.call(g.children).forEach(function(c){c.style.transitionDelay=''})},1600)}},{rootMargin:'0px 0px -10% 0px'});o.observe(g)})});
+  var fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+  if(fine&&!rm){
+   document.querySelectorAll('.mc,.trust-b li,form.q,.q-side .callcard,.time,.gsays').forEach(function(el){el.classList.add('spot');if(getComputedStyle(el).position==='static')el.style.position='relative';
+    el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px')})});
+   document.querySelectorAll('.mc').forEach(function(el){el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.classList.add('tilt');el.style.transform='perspective(900px) rotateX('+(-y*6)+'deg) rotateY('+(x*7)+'deg) translateY(-6px)'});
+    el.addEventListener('pointerleave',function(){el.classList.remove('tilt');el.style.transform=''})});
+   document.querySelectorAll('.btn-call,.btn-quote,.b-take,.tapcall').forEach(function(b){b.classList.add('mag');b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect(),x=e.clientX-r.left-r.width/2,y=e.clientY-r.top-r.height/2;b.style.transform='translate('+(x*.12)+'px,'+(y*.22)+'px)'});b.addEventListener('pointerleave',function(){b.style.transform=''})});
+  }
+ })();
 })();
 </script>
 </body>
