@@ -468,6 +468,47 @@ form.q input,form.q select,form.q textarea{width:100%;min-width:0}
  .hero-in{padding-top:160px}
 }
 @media (prefers-reduced-motion:reduce){.logo,.logo img,.boom{transition:none}}
+
+/* round 10: TK footer hover lines + gold 811 in hero */
+.ft2 .f-grid2 a,.ft2 .copy2 a,.ft2 .f-more{background:linear-gradient(var(--lime),var(--lime)) 0 100%/0 2px no-repeat;transition:background-size .25s cubic-bezier(.2,.7,.2,1),color .2s;padding-bottom:2px}
+.ft2 .f-grid2 a:hover,.ft2 .f-grid2 a:focus-visible,.ft2 .f-more:hover{background-size:100% 2px;color:#fff}
+.ft2 .soc a{background:none!important;padding:0}
+.ft2 .soc a:hover{background:var(--green)!important;border-color:var(--green)}
+.sq li::before{transition:transform .25s}
+.sq li:hover::before{transform:rotate(45deg) scale(1.3)}
+.gbig{border-color:rgba(251,188,4,.55);background:radial-gradient(120% 160% at 30% 50%,rgba(251,188,4,.2),rgba(6,18,6,.55) 60%);box-shadow:0 0 0 1px rgba(251,188,4,.15),0 12px 30px -12px rgba(251,188,4,.35)}
+.gb-n,.ach-n{background:linear-gradient(100deg,#ffe58a 0%,#fbbc04 30%,#d99a00 46%,#fff3c4 52%,#fbbc04 60%,#ffe58a 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:goldsheen 5.5s ease-in-out infinite}
+.gb-n{filter:drop-shadow(0 3px 10px rgba(251,188,4,.35));font-size:2.35rem}
+.gb-t small{color:#f3e2a6}
+@keyframes goldsheen{0%,40%{background-position:100% 0}80%,100%{background-position:0 0}}
+@media (prefers-reduced-motion:reduce){.gb-n,.ach-n{animation:none}}
+
+/* round 10b: hero badges enhanced */
+.hi{position:relative;overflow:hidden;background:linear-gradient(145deg,#45c43c 0%,#0f6e0d 52%,#0a4d09 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -2px 0 rgba(0,0,0,.28),0 8px 18px -8px rgba(0,0,0,.75)}
+.hi::after{content:"";position:absolute;top:-20%;bottom:-20%;width:45%;left:-70%;transform:skewX(-18deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);animation:tileshine 5s ease-in-out infinite}
+.hb:nth-child(3) .hi::after{animation-delay:.4s}
+@keyframes tileshine{0%,60%{left:-70%}85%,100%{left:130%}}
+.hi.isa{background:#fff;padding:3px 7px}
+.hi.isa img{height:100%;width:auto;display:block}
+.hi.isa::after{animation-delay:-.4s;background:linear-gradient(90deg,transparent,rgba(255,255,255,.8),transparent)}
+.hi-medal{width:38px;height:47px;flex:none;filter:drop-shadow(0 4px 8px rgba(0,0,0,.5));margin:-4px 0}
+.hb{transition:background .25s,transform .25s;border-radius:10px}
+.hb:hover{background:rgba(255,255,255,.07);transform:translateY(-2px)}
+.hb b{text-shadow:0 2px 10px rgba(0,0,0,.45)}
+@media (max-width:640px){.hi.isa{padding:2px 5px}.hi-medal{width:30px;height:37px}}
+@media (prefers-reduced-motion:reduce){.hi::after{animation:none;display:none}}
+
+/* round 11: logo plate only at top, clean light logo when solid; Merlo never covered */
+.logo{display:grid}
+.logo img{grid-area:1/1;transition:height .5s cubic-bezier(.2,.7,.2,1),opacity .35s}
+.logo .l-light{opacity:0}
+#hd.solid .logo{background:transparent;box-shadow:none;padding:0;border-radius:0;align-self:center;margin-top:0}
+#hd.solid .logo .l-dark{opacity:0}
+#hd.solid .logo .l-light{opacity:1}
+#hd.solid .logo img{height:50px}
+.boom{z-index:5}
+#hd:not(.solid) .boom{transform:translateY(76px)}
+@media (max-width:640px){#hd:not(.solid) .boom{transform:translateY(32px) scale(.86)}#hd.solid .logo img{height:40px}.hero-in{padding-top:168px}}
 </style>
 </head>
 <body>
@@ -484,7 +525,7 @@ form.q input,form.q select,form.q textarea{width:100%;min-width:0}
 
 <header id="hd">
  <div class="wrap hd-in">
-  <a class="logo" href="#top" aria-label="Brad's Tree Service home"><img src="img/logo-dark.png" alt="Brad's Tree Service logo" width="1160" height="348"></a>
+  <a class="logo" href="#top" aria-label="Brad's Tree Service home"><img class="l-dark" src="img/logo-dark.png" alt="Brad's Tree Service logo" width="1160" height="348"><img class="l-light" src="img/logo-light.png" alt="" aria-hidden="true" width="1160" height="348"></a>
   <nav class="main" id="nav">
    <a href="#services">Services</a><a href="#merlo">The Merlo</a><a href="#crew">Our Family</a><a href="#reviews">Reviews</a><a href="#roots">Roots of Kindness</a><a href="#areas">Areas</a>
   </nav>
@@ -567,10 +608,24 @@ form.q input,form.q select,form.q textarea{width:100%;min-width:0}
    <a class="gbig" href="https://maps.google.com/?cid=12201210754367564112" rel="noopener"><svg class="g gw" viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg><span class="gb-n" data-count="811">811</span><span class="gb-t"><span class="st" aria-hidden="true">★★★★★</span><small>Google reviews · 4.9</small></span></a>
   </div>
   <div class="hbar">
-   <div class="hb"><span class="hi"><svg><use href="#i-leaf"/></svg></span><div><b>ISA</b><small>Certified Arborists</small></div></div>
+   <div class="hb"><span class="hi isa"><img src="img/isa-logo-800.webp" alt="" width="800" height="1229"></span><div><b>ISA</b><small>Certified Arborists</small></div></div>
    <div class="hb"><span class="hi"><svg><use href="#i-shield"/></svg></span><div><b><span data-count="5" data-pre="$" data-suf="M">$5M</span></b><small>Liability + WSIB</small></div></div>
    <div class="hb"><span class="hi"><svg><use href="#i-clock"/></svg></span><div><b><span data-count="24" data-suf="/7">24/7</span></b><small>Emergency service</small></div></div>
-   <div class="hb"><span class="hi"><svg><use href="#i-award"/></svg></span><div><b>Top <span data-count="3">3</span></b><small>In Barrie since 2017</small></div></div>
+   <div class="hb"><svg class="hi-medal" viewBox="0 0 44 54" aria-hidden="true">
+ <defs>
+  <linearGradient id="mFaceH" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd2ac"/><stop offset=".28" stop-color="#ff9a4d"/><stop offset=".55" stop-color="#f26a1b"/><stop offset=".8" stop-color="#c2500e"/><stop offset="1" stop-color="#ff9e5c"/></linearGradient>
+  <linearGradient id="mRimH" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe2c7"/><stop offset=".45" stop-color="#d9580f"/><stop offset="1" stop-color="#8f3a07"/></linearGradient>
+  <linearGradient id="mTailH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b8480b"/><stop offset=".5" stop-color="#f58a3d"/><stop offset="1" stop-color="#a8400a"/></linearGradient>
+  <linearGradient id="mShineH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <clipPath id="mClipH"><circle cx="22" cy="18" r="16"/></clipPath>
+ </defs>
+ <path d="M11 28 5 50l8-4 5 7 5-21z" fill="url(#mTailH)"/><path d="M33 28l6 22-8-4-5 7-5-21z" fill="url(#mTailH)"/>
+ <circle cx="22" cy="18" r="16" fill="url(#mRimH)"/>
+ <circle cx="22" cy="18" r="12.6" fill="url(#mFaceH)" stroke="#a8440a" stroke-width=".8"/>
+ <path d="m22 9.6 2.5 5.1 5.6.8-4 4 .9 5.6-5-2.6-5 2.6.9-5.6-4-4 5.6-.8z" fill="#c24f0c" opacity=".55" transform="translate(.5 .6)"/>
+ <path d="m22 9.6 2.5 5.1 5.6.8-4 4 .9 5.6-5-2.6-5 2.6.9-5.6-4-4 5.6-.8z" fill="#ffc08a"/>
+ <g clip-path="url(#mClipH)"><rect x="-14" y="-4" width="9" height="46" fill="url(#mShineH)" transform="skewX(-18)"><animate attributeName="x" values="-14;-14;52;52" keyTimes="0;.55;.8;1" dur="4.2s" begin="0.0s" repeatCount="indefinite"/></rect></g>
+</svg><div><b>Top <span data-count="3">3</span></b><small>In Barrie since 2017</small></div></div>
   </div>
  </div>
 </section>
@@ -877,10 +932,10 @@ form.q input,form.q select,form.q textarea{width:100%;min-width:0}
     <p>Dangerous removals, pruning, stump grinding and 24/7 storm work across Barrie and Simcoe County.</p>
     <div class="soc"><a href="https://www.instagram.com/bradstreeservicebarrie/" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg></a><a href="https://www.facebook.com/253519798467476" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z"/></svg></a></div></div>
    <div><h4>Services</h4><ul class="sq"><li><a href="#services">Tree removal</a></li><li><a href="#services">Pruning &amp; hedges</a></li><li><a href="#services">Stump grinding</a></li><li><a href="#storm">24/7 emergency</a></li><li><a href="#merlo">Merlo removals</a></li><li><a href="#areas">Firewood</a></li></ul></div>
-   <div><h4>Areas served</h4><ul class="sq"><li>Barrie</li><li>Innisfil</li><li>Shanty Bay</li><li>Oro-Medonte</li><li>Bradford</li><li>Essa &amp; Utopia</li></ul><a class="f-more" href="#areas">All of Simcoe County <span aria-hidden="true">&rarr;</span></a></div>
+   <div><h4>Areas served</h4><ul class="sq"><li><a href="#areas">Barrie</a></li><li><a href="#areas">Innisfil</a></li><li><a href="#areas">Shanty Bay</a></li><li><a href="#areas">Oro-Medonte</a></li><li><a href="#areas">Bradford</a></li><li><a href="#areas">Essa &amp; Utopia</a></li></ul><a class="f-more" href="#areas">All of Simcoe County <span aria-hidden="true">&rarr;</span></a></div>
    <div><h4>Contact</h4><ul class="ic-l"><li><svg><use href="#i-phone"/></svg><a href="tel:+17056072684"><b>(705) 607-2684</b></a></li><li><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg><a href="mailto:info@bradstreeservice.ca">info@bradstreeservice.ca</a></li><li><svg><use href="#i-clock"/></svg><span>24/7 emergency service</span></li><li><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>5413 County Road 90, Essa</span></li></ul></div>
    <div><h4>Why Brad's</h4><div class="seal"><img src="img/isa-logo-800.webp" alt="ISA Certified Arborist" width="800" height="1229" loading="lazy" decoding="async"><span><b>ISA Certified</b><small>Arborists on every crew</small></span></div>
-    <ul class="sq"><li>$5M liability + WSIB</li><li>Family-run since 2017</li><li><a href="#roots">Roots of Kindness</a></li></ul></div>
+    <ul class="sq"><li><a href="#crew">$5M liability + WSIB</a></li><li><a href="#crew">Family-run since 2017</a></li><li><a href="#roots">Roots of Kindness</a></li></ul></div>
   </div>
   <div class="hire"><span>Now hiring: grounds crew and climbing arborists. Full benefits after 3 months, we promote from within.</span><a class="btn btn-quote" href="mailto:info@bradstreeservice.ca?subject=Job%20application">Apply</a></div>
   <div class="copy2"><span>&copy; 2026 Brad's Tree Service Ltd. All rights reserved.</span><span>Serving Barrie and all of Simcoe County</span></div>
