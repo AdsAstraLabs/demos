@@ -1185,6 +1185,23 @@ section:has(.next){padding-bottom:clamp(2.4rem,5vw,3.4rem)}
 #hd:not(.solid) .hd-in{height:auto;padding-top:22px;padding-bottom:6px;min-height:110px}
 @media (max-width:640px){#hd:not(.solid) .hd-in{padding-top:14px;min-height:80px}}
 .greg-sig{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.4rem;margin-top:1.6rem}
+/* old way v2: pieces hanging off a rigging line */
+.pains{position:relative;padding-top:58px;margin-top:2.2rem;gap:1.4rem}
+.pains::before{content:"";position:absolute;top:10px;left:-1.5%;right:-1.5%;height:9px;border-radius:9px;background:repeating-linear-gradient(115deg,#c08a55 0 5px,#8a5f37 5px 10px);box-shadow:0 6px 14px -6px rgba(0,0,0,.8)}
+.pain{overflow:visible;transform-origin:50% -48px;animation:sway 7s ease-in-out infinite}
+.pain:nth-child(2){animation-delay:-2.3s}.pain:nth-child(3){animation-delay:-4.6s}
+@keyframes sway{0%,100%{transform:rotate(-.9deg)}50%{transform:rotate(.9deg)}}
+.pain::after{content:"";position:absolute;left:50%;top:-40px;width:4px;height:34px;transform:translateX(-50%);background:repeating-linear-gradient(180deg,#c08a55 0 4px,#8a5f37 4px 8px);border-radius:2px}
+.pain::before{left:50%!important;top:-11px!important;bottom:auto!important;width:16px!important;height:16px!important;border-radius:50%;border:3px solid #c9ccc4;background:transparent!important;transform:translateX(-50%);z-index:2}
+.pain .tag{display:inline-flex;align-items:center;gap:.45rem;background:#f26a1b;color:#0b0d0b;font:800 .64rem/1 Barlow,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:.42rem .75rem .42rem .5rem;border-radius:4px 12px 12px 4px;transform:rotate(-2deg)}
+.pain .tag::before{content:"";width:7px;height:7px;border-radius:50%;background:#0b0d0b}
+.pain .pi{display:block;width:46px;height:46px;margin:1.1rem 0 .9rem;fill:none;stroke:#e9e6dc;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pain:hover{animation-play-state:paused}
+.pain:hover .pi{stroke:#94e04c}
+@media (max-width:760px){.pains::before{display:none}.pains{padding-top:44px;gap:44px}.pain::after{top:-46px;height:40px}}
+@media (prefers-reduced-motion:reduce){.pain{animation:none}}
+#bmap{height:440px}
+@media (max-width:640px){#bmap{height:320px}}
 </style>
 </head>
 <body>
@@ -1273,11 +1290,11 @@ section:has(.next){padding-bottom:clamp(2.4rem,5vw,3.4rem)}
  <div class="wrap">
   <div class="old-head rv"><span class="kick">01 · The old way</span>
    <h2 style="margin-top:.8rem">Ropes, risk and a full day up the tree.</h2>
-   <p class="lede" style="margin-top:1rem">You know the job. A big tree over a roof, a climber tied in for hours, every piece rigged and lowered by hand. It works, until the day it doesn't.</p></div>
+   <p class="lede" style="margin-top:1rem">You know the job. A big tree over a roof, a climber tied in for hours, every piece rigged and lowered by hand. It works. Until the day it doesn't.</p></div>
   <div class="pains">
-   <div class="pain"><span class="pn">01</span><b>A climber in the canopy</b><p>Your best guy hanging over a roof, a deck or a power line, for hours.</p></div>
-   <div class="pain"><span class="pn">02</span><b>Every piece rigged</b><p>Ropes, blocks and a ground crew on every cut. Slow, heavy and one mistake from a claim.</p></div>
-   <div class="pain"><span class="pn">03</span><b>A full day, a full crew</b><p>Big removals eat the whole day and tie up the whole team. You can only book so many.</p></div>
+   <div class="pain"><span class="tag">Work at height</span><svg class="pi" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 1v12"/><circle cx="24" cy="17" r="4"/><path d="M24 21v13M24 25l-9 5M24 25l9-7M24 34l-6 11M24 34l6 11"/></svg><b>A climber in the canopy</b><p>Your best guy tied in over a roof, a deck or a power line. For hours.</p></div>
+   <div class="pain"><span class="tag">Rigging</span><svg class="pi" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="14" r="8"/><circle cx="24" cy="14" r="2"/><path d="M24 1v5M16 14v30M32 14v17"/><rect x="26" y="31" width="12" height="13" rx="2"/></svg><b>Every piece rigged</b><p>Ropes, blocks and a ground crew on every cut. Slow, heavy, and one bad cut from a claim.</p></div>
+   <div class="pain"><span class="tag">Crew time</span><svg class="pi" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="27" r="17"/><path d="M24 17v10l7 4M18 3h12M24 3v7"/></svg><b>A full day, a full crew</b><p>One big removal eats the day and ties up the whole team. You can only book so many.</p></div>
   </div>
 
   <div class="vs rv" aria-label="Old way versus Roto">
@@ -1304,7 +1321,6 @@ section:has(.next){padding-bottom:clamp(2.4rem,5vw,3.4rem)}
    <div class="cta-row"><a class="btn btn-call" href="#contact"><svg><use href="#i-clip"/></svg>Book a demo</a><a class="btn btn-quote" href="tel:+12267528440">Call or text Greg</a></div>
   </div>
   <div class="why-side rv">
-   <p class="gsays gsays-top"><img src="img/greg-face-256.png" alt="" width="40" height="40"><span>The grapple holds the piece before the saw cuts. That's the whole game.</span></p>
    <span class="times-lbl">Real job times</span>
    <div class="times">
     <div class="time"><img src="img/grapple-trunk-800.webp" alt="Grapple saw holding a trunk section" loading="lazy" decoding="async"><b>30 min</b><small>Tree removal, schoolside</small></div>
@@ -1387,7 +1403,7 @@ section:has(.next){padding-bottom:clamp(2.4rem,5vw,3.4rem)}
    <p class="lede" style="margin-top:1rem">Tell me about your crew and the trees you take down. I'll tell you straight if a Roto makes sense for your business, and what it would take.</p>
    <ul class="checks"><li><svg><use href="#i-check"/></svg>Which Roto fits your work and your lots</li><li><svg><use href="#i-check"/></svg>Real production and payback numbers</li><li><svg><use href="#i-check"/></svg>A seat at demo day, or a demo on your own job</li><li><svg><use href="#i-check"/></svg>Certified used Merlo deals when they come up</li></ul>
    <div class="cta-row"><a class="btn btn-call cta2" href="tel:+12267528440"><span class="ci"><svg><use href="#i-phone"/></svg></span><span class="ct"><b>Call or text Greg</b><small>226-752-8440</small></span><span class="ca" aria-hidden="true">&rarr;</span></a><a class="btn btn-quote cta2" href="#contact"><span class="ci"><svg><use href="#i-clip"/></svg></span><span class="ct"><b>Book a demo</b><small>Pick your day</small></span><span class="ca" aria-hidden="true">&rarr;</span></a></div>
-   <p class="greg-sig"><span class="sig">Talk soon, Greg</span><a class="in-handle" href="https://www.instagram.com/grapplesawgreg.merlo/" rel="noopener">@grapplesawgreg.merlo</a></p>
+   <p class="greg-sig"><span class="sig">Talk soon, Greg</span><a class="in-handle" href="mailto:gregory.scott@manulift.ca">gregory.scott@manulift.ca</a></p>
   </div>
  </div>
  <div class="wrap"><a class="next rv" href="#contact"><span>Up next</span><b>Book a demo</b><i aria-hidden="true">&darr;</i></a></div>
@@ -1399,8 +1415,8 @@ section:has(.next){padding-bottom:clamp(2.4rem,5vw,3.4rem)}
    <span class="kick">08 · Book a demo</span>
    <h2 style="margin-top:.8rem">Let's talk machines.</h2>
    <p class="lede" style="margin-top:1rem">Tell me about your crew and the trees you take down. I'll set you up with a hands-on demo and real numbers for your business.</p>
-   <div class="mapbox"><div class="map-tag"><svg><use href="#i-leaf"/></svg>Coast to coast</div><div id="bmap" role="img" aria-label="Map of Canada showing Roto crews and demo locations"></div><div class="map-legend"><span><i class="lg-pin"></i>Crews &amp; demos</span></div></div>
-   <div class="callcard"><div style="font-weight:800;color:#c8d6cb">Call or text Greg</div><a class="num" href="tel:+12267528440">226-752-8440</a><dl><dt>Instagram</dt><dd><a href="https://www.instagram.com/grapplesawgreg.merlo/">@grapplesawgreg.merlo</a></dd><dt>Facebook</dt><dd><a href="https://www.facebook.com/1105215669333204">Grapple Saw Greg</a></dd></dl></div>
+   <div class="mapbox"><div class="map-tag"><svg><use href="#i-leaf"/></svg>Coast to coast</div><div id="bmap" role="img" aria-label="Map of Canada showing Roto crews and demo locations"></div><div class="map-legend"><span><i class="lg-pin"></i>Merlo crews &amp; demo days</span></div></div>
+   <div class="callcard"><div style="font-weight:800;color:#c8d6cb">Call or text Greg</div><a class="num" href="tel:+12267528440">226-752-8440</a><dl><dt>Email</dt><dd><a href="mailto:gregory.scott@manulift.ca">gregory.scott@manulift.ca</a></dd><dt>Instagram</dt><dd><a href="https://www.instagram.com/grapplesawgreg.merlo/">@grapplesawgreg.merlo</a></dd><dt>Facebook</dt><dd><a href="https://www.facebook.com/1105215669333204">Grapple Saw Greg</a></dd></dl></div>
   </div>
   <form class="q rv" onsubmit="event.preventDefault();var b=this.querySelector('button');b.textContent='Demo only, not sent';b.disabled=true">
    <h3>Request a demo</h3>
@@ -1480,10 +1496,23 @@ section:has(.next){padding-bottom:clamp(2.4rem,5vw,3.4rem)}
    var touch=matchMedia('(pointer:coarse)').matches;
    var m=L.map(mapEl,{zoomSnap:.25,scrollWheelZoom:false,dragging:!touch,tap:false,zoomControl:false,attributionControl:true});if(!touch)L.control.zoom({position:'topright'}).addTo(m);
    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap contributors'}).addTo(m);
-   var pins=[['Essa / Barrie, ON',44.347,-79.809,"Brad's Tree Service runs an R50.30 + CS750"],['Erin, ON',43.775,-80.067,'Hands-on Roto + grapple saw demo days'],['Thunder Bay, ON',48.382,-89.246,'Roto work up north'],['Halifax, NS',44.649,-63.575,'All Green Tree Care runs a Merlo'],['Eastern Ontario',45.25,-75.9,'Eastern Ontario hands-on demo'],['West coast, BC',49.28,-123.12,'On the west coast']];
-   var grp=[];pins.forEach(function(p){var mk=L.circleMarker([p[1],p[2]],{radius:8,color:'#fff',weight:2.5,fillColor:'#f26a1b',fillOpacity:1}).addTo(m).bindTooltip('<b>'+p[0]+'</b><br>'+p[3],{direction:'top',offset:[0,-6],className:'yard-l'});grp.push([p[1],p[2]])});
+   var pins=[
+ ["Brad's Tree Service",44.32,-79.88,'Essa / Barrie, ON · Roto R50.30'],
+ ["Ontario's Choice Tree Service",43.10,-82.00,'Forest, ON · Roto R50.30'],
+ ['CLC Tree Services',42.98,-81.25,'London, ON · first R50.35 S Plus on tree removal in Canada'],
+ ['Neuheimer Tree Care',42.31,-83.04,'Windsor, ON · Merlo + Woodcracker'],
+ ['Droppin Branches',43.14,-80.26,'Brantford, ON · Merlo grapple saw'],
+ ['St. Catharines Tree Service',43.16,-79.25,'St. Catharines, ON · Merlo telehandler'],
+ ['Big Green Tree Care',43.91,-78.69,'Bowmanville, ON · Merlo grapple saw'],
+ ['Green Thumb Tree Specialists',45.42,-75.70,'Ottawa, ON · Roto R50.35 S Plus'],
+ ['Émondage SBP',45.53,-73.52,'Montreal South Shore, QC · Merlo felling head'],
+ ['All Green Tree Care',44.67,-63.58,'Dartmouth / Halifax, NS · Roto R50.30 S Plus'],
+ ['Demo days',43.775,-80.067,'Erin, ON · hands-on Roto + grapple saw'],
+ ['Thunder Bay, ON',48.382,-89.246,'Roto work up north'],
+ ['West coast, BC',49.28,-123.12,'On the west coast']];
+   var grp=[];pins.forEach(function(p){var mk=L.circleMarker([p[1],p[2]],{radius:6.5,color:'#fff',weight:2,fillColor:'#f26a1b',fillOpacity:1}).addTo(m).bindTooltip('<b>'+p[0]+'</b><br>'+p[3],{direction:'top',offset:[0,-6],className:'yard-l'});grp.push([p[1],p[2]])});
    var icon=L.divIcon({className:'',html:'<div class="bpin"><span class="pr"></span><span class="pb"></span><img src="img/greg-face-256.png" alt=""></div>',iconSize:[58,70],iconAnchor:[29,58]});
-   L.marker([43.68,-79.9],{icon:icon,keyboard:false}).addTo(m).bindTooltip('Greg, Southern Ontario',{permanent:true,direction:'top',offset:[0,-58],className:'yard-l'});
+   m.createPane('gregp').style.zIndex=350;L.marker([43.68,-79.9],{icon:icon,keyboard:false,pane:'gregp'}).addTo(m).bindTooltip('Greg, Southern Ontario',{permanent:true,direction:'top',offset:[0,-58],className:'yard-l'});
    m.fitBounds(grp,{padding:[30,30]});
   };document.body.appendChild(sc);},{rootMargin:'400px'});mio.observe(mapEl);}
  var hv=document.getElementById('heroVid');
