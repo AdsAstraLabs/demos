@@ -253,7 +253,7 @@ section{position:relative}
 .vidframe .hud::before,.vidframe .hud::after{content:"";position:absolute;width:26px;height:26px;border:3px solid var(--lime)}
 .vidframe .hud::before{top:-3px;left:-3px;border-right:0;border-bottom:0}
 .vidframe .hud::after{bottom:-3px;right:-3px;border-left:0;border-top:0}
-.vidframe .rec{position:absolute;top:22px;left:24px;display:flex;align-items:center;gap:.5rem;color:#fff}
+.vidframe .rec{position:absolute;top:26px;left:46px;display:flex;align-items:center;gap:.5rem;color:#fff}
 .vidframe .rec::before{content:"";width:9px;height:9px;border-radius:50%;background:#ff3b30;animation:blink 1.4s infinite}
 @keyframes blink{50%{opacity:.2}}
 .gs ul{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.75rem}
@@ -844,18 +844,18 @@ const vo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){if(!gv
 
 /* SIGNATURE: the rappel */
 const sec=$('#mission'),rope=$('#rope'),cl=$('#climber'),done=$('#ropeDone'),steps=$$('#steps .step');
-const NAMES=['Recon','Brief','Execute','Police the area'];
+const NAMES=['Recon','Brief','Execute','Police the area'];const CPF=[0.1,0.32,0.54,0.76];
 let cps=[];
 const build=()=>{cps.forEach(c=>c.remove());cps=[];const rh=rope.offsetHeight;
-  [0.12,0.37,0.62,0.87].forEach((f,i)=>{const c=document.createElement('div');c.className='cp';c.style.top=(rope.offsetTop+rh*f)+'px';c.innerHTML=`<span class="mono">${String(i+1).padStart(2,'0')} ${NAMES[i]}</span>`;rope.parentNode.appendChild(c);cps.push(c)})};
+  CPF.forEach((f,i)=>{const c=document.createElement('div');c.className='cp';c.style.top=(rope.offsetTop+rh*f)+'px';c.innerHTML=`<span class="mono">${String(i+1).padStart(2,'0')} ${NAMES[i]}</span>`;rope.parentNode.appendChild(c);cps.push(c)})};
 let last=-1;
 const tick=()=>{
   if(RM)return;
   const r=sec.getBoundingClientRect();const total=sec.offsetHeight-innerHeight;let p=Math.min(1,Math.max(0,-r.top/total));
-  const rh=rope.offsetHeight;const ch=cl.offsetHeight;const startY=rope.offsetTop-ch*.08;const y=startY+p*(rh*.9);
+  const rh=rope.offsetHeight;const ch=cl.offsetHeight;const y=rope.offsetTop+rh*(0.04+p*0.72)-ch*0.3;
   cl.style.transform=`translate(-36%,${y}px)`;done.style.height=Math.max(0,(y-rope.offsetTop)+ch*.05)+'px';
-  const idx=Math.min(3,Math.floor(p*4.2));
-  cps.forEach((c,i)=>c.classList.toggle('on',p>=([0.12,0.37,0.62,0.87][i]-0.1)/0.9));
+  const pos=0.04+p*0.72;let idx=0;CPF.forEach((f,i)=>{if(pos>=f-0.01)idx=i});
+  cps.forEach((c,i)=>c.classList.toggle('on',pos>=CPF[i]-0.01));
   if(idx!==last){last=idx;steps.forEach((s,i)=>s.classList.toggle('on',i===idx));$('#phase').textContent='0'+(idx+1);$('#status').textContent=idx===3?'Mission complete':NAMES[idx]}
 };
 if(!RM){build();addEventListener('resize',()=>{build();tick()});addEventListener('scroll',()=>requestAnimationFrame(tick),{passive:true});tick()}
