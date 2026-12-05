@@ -560,6 +560,187 @@ blockquote mark{background:linear-gradient(transparent 60%,rgba(210,253,13,.8) 6
   .wm b span,.wm .tg{clip-path:none!important}
   .mbg img{transition:none}
 }
+
+/* ===== round 5: map + footer ===== */
+.area2{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(1.6rem,3.6vw,3rem);align-items:stretch}
+.area-l{display:grid;gap:1rem;align-content:start}
+.area-l h2{margin-top:.2rem}
+.tgroup{display:grid;gap:.6rem;padding-top:.9rem;border-top:1px solid rgba(255,255,255,.1)}
+.tg-h{display:flex;align-items:baseline;gap:.6rem}
+.tg-h b{font:400 1.45rem/1 var(--disp);letter-spacing:.04em;color:#fff}
+.tg-h small{font:500 .78rem/1 var(--mono);letter-spacing:.08em;color:var(--mut);margin-left:auto}
+.sw{display:inline-block;width:11px;height:11px;transform:rotate(45deg);flex:none}
+.sw.lime{background:var(--lime)}.sw.sand{background:var(--sand)}
+.towns{display:flex;flex-wrap:wrap;gap:.45rem;margin:0}
+.towns button{font:600 .9rem/1 var(--body);padding:.55rem .8rem;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.02);color:#fff;cursor:pointer;transition:background .25s,color .25s,border-color .25s,transform .25s}
+.towns button:hover{border-color:var(--lime);transform:translateY(-2px)}
+.towns button.on{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+#towns1 button.on{background:var(--sand);border-color:var(--sand)}
+.area-l .nl{font-size:.95rem}
+.map-wrap{position:relative;min-height:440px;--c:26px;background:#1a1f15}
+.map-wrap #map{position:absolute;inset:0;min-height:0;height:auto;clip-path:none}
+#map .leaflet-tile-pane{filter:grayscale(1) sepia(.35) hue-rotate(40deg) saturate(1.25) brightness(.62) contrast(1.15)}
+.legend{position:absolute;left:14px;bottom:14px;z-index:500;display:flex;gap:1rem;background:rgba(12,14,10,.88);border:1px solid rgba(255,255,255,.12);padding:.55rem .8rem;color:#e9e6dc;font-size:.72rem}
+.legend span{display:flex;align-items:center;gap:.45rem}
+.legend i{width:9px;height:9px;transform:rotate(45deg)}
+.legend i.lime{background:var(--lime)}.legend i.sand{background:var(--sand)}
+.reset{position:absolute;right:14px;top:14px;z-index:500;background:var(--ink);color:#fff;border:1px solid rgba(210,253,13,.4);padding:.55rem .8rem;font-size:.72rem;cursor:pointer}
+.reset:hover{background:var(--lime);color:var(--ink)}
+.pin{width:14px;height:14px;transform:rotate(45deg);border:2px solid var(--ink);box-shadow:0 0 0 3px rgba(12,14,10,.35);opacity:0;animation:pinIn .6s cubic-bezier(.2,.7,.2,1) forwards;transition:transform .25s}
+.pin.g0{background:var(--lime)}.pin.g1{background:var(--sand)}
+.pin.hq{width:20px;height:20px;background:var(--ink);border:3px solid var(--lime)}
+.pin.hot{transform:rotate(45deg) scale(1.45)}
+@keyframes pinIn{from{opacity:0;transform:translateY(-14px) rotate(45deg) scale(.4)}to{opacity:1;transform:rotate(45deg) scale(1)}}
+.leaflet-container .leaflet-control-zoom a{border-radius:0;background:var(--ink);color:#fff;border-color:rgba(255,255,255,.15)}
+.leaflet-container .leaflet-control-zoom{border:1px solid rgba(255,255,255,.15);border-radius:0;margin:14px 0 0 14px}
+.leaflet-container .leaflet-control-attribution{background:rgba(12,14,10,.75);color:#9a9e8c}
+.leaflet-container .leaflet-control-attribution a{color:#c9cbbd}
+
+/* footer */
+footer.ft3{background:#070806;border-top:0;padding:0 0 1.2rem}
+.ft-band{position:relative;background:var(--od2);border-block:1px solid rgba(210,253,13,.22);overflow:hidden}
+.ft-band::before{content:"";position:absolute;inset:0;background:url(img/topo-lime.svg) center/1000px auto;opacity:.5}
+.fb-in{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(1.4rem,4vw,3.4rem);align-items:center;padding:clamp(2rem,4vw,3rem) 0}
+.fb-l{display:grid;gap:.8rem}
+.fb-l h2{font-size:clamp(2.5rem,5vw,4.2rem);color:#fff}
+.fb-l p{color:#d8d5c7;font-size:1.06rem;max-width:46ch}
+.fb-r{display:grid;gap:1rem;justify-items:stretch}
+.tapcall{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:1rem;text-decoration:none;background:var(--lime);color:var(--ink);padding:1rem 1.2rem 1rem 1rem;clip-path:polygon(16px 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%,0 16px);transition:transform .25s}
+.tapcall:hover{transform:translateY(-2px)}
+.tc-ic{width:52px;height:52px;display:grid;place-items:center;background:var(--ink);color:var(--lime);clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);position:relative}
+.tc-ic svg{width:24px;height:24px}
+.tc-ic::after{content:"";position:absolute;inset:6px;border:2px solid var(--lime);opacity:0;animation:ring 2.4s ease-out infinite}
+@keyframes ring{0%{opacity:.9;transform:scale(.6)}100%{opacity:0;transform:scale(1.25)}}
+.tc-t small{display:block;font:600 .74rem/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.tc-t b{display:block;font:400 clamp(2.1rem,3.4vw,2.8rem)/1 var(--disp);letter-spacing:.02em}
+.tc-ar svg{width:26px;height:26px;transition:transform .25s}
+.tapcall:hover .tc-ar svg{transform:translateX(5px)}
+.fb-row{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.fb-row .btn{flex:1;justify-content:center}
+.ft-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.9fr) minmax(0,1.2fr) minmax(0,1.15fr);gap:clamp(1.6rem,3vw,2.6rem);padding:clamp(2.4rem,4vw,3.2rem) 0 clamp(1.6rem,3vw,2.2rem)}
+.ft-lock{display:flex;align-items:flex-end;gap:.8rem;text-decoration:none;margin-bottom:1.1rem}
+.ft-lock img{height:112px;width:auto}
+.ft-lock span{display:grid}
+.ft-lock b{font:400 3.1rem/.82 var(--disp);color:#f5f2e8;letter-spacing:.015em;text-shadow:.045em .045em 0 var(--lime)}
+.ft-lock em{font:400 .95rem/1 var(--disp);font-style:normal;letter-spacing:.12em;color:var(--lime);margin-top:.55rem}
+.ft-brand p{color:#b8bbab;font-size:.96rem;max-width:40ch}
+.tags{list-style:none;margin:1rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.4rem}
+.tags li{font-size:.68rem;padding:.38rem .55rem;border:1px solid rgba(210,253,13,.35);color:var(--lime)}
+.ft3 .soc{margin-top:1.1rem}
+.ft-col h4{font:400 1.5rem/1 var(--disp);letter-spacing:.05em;color:#fff;margin:0 0 1rem;padding-bottom:.7rem;border-bottom:1px solid rgba(255,255,255,.1)}
+.sq{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.sq li{display:flex;align-items:center;gap:.55rem;color:#b8bbab;font-size:.95rem}
+.sq li::before{content:"";width:6px;height:6px;background:var(--lime);transform:rotate(45deg);flex:none;opacity:.8}
+.sq a{color:#c9cbbd;text-decoration:none;transition:color .2s}
+.sq a:hover{color:var(--lime)}
+.sq.two{grid-template-columns:1fr 1fr;gap:.4rem .8rem}
+.grp2{display:flex;align-items:center;gap:.5rem;font:600 .74rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#e9e6dc;margin:0 0 .6rem}
+.sq.two+.grp2{margin-top:1rem}
+.ci{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
+.ci li{display:flex;align-items:center;gap:.7rem;color:#c9cbbd;font-size:.95rem}
+.ci svg{width:18px;height:18px;color:var(--lime);flex:none}
+.ci a{color:#fff;text-decoration:none;font-weight:600}
+.ci a:hover{color:var(--lime)}
+.ci b{color:var(--lime)}
+.seal{margin-top:1.2rem;display:flex;gap:.8rem;align-items:center;padding:.85rem .9rem;border:1px solid rgba(210,253,13,.28);background:rgba(210,253,13,.05)}
+.seal .ic{width:40px;height:40px;flex:none;background:var(--lime);color:var(--ink);display:grid;place-items:center;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.seal .ic svg{width:20px;height:20px}
+.seal b{display:block;color:#fff;font-size:.92rem}
+.seal small{color:#9a9e8c;font-size:.8rem}
+.ft-bot{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.08);color:#8b8e7f;font-size:.86rem}
+.ft-bot .mono{font-size:.7rem;color:#9a9e8c}
+.totop{display:inline-flex;align-items:center;gap:.5rem;color:#e9e6dc;text-decoration:none;font-size:.72rem;border:1px solid rgba(255,255,255,.15);padding:.5rem .7rem}
+.totop svg{width:14px;height:14px;transform:rotate(-90deg)}
+.totop:hover{border-color:var(--lime);color:var(--lime)}
+@media (max-width:1100px){
+  .area2{grid-template-columns:1fr}
+  .map-wrap{min-height:420px}
+  .fb-in{grid-template-columns:1fr}
+  .ft-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:700px){
+  .map-wrap{min-height:380px}
+  .tg-h small{display:none}
+  .legend{gap:.7rem;font-size:.64rem}
+  .ft-grid{grid-template-columns:1fr 1fr;gap:1.8rem 1.2rem}
+  .ft-brand,.ft-areas{grid-column:1/-1}
+  .ft-lock img{height:92px}.ft-lock b{font-size:2.6rem}
+  .tc-t b{font-size:2rem}
+  .fb-row .gbadge{width:100%;justify-content:center}
+  footer.ft3{padding-bottom:6.4rem}
+  .ft-bot{justify-content:flex-start}
+}
+@media (prefers-reduced-motion:reduce){.pin{opacity:1}}
+
+/* ===== round 5: hero rebalance ===== */
+.hero{align-items:center}
+.hero .wrap{padding-top:calc(var(--hh) + .6rem);padding-bottom:clamp(1rem,3vh,2.2rem)}
+.hero-in{gap:clamp(.55rem,1.7vh,1.05rem)}
+.lockup{align-items:center}
+.wm{padding-bottom:0}
+.wm .tg{margin-top:clamp(.3rem,1vh,.6rem)}
+.hrope{height:26vh;background:linear-gradient(180deg,rgba(236,230,211,0),rgba(236,230,211,.8))}
+.descend{display:none!important}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(70% 90% at 78% 40%,rgba(0,0,0,0) 0%,rgba(0,0,0,.25) 100%)}
+@media (min-width:701px) and (min-height:780px){
+  .mark{height:clamp(150px,37vh,360px)}
+  .wm b{font-size:clamp(4.2rem,19vh,12.5rem)}
+  .wm .tg{font-size:clamp(1rem,3.2vh,2rem)}
+  .hero h1 .d1{font-size:clamp(1.7rem,4.8vh,3.2rem)}
+}
+@media (max-width:700px){
+  .hero{height:auto;min-height:0;max-height:none;align-items:flex-end}
+  .hero .wrap{padding-top:calc(var(--hh) + 2.2rem);padding-bottom:1.6rem}
+  .hero::before{background:linear-gradient(0deg,rgba(8,10,6,.95) 0%,rgba(8,10,6,.72) 55%,rgba(8,10,6,.35) 100%)}
+  .hero video,.hero .poster{object-position:50% 30%}
+  .hrope{height:14vh}
+}
+
+/* ===== round 5: depth pass ===== */
+body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* dark sections: lit gradients instead of flat fills */
+#services{background:radial-gradient(90% 70% at 12% 0%,#1b2214 0%,rgba(12,14,10,0) 60%),radial-gradient(70% 60% at 100% 100%,#141a0e 0%,rgba(12,14,10,0) 70%),var(--ink)}
+#crane{background:radial-gradient(80% 70% at 85% 10%,#1d2416 0%,rgba(12,14,10,0) 60%),var(--ink)}
+#about{background:radial-gradient(90% 80% at 0% 50%,#1a2013 0%,rgba(20,24,15,0) 65%),var(--ink2)!important}
+#area{background:radial-gradient(80% 80% at 100% 0%,#1c2314 0%,rgba(12,14,10,0) 60%),var(--ink)}
+.light{background:radial-gradient(90% 80% at 50% 0%,#f4efdf 0%,var(--sand) 55%,#e2dac2 100%)}
+/* ghost words */
+.ghost{overflow:clip}
+.ghost>.wrap{position:relative;z-index:1}
+.ghost::after{content:attr(data-ghost);position:absolute;right:-.04em;top:clamp(.4rem,2vw,1.6rem);font:400 clamp(8rem,21vw,19rem)/.8 var(--disp);letter-spacing:.01em;color:transparent;-webkit-text-stroke:1.5px rgba(210,253,13,.11);pointer-events:none;z-index:0;white-space:nowrap}
+.light.ghost::after{-webkit-text-stroke:1.5px rgba(46,58,34,.13)}
+/* slanted section bleeds */
+.slant{position:relative;z-index:3;clip-path:polygon(0 0,100% 0,100% calc(100% - 3.2vw),0 100%);padding-bottom:calc(clamp(3rem,5.5vw,4.6rem) + 3.2vw)}
+.slant+section,.slant+.creds{margin-top:-3.2vw;padding-top:calc(clamp(3rem,5.5vw,4.6rem) + 3.2vw)}
+/* layered, realistic shadows on chamfered groups (filter follows the cut shape) */
+.svc-grid,.mosaic,.stats,.ph-stack,.gs .vidframe,.map-wrap,.rvw-score{filter:drop-shadow(0 1px 1px rgba(0,0,0,.35)) drop-shadow(0 10px 18px rgba(0,0,0,.32)) drop-shadow(0 30px 44px rgba(0,0,0,.28))}
+.light .gs .vidframe,.light .rvw-score{filter:drop-shadow(0 1px 1px rgba(46,58,34,.25)) drop-shadow(0 12px 20px rgba(46,58,34,.22)) drop-shadow(0 34px 50px rgba(46,58,34,.18))}
+.feat,.pull,form.f{box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 1px 2px rgba(46,58,34,.12),0 10px 24px -6px rgba(46,58,34,.18),0 30px 60px -20px rgba(46,58,34,.22)}
+.rc{box-shadow:0 1px 2px rgba(46,58,34,.1),0 12px 26px -10px rgba(46,58,34,.18)}
+/* edge light on dark cards */
+.rvw-score,.hours,.stat,.seal,.step.on,.arb{background-image:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,0) 45%)}
+.rvw-score,.stat,.hours{box-shadow:inset 0 1px 0 rgba(255,255,255,.1),inset 0 0 0 1px rgba(255,255,255,.04)}
+/* buttons: bevel + pressed */
+.btn::before{background-image:linear-gradient(180deg,rgba(255,255,255,.32) 0,rgba(255,255,255,.06) 48%,rgba(0,0,0,.08) 100%),linear-gradient(115deg,var(--bg) 0 40%,rgba(255,255,255,.55) 50%,var(--bg) 60% 100%);background-size:100% 100%,280% 100%;background-position:0 0,100% 0}
+.btn:hover::before{background-position:0 0,0 0}
+.on-light .btn-est::before{background-image:linear-gradient(180deg,rgba(255,255,255,.14) 0,rgba(255,255,255,0) 50%),linear-gradient(115deg,var(--bg) 0 40%,rgba(255,255,255,.25) 50%,var(--bg) 60% 100%)}
+.btn:active{transform:translate(3px,3px)}
+.btn:active::after{transform:translate(1px,1px)}
+/* photo depth: inner vignette */
+.svc::before{background:linear-gradient(0deg,rgba(8,10,6,.95) 0%,rgba(8,10,6,.6) 46%,rgba(8,10,6,.05) 75%),radial-gradient(120% 90% at 50% 30%,rgba(0,0,0,0) 55%,rgba(0,0,0,.35) 100%)}
+.mosaic figure::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 100% at 50% 40%,rgba(0,0,0,0) 60%,rgba(0,0,0,.3) 100%)}
+/* cards: 3D tilt */
+.tilt,.js .rv.vis.tilt{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(var(--ty,0px));transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.tilt:hover{--ty:-4px}
+/* about: overlapping layers */
+.ph-stack .b{box-shadow:none;outline:8px solid var(--ink2);outline-offset:-1px}
+.ph-stack .cap{box-shadow:0 12px 24px -8px rgba(0,0,0,.5)}
+@media (max-width:700px){
+  .slant{clip-path:polygon(0 0,100% 0,100% calc(100% - 22px),0 100%);padding-bottom:calc(2.6rem + 22px)}
+  .slant+section,.slant+.creds{margin-top:-22px;padding-top:calc(2.6rem + 22px)}
+  .ghost::after{font-size:7.5rem}
+}
+@media (prefers-reduced-motion:reduce){.tilt{transform:none!important}}
 </style>
 </head>
 <body>
@@ -634,7 +815,7 @@ blockquote mark{background:linear-gradient(transparent 60%,rgba(210,253,13,.8) 6
 </div>
 
 <!-- REVIEWS -->
-<section id="reviews" class="pad light on-light rvw">
+<section id="reviews" class="pad light on-light rvw ghost slant" data-ghost="5.0">
   <div class="wrap">
     <div class="rvw-grid">
       <aside class="rvw-score ch rv">
@@ -660,16 +841,16 @@ blockquote mark{background:linear-gradient(transparent 60%,rgba(210,253,13,.8) 6
       </div>
     </div>
     <div class="pulls">
-      <figure class="pull rv"><span class="qm" aria-hidden="true">&ldquo;</span><blockquote>They were not the least expensive and not the most expensive, but <mark>they were absolutely the company we trusted the most.</mark></blockquote><figcaption class="who"><span class="av" style="background:#0f8a73">L</span><span>Liz S.<small>a month ago</small></span><svg class="g"><use href="#G"/></svg></figcaption></figure>
-      <figure class="pull rv"><span class="qm" aria-hidden="true">&ldquo;</span><blockquote><mark>As a veteran, their veteran status is what attracted me.</mark> Sales team didn't use any pressure tactics. Extremely professional.</blockquote><figcaption class="who"><span class="av" style="background:#2d5fa8">D</span><span>Dwight L.<small>a month ago</small></span><svg class="g"><use href="#G"/></svg></figcaption></figure>
-      <figure class="pull rv"><span class="qm" aria-hidden="true">&ldquo;</span><blockquote>They were absolutely amazing with our 5 massive oak trees. [...] Thank you for taking care of our trees quickly and <mark>the clean up was superb.</mark></blockquote><figcaption class="who"><span class="av" style="background:#c2611d">C</span><span>Connie H.<small>4 weeks ago</small></span><svg class="g"><use href="#G"/></svg></figcaption></figure>
+      <figure class="pull rv tilt"><span class="qm" aria-hidden="true">&ldquo;</span><blockquote>They were not the least expensive and not the most expensive, but <mark>they were absolutely the company we trusted the most.</mark></blockquote><figcaption class="who"><span class="av" style="background:#0f8a73">L</span><span>Liz S.<small>a month ago</small></span><svg class="g"><use href="#G"/></svg></figcaption></figure>
+      <figure class="pull rv tilt"><span class="qm" aria-hidden="true">&ldquo;</span><blockquote><mark>As a veteran, their veteran status is what attracted me.</mark> Sales team didn't use any pressure tactics. Extremely professional.</blockquote><figcaption class="who"><span class="av" style="background:#2d5fa8">D</span><span>Dwight L.<small>a month ago</small></span><svg class="g"><use href="#G"/></svg></figcaption></figure>
+      <figure class="pull rv tilt"><span class="qm" aria-hidden="true">&ldquo;</span><blockquote>They were absolutely amazing with our 5 massive oak trees. [...] Thank you for taking care of our trees quickly and <mark>the clean up was superb.</mark></blockquote><figcaption class="who"><span class="av" style="background:#c2611d">C</span><span>Connie H.<small>4 weeks ago</small></span><svg class="g"><use href="#G"/></svg></figcaption></figure>
     </div>
   </div>
   <div class="marq" id="marq"></div>
 </section>
 
 <!-- SERVICES -->
-<section id="services" class="pad on-dark">
+<section id="services" class="pad on-dark ghost" data-ghost="SERVICES">
   <div class="wrap">
     <div class="shead rv">
       <span class="kick"><i>02</i>Services</span>
@@ -677,15 +858,15 @@ blockquote mark{background:linear-gradient(transparent 60%,rgba(210,253,13,.8) 6
       <p class="mut">Residential, HOA and municipal tree work, assessed by a Certified Arborist and run by a veteran-led crew. Brevard grows big live oaks and slash pines close to houses, so we bring the right tool for each one: a climber, a crane or the grapple saw.</p>
     </div>
     <div class="svc-grid">
-      <a class="svc big ch rv" href="#estimate"><img src="img/hazardous-tree-removal-melbourne-fl.webp" alt="Ranger crew cutting a storm-damaged pine in Melbourne, FL" loading="lazy" width="800" height="533"><span class="n">01</span><div class="bd"><h3>Hazardous Tree Removal</h3><p>Dead, split, leaning or rotting trees taken down with a controlled plan.</p><span class="go">Get an estimate<svg><use href="#arrow"/></svg></span></div></a>
-      <a class="svc ch rv" href="#crane"><img src="img/crane-pick-pine-top-brevard-800.webp" alt="Crane lifting a pine top away from a Brevard County home" loading="lazy" width="800" height="1200" style="object-position:50% 30%"><span class="n">02</span><div class="bd"><h3>Crane-Assisted Removal</h3><p>Heavy sections lifted straight up and away from roofs, pools and fences.</p><span class="go">See crane work<svg><use href="#arrow"/></svg></span></div></a>
-      <a class="svc ch rv" href="#grapple"><img src="img/grapple-saw-truck-outriggers-brevard-800.webp" alt="Ranger Tree Care grapple saw truck with outriggers set in Brevard County" loading="lazy" width="800" height="654"><span class="n">03</span><div class="bd"><h3>Grapple Saw Removal</h3><p>Hold, cut and set each piece down. Ideal when a tree is unsafe to climb.</p><span class="go">How it works<svg><use href="#arrow"/></svg></span></div></a>
-      <a class="svc ch rv" href="#estimate"><img src="img/oak-pruning-climber-melbourne-fl-800.webp" alt="Climber pruning a live oak in Melbourne, FL" loading="lazy" width="800" height="533"><span class="n">04</span><div class="bd"><h3>Trimming &amp; Pruning</h3><p>Oaks and pines thinned and raised for health, clearance and storm season.</p><span class="go">Get an estimate<svg><use href="#arrow"/></svg></span></div></a>
-      <a class="svc ch rv" href="#estimate"><img src="img/palm-trimming-climber-melbourne-800.webp" alt="Climber trimming a palm in Melbourne, FL" loading="lazy" width="800" height="1381" style="object-position:50% 25%"><span class="n">05</span><div class="bd"><h3>Palm Trimming &amp; Removal</h3><p>Queen, Bismarck and date palms trimmed clean, or removed when they lean over the house.</p><span class="go">Get an estimate<svg><use href="#arrow"/></svg></span></div></a>
-      <a class="svc ch rv" href="#estimate"><img src="img/stump-grinding-melbourne-fl-800.webp" alt="Stump grinder removing a stump below grade in Melbourne" loading="lazy" width="800" height="533"><span class="n">06</span><div class="bd"><h3>Stump Grinding</h3><p>Stumps ground below ground level so the yard is ready to use again.</p><span class="go">Get an estimate<svg><use href="#arrow"/></svg></span></div></a>
-      <a class="svc ch rv" href="tel:+13213238733"><img src="img/storm-cleanup-grapple-pensacola-800.webp" alt="Ranger crew clearing a fallen oak from a street after a storm" loading="lazy" width="800" height="533"><span class="n">07</span><div class="bd"><h3>24/7 Storm Response</h3><p>Trees on roofs, cars and driveways. Call us any time, day or night.</p><span class="go">Call now<svg><use href="#arrow"/></svg></span></div></a>
-      <a class="svc ch rv" href="#estimate"><img src="img/land-clearing-mulcher-palm-bay-800.webp" alt="Forestry mulcher clearing brush on a Palm Bay lot" loading="lazy" width="800" height="533"><span class="n">08</span><div class="bd"><h3>Land Clearing</h3><p>Overgrown lots and acreage cleared with mulchers, loaders and full crews.</p><span class="go">Get an estimate<svg><use href="#arrow"/></svg></span></div></a>
-      <a class="svc ch rv" href="#estimate"><img src="img/pine-logs-crane-removal-brevard-800.webp" alt="Pine logs from a crane removal stacked for hauling" loading="lazy" width="800" height="533"><span class="n">09</span><div class="bd"><h3>HOA &amp; Commercial</h3><p>HOAs, condos, apartments, businesses and municipal clients, fully documented.</p><span class="go">Request a proposal<svg><use href="#arrow"/></svg></span></div></a>
+      <a class="svc big ch rv tilt" href="#estimate"><img src="img/hazardous-tree-removal-melbourne-fl.webp" alt="Ranger crew cutting a storm-damaged pine in Melbourne, FL" loading="lazy" width="800" height="533"><span class="n">01</span><div class="bd"><h3>Hazardous Tree Removal</h3><p>Dead, split, leaning or rotting trees taken down with a controlled plan.</p><span class="go">Get an estimate<svg><use href="#arrow"/></svg></span></div></a>
+      <a class="svc ch rv tilt" href="#crane"><img src="img/crane-pick-pine-top-brevard-800.webp" alt="Crane lifting a pine top away from a Brevard County home" loading="lazy" width="800" height="1200" style="object-position:50% 30%"><span class="n">02</span><div class="bd"><h3>Crane-Assisted Removal</h3><p>Heavy sections lifted straight up and away from roofs, pools and fences.</p><span class="go">See crane work<svg><use href="#arrow"/></svg></span></div></a>
+      <a class="svc ch rv tilt" href="#grapple"><img src="img/grapple-saw-truck-outriggers-brevard-800.webp" alt="Ranger Tree Care grapple saw truck with outriggers set in Brevard County" loading="lazy" width="800" height="654"><span class="n">03</span><div class="bd"><h3>Grapple Saw Removal</h3><p>Hold, cut and set each piece down. Ideal when a tree is unsafe to climb.</p><span class="go">How it works<svg><use href="#arrow"/></svg></span></div></a>
+      <a class="svc ch rv tilt" href="#estimate"><img src="img/oak-pruning-climber-melbourne-fl-800.webp" alt="Climber pruning a live oak in Melbourne, FL" loading="lazy" width="800" height="533"><span class="n">04</span><div class="bd"><h3>Trimming &amp; Pruning</h3><p>Oaks and pines thinned and raised for health, clearance and storm season.</p><span class="go">Get an estimate<svg><use href="#arrow"/></svg></span></div></a>
+      <a class="svc ch rv tilt" href="#estimate"><img src="img/palm-trimming-climber-melbourne-800.webp" alt="Climber trimming a palm in Melbourne, FL" loading="lazy" width="800" height="1381" style="object-position:50% 25%"><span class="n">05</span><div class="bd"><h3>Palm Trimming &amp; Removal</h3><p>Queen, Bismarck and date palms trimmed clean, or removed when they lean over the house.</p><span class="go">Get an estimate<svg><use href="#arrow"/></svg></span></div></a>
+      <a class="svc ch rv tilt" href="#estimate"><img src="img/stump-grinding-melbourne-fl-800.webp" alt="Stump grinder removing a stump below grade in Melbourne" loading="lazy" width="800" height="533"><span class="n">06</span><div class="bd"><h3>Stump Grinding</h3><p>Stumps ground below ground level so the yard is ready to use again.</p><span class="go">Get an estimate<svg><use href="#arrow"/></svg></span></div></a>
+      <a class="svc ch rv tilt" href="tel:+13213238733"><img src="img/storm-cleanup-grapple-pensacola-800.webp" alt="Ranger crew clearing a fallen oak from a street after a storm" loading="lazy" width="800" height="533"><span class="n">07</span><div class="bd"><h3>24/7 Storm Response</h3><p>Trees on roofs, cars and driveways. Call us any time, day or night.</p><span class="go">Call now<svg><use href="#arrow"/></svg></span></div></a>
+      <a class="svc ch rv tilt" href="#estimate"><img src="img/land-clearing-mulcher-palm-bay-800.webp" alt="Forestry mulcher clearing brush on a Palm Bay lot" loading="lazy" width="800" height="533"><span class="n">08</span><div class="bd"><h3>Land Clearing</h3><p>Overgrown lots and acreage cleared with mulchers, loaders and full crews.</p><span class="go">Get an estimate<svg><use href="#arrow"/></svg></span></div></a>
+      <a class="svc ch rv tilt" href="#estimate"><img src="img/pine-logs-crane-removal-brevard-800.webp" alt="Pine logs from a crane removal stacked for hauling" loading="lazy" width="800" height="533"><span class="n">09</span><div class="bd"><h3>HOA &amp; Commercial</h3><p>HOAs, condos, apartments, businesses and municipal clients, fully documented.</p><span class="go">Request a proposal<svg><use href="#arrow"/></svg></span></div></a>
     </div>
     <p class="svc-hint mono mut" style="display:none;margin-top:.8rem">Swipe for all 9 services &rarr;</p>
     <div class="sec-cta">
@@ -732,7 +913,7 @@ blockquote mark{background:linear-gradient(transparent 60%,rgba(210,253,13,.8) 6
 </section>
 
 <!-- GRAPPLE SAW -->
-<section id="grapple" class="pad light topo-bg on-light">
+<section id="grapple" class="pad light topo-bg on-light ghost slant" data-ghost="GRAPPLE">
   <div class="wrap" style="position:relative">
     <div class="gs">
       <div class="vidframe ch rv">
@@ -759,7 +940,7 @@ blockquote mark{background:linear-gradient(transparent 60%,rgba(210,253,13,.8) 6
 </section>
 
 <!-- BIG JOB -->
-<section id="crane" class="pad on-dark topo-bg">
+<section id="crane" class="pad on-dark topo-bg ghost" data-ghost="130 TONS">
   <div class="wrap" style="position:relative">
     <div class="job-top">
       <div class="shead rv" style="margin:0">
@@ -830,7 +1011,7 @@ blockquote mark{background:linear-gradient(transparent 60%,rgba(210,253,13,.8) 6
 </div>
 
 <!-- ESTIMATE -->
-<section id="estimate" class="pad light topo-bg on-light">
+<section id="estimate" class="pad light topo-bg on-light ghost slant" data-ghost="ESTIMATE">
   <div class="wrap" style="position:relative">
     <div class="est">
       <div class="side rv">
@@ -872,50 +1053,102 @@ blockquote mark{background:linear-gradient(transparent 60%,rgba(210,253,13,.8) 6
 </section>
 
 <!-- AREA -->
-<section id="area" class="pad on-dark">
+<section id="area" class="pad on-dark area-sec ghost" data-ghost="BREVARD">
   <div class="wrap">
-    <div class="area">
-      <div class="rv">
+    <div class="area2">
+      <div class="area-l rv">
         <span class="kick"><i>06</i>Area of operations</span>
-        <h2 style="margin-top:1rem">Brevard County<br>to <span class="lime">Greater Orlando.</span></h2>
-        <p class="mut" style="margin-top:1rem">Our crews work out of Melbourne. We serve Melbourne, Palm Bay, Satellite Beach &amp; Viera, up to Orlando and the surrounding areas.</p>
-        <div id="towns"></div>
-        <p class="mut">Not listed? Call with your address and we will confirm.</p>
-        <div class="sec-cta" style="margin-top:1.2rem">
+        <h2>Brevard first.<br><span class="lime">Greater Orlando too.</span></h2>
+        <p class="mut">Our crews run out of Melbourne. Brevard County is home ground, and Greater Orlando is a regular run for removals, crane work and storm cleanup.</p>
+        <div class="tgroup">
+          <div class="tg-h"><i class="sw lime"></i><b>Brevard County</b><small>Home base: Melbourne</small></div>
+          <div class="towns" id="towns0"></div>
+        </div>
+        <div class="tgroup">
+          <div class="tg-h"><i class="sw sand"></i><b>Greater Orlando</b><small>10 communities</small></div>
+          <div class="towns" id="towns1"></div>
+        </div>
+        <p class="mut nl">Not listed? Call with your address and we will confirm.</p>
+        <div class="cta-row">
           <a class="btn btn-call" href="tel:+13213238733"><svg><use href="#phone"/></svg>Call (321) 323-8733</a>
           <a class="btn btn-est" href="#estimate"><svg><use href="#clip"/></svg>Free estimate</a>
         </div>
       </div>
-      <div id="map" class="ch rv" role="region" aria-label="Map of Ranger Tree Care's service area"></div>
+      <div class="map-wrap ch rv">
+        <div id="map" role="region" aria-label="Map of Ranger Tree Care's service area"></div>
+        <div class="legend mono"><span><i class="lime"></i>Brevard County</span><span><i class="sand"></i>Greater Orlando</span></div>
+        <button class="reset mono" type="button" id="mapReset">Show all areas</button>
+      </div>
     </div>
   </div>
 </section>
 </main>
 
-<footer>
+<footer class="ft3">
+  <div class="ft-band">
+    <div class="wrap fb-in">
+      <div class="fb-l rv">
+        <span class="kick"><i>07</i>Ready when you are</span>
+        <h2>Got a tree you've<br>been <span class="lime">watching?</span></h2>
+        <p>Free estimates, with proof of insurance included. Storm damage? We answer 24/7.</p>
+      </div>
+      <div class="fb-r rv">
+        <a class="tapcall" href="tel:+13213238733"><span class="tc-ic"><svg><use href="#phone"/></svg></span><span class="tc-t"><small>Tap to call. 24/7 for emergencies</small><b>(321) 323-8733</b></span><span class="tc-ar"><svg><use href="#arrow"/></svg></span></a>
+        <div class="fb-row">
+          <a class="btn btn-est" href="#estimate"><svg><use href="#clip"/></svg>Request a free estimate</a>
+          <a class="gbadge" href="https://maps.google.com/?cid=14013472372393034137" target="_blank" rel="noopener" aria-label="Rated 5.0 out of 5 from 123 Google reviews">
+            <span class="gc"><svg><use href="#G"/></svg></span>
+            <span class="gl3"><svg class="lf"><use href="#laurel"/></svg><span class="sc">5.0</span><svg class="lf r"><use href="#laurel"/></svg></span>
+            <span class="gtx"><span class="stars twk"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span><span class="cnt">123 Google reviews</span></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
   <div class="wrap">
-    <div class="ft">
-      <div>
-        <a class="brand" href="#top" style="margin:0"><img src="img/ranger-climber-light.webp" alt="" width="370" height="664" loading="lazy"><span><b>RANGER TREE CARE</b><small>Rangers lead the way, in tree care</small></span></a>
-        <p style="margin-top:1rem;max-width:40ch">Veteran-led, woman-owned tree service serving Melbourne, Brevard County and Greater Orlando.</p>
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <a class="ft-lock" href="#top" aria-label="Ranger Tree Care, back to top">
+          <img src="img/ranger-climber-light.webp" alt="" width="370" height="664" loading="lazy">
+          <span><b>RANGER</b><b>TREE CARE</b><em>Rangers lead the way, in tree care</em></span>
+        </a>
+        <p>Veteran-led, woman-owned tree service for Melbourne, Brevard County and Greater Orlando. Homeowners, HOAs and municipal clients.</p>
+        <ul class="tags mono"><li>Veteran-owned</li><li>Woman-owned</li><li>FEMA contracted</li></ul>
         <div class="soc">
           <a href="https://www.facebook.com/Rangertreecare/" target="_blank" rel="noopener" aria-label="Ranger Tree Care on Facebook"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M14 8V6.3c0-.8.2-1.3 1.4-1.3H17V2h-2.6C11.6 2 10.7 3.6 10.7 6.2V8H8v3h2.7v11H14V11h2.7l.4-3z"/></svg></a>
           <a href="https://www.instagram.com/rangertreecare/" target="_blank" rel="noopener" aria-label="Ranger Tree Care on Instagram"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 7a5 5 0 100 10 5 5 0 000-10zm0 8.2a3.2 3.2 0 110-6.4 3.2 3.2 0 010 6.4zM17.3 5.5a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4zM12 2c-2.7 0-3 0-4.1.1C4.3 2.2 2.2 4.3 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.1 3.6 2.2 5.7 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.6-.1 5.7-2.2 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.1-3.6-2.2-5.7-5.8-5.8C15 2 14.7 2 12 2zm0 1.8c2.7 0 3 0 4 .1 2.7.1 4 1.4 4.1 4.1.1 1 .1 1.3.1 4s0 3-.1 4c-.1 2.7-1.4 4-4.1 4.1-1 .1-1.3.1-4 .1s-3 0-4-.1c-2.7-.1-4-1.4-4.1-4.1-.1-1-.1-1.3-.1-4s0-3 .1-4C4 5.3 5.3 4 8 3.9c1-.1 1.3-.1 4-.1z"/></svg></a>
           <a href="https://www.youtube.com/@rangertreecare" target="_blank" rel="noopener" aria-label="Ranger Tree Care on YouTube"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9L15.5 12z"/></svg></a>
         </div>
       </div>
-      <div>
-        <h4>Call us</h4>
-        <a class="tel" href="tel:+13213238733">(321) 323-8733</a>
-        <p style="margin-top:.6rem">Mon to Sat 7&nbsp;AM to 7&nbsp;PM. 24/7 emergency service.</p>
-        <div class="cta-row" style="margin-top:1.3rem"><a class="btn btn-call" href="tel:+13213238733"><svg><use href="#phone"/></svg>Call now</a><a class="btn btn-est" href="#estimate"><svg><use href="#clip"/></svg>Estimate</a></div>
+      <nav class="ft-col" aria-label="Services">
+        <h4>Services</h4>
+        <ul class="sq">
+          <li><a href="#services">Hazardous tree removal</a></li><li><a href="#crane">Crane-assisted removal</a></li><li><a href="#grapple">Grapple saw removal</a></li><li><a href="#services">Trimming &amp; pruning</a></li><li><a href="#services">Palm trimming &amp; removal</a></li><li><a href="#services">Stump grinding</a></li><li><a href="#services">24/7 storm response</a></li><li><a href="#services">Land clearing</a></li><li><a href="#services">HOA &amp; commercial</a></li>
+        </ul>
+      </nav>
+      <div class="ft-col ft-areas">
+        <h4>Areas served</h4>
+        <p class="grp2"><i class="sw lime"></i>Brevard County</p>
+        <ul class="sq two"><li>Melbourne</li><li>Palm Bay</li><li>Satellite Beach</li><li>Viera</li><li>Cocoa</li></ul>
+        <p class="grp2"><i class="sw sand"></i>Greater Orlando</p>
+        <ul class="sq two"><li>Orlando</li><li>Winter Park</li><li>Maitland</li><li>Oviedo</li><li>Sanford</li><li>Lake Nona</li><li>Dr. Phillips</li><li>Windermere</li><li>Kissimmee</li><li>Celebration</li></ul>
       </div>
-      <div>
-        <h4>Explore</h4>
-        <p style="display:grid;gap:.45rem"><a href="#reviews">Reviews</a><a href="#services">Services</a><a href="#mission">How we work</a><a href="#grapple">Grapple saw</a><a href="#crane">Crane work</a><a href="#area">Service area</a></p>
+      <div class="ft-col">
+        <h4>Contact</h4>
+        <ul class="ci">
+          <li><svg><use href="#phone"/></svg><a href="tel:+13213238733">(321) 323-8733</a></li>
+          <li><svg viewBox="0 0 24 24"><path fill="currentColor" d="M3 5h18v14H3zm2 2v.5l7 4.6 7-4.6V7zm14 2.9-7 4.6-7-4.6V17h14z"/></svg><a href="mailto:rangertreecare@gmail.com">rangertreecare@gmail.com</a></li>
+          <li><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm1-13h-2v6l5 3 1-1.7-4-2.3z"/></svg><span>Mon to Sat, 7&nbsp;am to 7&nbsp;pm</span></li>
+          <li><svg><use href="#bolt"/></svg><span><b>24/7</b> storm and emergency</span></li>
+        </ul>
+        <div class="seal"><span class="ic"><svg><use href="#shield"/></svg></span><span><b>ISA Certified Arborist</b><small>FL-10017A on staff. Fully insured, incl. workers' comp</small></span></div>
       </div>
     </div>
-    <div class="legal"><span>&copy; 2026 Ranger Tree Care LLC. All rights reserved.</span><span>Fully insured. ISA Certified Arborist on staff.</span></div>
+    <div class="ft-bot">
+      <span>&copy; 2026 Ranger Tree Care LLC. All rights reserved.</span>
+      <span class="mono">Rangers lead the way, in tree care</span>
+      <a class="totop mono" href="#top">Back to top <svg><use href="#arrow"/></svg></a>
+    </div>
   </div>
 </footer>
 
@@ -1036,19 +1269,35 @@ else steps.forEach(s=>s.classList.add('on'));
 /* form (demo) */
 $('#estForm').addEventListener('submit',e=>{e.preventDefault();const f=e.target;if(!f.first.value||!f.phone.value){(f.first.value?f.phone:f.first).focus();return}$('#ok').style.display='block';$('#ok').scrollIntoView({behavior:'smooth',block:'nearest'})});
 
+
+/* card tilt */
+if(!RM&&matchMedia('(hover:hover)').matches){$$('.tilt').forEach(el=>{el.addEventListener('mousemove',e=>{const r=el.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.setProperty('--ry',(x*5).toFixed(2)+'deg');el.style.setProperty('--rx',(-y*5).toFixed(2)+'deg')});el.addEventListener('mouseleave',()=>{el.style.setProperty('--ry','0deg');el.style.setProperty('--rx','0deg')})})}
 /* map */
 const TOWNS=[
  ["Brevard County",[["Melbourne",28.0836,-80.6081,1],["Palm Bay",28.0345,-80.5887],["Satellite Beach",28.1761,-80.5901],["Viera",28.2486,-80.7337],["Cocoa",28.3861,-80.742]]],
  ["Greater Orlando",[["Orlando",28.5383,-81.3792],["Winter Park",28.5999,-81.3392],["Maitland",28.6278,-81.3631],["Oviedo",28.67,-81.2081],["Sanford",28.8001,-81.2731],["Lake Nona",28.395,-81.26],["Dr. Phillips",28.4497,-81.4923],["Windermere",28.4956,-81.5348],["Kissimmee",28.292,-81.4076],["Celebration",28.3189,-81.5412]]]
 ];
-$('#towns').innerHTML=TOWNS.map(g=>`<p class="grp">${g[0]}</p><div class="towns">${g[1].map(t=>`<button type="button" data-t="${t[0]}">${t[0]}</button>`).join('')}</div>`).join('');
+TOWNS.forEach((g,gi)=>{$('#towns'+gi).innerHTML=g[1].map(t=>'<button type="button" data-t="'+t[0]+'" data-g="'+gi+'">'+t[0]+'</button>').join('')});
+const hull=pts=>{pts=pts.slice().sort((a,b)=>a[0]-b[0]||a[1]-b[1]);const cr=(o,a,b)=>(a[0]-o[0])*(b[1]-o[1])-(a[1]-o[1])*(b[0]-o[0]);const lo=[],up=[];
+  for(const p of pts){while(lo.length>=2&&cr(lo[lo.length-2],lo[lo.length-1],p)<=0)lo.pop();lo.push(p)}
+  for(const p of pts.slice().reverse()){while(up.length>=2&&cr(up[up.length-2],up[up.length-1],p)<=0)up.pop();up.push(p)}
+  return lo.slice(0,-1).concat(up.slice(0,-1))};
+const buf=(ts,r)=>{const out=[];ts.forEach(t=>{for(let i=0;i<16;i++){const a=i/16*Math.PI*2;out.push([t[1]+r*Math.sin(a),t[2]+r*Math.cos(a)/Math.cos(t[1]*Math.PI/180)])}});return hull(out)};
 const initMap=()=>{if(!window.L)return setTimeout(initMap,200);
-  const m=L.map('map',{scrollWheelZoom:false,zoomControl:true,attributionControl:true}).setView([28.35,-81.0],9);
+  const m=L.map('map',{scrollWheelZoom:false,zoomControl:true,attributionControl:true,zoomSnap:.25}).setView([28.35,-81.0],9);
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:17,attribution:'&copy; OpenStreetMap'}).addTo(m);
-  const mk={};const all=[];
-  TOWNS.forEach(g=>g[1].forEach(t=>{const ic=L.divIcon({className:'',html:`<div class="pin${t[3]?' hq':''}"></div>`,iconSize:t[3]?[22,22]:[16,16],iconAnchor:t[3]?[11,11]:[8,8]});const x=L.marker([t[1],t[2]],{icon:ic}).addTo(m).bindTooltip(t[0]+(t[3]?' (home base)':''),{className:'tt',direction:'top',offset:[0,-10],permanent:!!t[3]});mk[t[0]]=x;all.push([t[1],t[2]])}));
-  m.fitBounds(all,{padding:[34,34]});
-  $$('#towns button').forEach(b=>b.addEventListener('click',()=>{$$('#towns button').forEach(x=>x.classList.remove('on'));b.classList.add('on');const x=mk[b.dataset.t];m.flyTo(x.getLatLng(),11,{duration:.8});x.openTooltip()}));
+  const COL=['#d2fd0d','#ece6d3'];
+  TOWNS.forEach((g,gi)=>L.polygon(buf(g[1],0.075),{color:COL[gi],weight:1.5,dashArray:'6 6',fillColor:COL[gi],fillOpacity:gi?0.1:0.14,interactive:false}).addTo(m));
+  const mk={};const all=[];let n=0;
+  TOWNS.forEach((g,gi)=>g[1].forEach(t=>{const hq=!!t[3];const ic=L.divIcon({className:'',html:'<div class="pin g'+gi+(hq?' hq':'')+'" style="animation-delay:'+(0.25+n++*0.07).toFixed(2)+'s"></div>',iconSize:hq?[20,20]:[14,14],iconAnchor:hq?[10,10]:[7,7]});
+    const x=L.marker([t[1],t[2]],{icon:ic,keyboard:false}).addTo(m).bindTooltip(t[0]+(hq?' (home base)':''),{className:'tt',direction:hq?'left':'top',offset:hq?[-12,0]:[0,-10],permanent:hq});mk[t[0]]=x;all.push([t[1],t[2]])}));
+  const fit=()=>m.fitBounds(all,{padding:[46,46]});fit();setTimeout(()=>{m.invalidateSize();fit()},350);addEventListener('resize',()=>{m.invalidateSize()});
+  $$('.towns button').forEach(b=>{
+    b.addEventListener('click',()=>{$$('.towns button').forEach(x=>x.classList.remove('on'));b.classList.add('on');const x=mk[b.dataset.t];m.flyTo(x.getLatLng(),11,{duration:RM?0:.9});x.openTooltip()});
+    b.addEventListener('mouseenter',()=>{const el=mk[b.dataset.t].getElement();el&&el.firstChild&&el.firstChild.classList.add('hot')});
+    b.addEventListener('mouseleave',()=>{const el=mk[b.dataset.t].getElement();el&&el.firstChild&&el.firstChild.classList.remove('hot')});
+  });
+  $('#mapReset').addEventListener('click',()=>{$$('.towns button').forEach(x=>x.classList.remove('on'));fit()});
 };
 const mo=new IntersectionObserver(es=>{if(es[0].isIntersecting){mo.disconnect();initMap()}},{rootMargin:'300px'});mo.observe($('#map'));
 })();
