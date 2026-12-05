@@ -1279,6 +1279,11 @@ h3{font-weight:800;letter-spacing:-.015em}
 #steps .step p .tw-typed.typing::after{content:"";display:inline-block;width:.45em;height:1.05em;margin-left:3px;vertical-align:-.17em;background:var(--lime);animation:twblink .75s steps(1) infinite}
 @keyframes twblink{50%{opacity:0}}
 @media (max-width:760px){#steps .step p{font-size:1.04rem!important}}
+
+/* form submit: kill native button grey in the chamfer corners, give it primary-action size (Luke 12-05) */
+button.btn{background:transparent;-webkit-appearance:none;appearance:none}
+#estForm .sub .btn{font-size:1.12rem;padding:1.15rem 2.2rem 1.1rem;--cut:16px;min-width:min(100%,320px);justify-content:center}
+@media (max-width:760px){#estForm .sub .btn{width:100%}}
 </style>
 </head>
 <body>
