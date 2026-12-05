@@ -25,7 +25,7 @@
 <link rel="preload" as="image" href="img/hero-poster-phone.webp" media="(max-width:700px)">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"LocalBusiness","@id":"#biz","name":"Ranger Tree Care","legalName":"Ranger Tree Care LLC","slogan":"Rangers lead the way, in tree care","description":"Veteran-led, woman-owned tree service serving Melbourne, Brevard County and Greater Orlando. Hazardous, crane and grapple saw tree removal, trimming and pruning, stump grinding, land clearing and 24/7 storm response.","telephone":"+1-321-323-8733","email":"rangertreecare@gmail.com","url":"https://adsastralabs.github.io/demos/ranger/","logo":"https://adsastralabs.github.io/demos/ranger/img/icon-180.png","image":"https://adsastralabs.github.io/demos/ranger/img/hero-poster.webp","foundingDate":"2022","founder":[{"@type":"Person","name":"Adam Brown"},{"@type":"Person","name":"Stephanie Brown"}],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"07:00","closes":"19:00"}],"sameAs":["https://www.facebook.com/Rangertreecare/","https://www.instagram.com/rangertreecare/","https://www.youtube.com/@rangertreecare"],"areaServed":["Melbourne","Palm Bay","Satellite Beach","Viera","Cocoa","Orlando","Winter Park","Maitland","Oviedo","Sanford","Lake Nona","Dr. Phillips","Windermere","Kissimmee","Celebration"],
+{"@type":"LocalBusiness","@id":"#biz","name":"Ranger Tree Care","legalName":"Ranger Tree Care LLC","slogan":"Rangers lead the way, in tree care","description":"Veteran-led, woman-owned tree service serving Melbourne, Brevard County and Greater Orlando. Hazardous, crane and grapple saw tree removal, trimming and pruning, stump grinding, land clearing and 24/7 storm response.","telephone":"+1-321-323-8733","email":"rangertreecare@gmail.com","url":"https://adsastralabs.github.io/demos/ranger/","logo":"https://adsastralabs.github.io/demos/ranger/img/icon-180.png","image":"https://adsastralabs.github.io/demos/ranger/img/hero-poster.webp","foundingDate":"2022","employee":{"@type":"Person","name":"M. David Loats","jobTitle":"Lead Certified Arborist","hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"certification","name":"ISA Certified Arborist","identifier":"FL-10017A","recognizedBy":{"@type":"Organization","name":"International Society of Arboriculture"}}},"founder":[{"@type":"Person","name":"Adam Brown"},{"@type":"Person","name":"Stephanie Brown"}],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"07:00","closes":"19:00"}],"sameAs":["https://www.facebook.com/Rangertreecare/","https://www.instagram.com/rangertreecare/","https://www.youtube.com/@rangertreecare"],"areaServed":["Melbourne","Palm Bay","Satellite Beach","Viera","Cocoa","Orlando","Winter Park","Maitland","Oviedo","Sanford","Lake Nona","Dr. Phillips","Windermere","Kissimmee","Celebration"],
 "hasOfferCatalog":{"@type":"OfferCatalog","name":"Tree services","itemListElement":[
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Hazardous tree removal"}},
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Crane-assisted tree removal"}},
@@ -741,6 +741,96 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
   .ghost::after{font-size:7.5rem}
 }
 @media (prefers-reduced-motion:reduce){.tilt{transform:none!important}}
+
+/* ===== round 5c: neon restraint (option b) ===== */
+.wm b,.ft-lock b{text-shadow:.04em .045em 0 #0b0d08,.06em .07em 0 rgba(28,36,20,.85),0 22px 44px rgba(0,0,0,.5)}
+.ft-lock b{text-shadow:.04em .045em 0 #0b0d08,0 10px 24px rgba(0,0,0,.5)}
+.wm .tg{border-top:1px solid var(--lime);padding-top:.45rem;width:max-content}
+.ft-lock em{border-top:1px solid var(--lime);padding-top:.35rem}
+.btn::after{background:rgba(0,0,0,.55)!important}
+.on-light .btn::after,.light .btn::after{background:rgba(28,36,20,.9)!important}
+.btn-est{--bg:var(--sand)}
+.creds{border-block:1px solid rgba(255,255,255,.08)}
+.hchips li{border:1px solid rgba(255,255,255,.14);border-left:2px solid var(--lime)}
+.tags li{border-color:rgba(255,255,255,.2);color:#e9e6dc}
+.stat b{color:#fff}
+.seal,.arb{border-color:rgba(255,255,255,.12);background-color:rgba(255,255,255,.03)}
+.hero .topo,.topo-bg::before{opacity:.32}
+.vidframe .hud{border-color:rgba(255,255,255,.22)}
+.vidframe .hud::before,.vidframe .hud::after{border-color:#fff;border-width:2px}
+.cp.on::before{box-shadow:none}
+/* ISA badge */
+.isab{display:inline-flex;align-items:center;gap:.6rem;padding:.34rem .9rem .34rem .4rem;background:rgba(12,14,10,.72);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.16);color:#d8d5c7;font-size:.78rem;line-height:1.15}
+.isab img{height:44px;width:auto;filter:drop-shadow(0 2px 4px rgba(0,0,0,.4))}
+.isab b{display:block;color:#fff;font-size:.88rem}
+.isa-i{display:inline-flex;align-items:center;gap:.55rem}
+.isa-i img{height:24px;width:auto}
+.creds .isa-i::before{display:none}
+.isa-big{height:64px;width:auto;flex:none;filter:drop-shadow(0 3px 8px rgba(0,0,0,.45))}
+.seal .isa-big{height:58px}
+/* Google-native reviews */
+.gsum{display:grid;grid-template-columns:auto 1fr auto auto;align-items:center;gap:1.2rem;margin-top:1.4rem;background:#fff;border:1px solid #ddd5bd;padding:1rem 1.3rem;box-shadow:0 1px 2px rgba(46,58,34,.1),0 12px 28px -12px rgba(46,58,34,.25)}
+.gG{width:34px;height:34px}
+.gs-t{display:grid;gap:.15rem;color:#202124}
+.gs-t>b{font:700 1.15rem/1 var(--body)}
+.gs-r{display:flex;align-items:center;gap:.5rem}
+.gs-r>b{font:800 1.3rem/1 var(--body)}
+.gs-t small{color:#5f6368;font-size:.88rem}
+.stars.gold svg .st-path,.stars.gold .st-path{fill:#fbbc04}
+.gs-r .stars svg{width:20px;height:20px}
+.gs-bar{display:flex;align-items:center;gap:.5rem;font:600 .8rem/1 var(--body);color:#5f6368;min-width:180px}
+.gs-bar i{flex:1;height:8px;background:#e8eaed;border-radius:4px;overflow:hidden}
+.gs-bar b{display:block;height:100%;width:100%;background:#fbbc04;border-radius:4px}
+.gs-btn{display:inline-flex;align-items:center;gap:.55rem;padding:.75rem 1rem;border:1px solid #dadce0;border-radius:4px;background:#fff;color:#1a73e8;font:600 .92rem/1 var(--body);text-decoration:none;transition:background .2s,box-shadow .2s}
+.gs-btn:hover{background:#f6f9fe;box-shadow:0 1px 3px rgba(60,64,67,.25)}
+.gs-btn svg{width:18px;height:18px}.gs-btn .ex{width:14px;height:14px}
+.greviews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1rem;align-items:start}
+.greviews .gr.later{display:none}
+.greviews.all .gr.later{display:grid}
+.gr{display:grid;gap:.65rem;background:#fff;border:1px solid #e0d9c4;border-radius:6px;padding:1.15rem 1.2rem 1rem;color:#202124;box-shadow:0 1px 2px rgba(60,64,67,.08),0 8px 22px -10px rgba(46,58,34,.22);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.gr:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgba(60,64,67,.1),0 18px 34px -12px rgba(46,58,34,.3)}
+.gr header{display:flex;align-items:center;gap:.7rem}
+.gr .av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:#fff;font:600 1.05rem/1 var(--body);flex:none}
+.gr .nm b{display:block;font:600 .98rem/1.2 var(--body)}
+.gr .nm small{color:#70757a;font-size:.84rem}
+.gr .g{margin-left:auto;width:22px;height:22px;flex:none}
+.gr .st{display:flex;align-items:center;gap:.4rem}
+.gr .st .stars svg{width:17px;height:17px}
+.gr .vt{width:16px;height:16px}
+.gr .tx{margin:0;font:400 .97rem/1.6 var(--body);color:#3c4043;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.gr.open .tx{display:block;-webkit-line-clamp:unset}
+.gr .more{justify-self:start;background:none;border:0;padding:0;color:#1a73e8;font:600 .9rem/1 var(--body);cursor:pointer}
+.gr .more:hover{text-decoration:underline}
+.gr-more{display:flex;justify-content:center;margin-top:1.1rem}
+.gr-more button{background:transparent;border:1px solid rgba(28,36,20,.35);color:var(--od);padding:.7rem 1.1rem;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.gr-more button:hover{background:var(--ink);color:#fff}
+.feat .who small::after{content:" · Google review"}
+@media (max-width:1100px){
+  .gsum{grid-template-columns:auto 1fr;grid-template-areas:"g t" "b b" "c c"}
+  .gs-bar{grid-column:1/-1}
+  .gs-btn{grid-column:1/-1;justify-content:center}
+  .greviews{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:700px){
+  .greviews{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:86%;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-1.2rem;padding:0 1.2rem .5rem;scrollbar-width:none}
+  .greviews .gr.later{display:grid}
+  .greviews .gr{scroll-snap-align:start}
+  .gr-more{display:none}
+  .isab{width:100%}
+  .hero .cta-row .isab{grid-column:1/-1}
+}
+
+.hchips .isa-chip{padding:.3rem .85rem .3rem .4rem}
+.hchips .isa-chip img{height:36px;width:auto;flex:none}
+.rvw-score .btn-est{--bg:var(--sand);--fg:var(--ink)}
+.rvw-score .btn-est::before{background-image:linear-gradient(180deg,rgba(255,255,255,.32) 0,rgba(255,255,255,.06) 48%,rgba(0,0,0,.08) 100%),linear-gradient(115deg,var(--bg) 0 40%,rgba(255,255,255,.55) 50%,var(--bg) 60% 100%)}
+.rvw-score .btn::after{background:rgba(0,0,0,.6)!important}
+.qm{color:#cfc6a6;text-shadow:none}
+.gsum{grid-template-columns:auto 1fr auto}
+@media (max-width:1100px){.gsum{grid-template-columns:auto 1fr}}
+
+@media (max-width:1100px){.gsum{grid-template-areas:none}}
+@media (max-width:700px){.rvw-cta{grid-template-columns:1fr}.gsum{gap:.8rem}}
 </style>
 </head>
 <body>
@@ -797,10 +887,10 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
         </a>
       </div>
       <ul class="hchips in" style="animation-delay:1.5s">
+        <li class="isa-chip"><img src="img/isa-certified-arborist.webp" alt="ISA Certified Arborist" width="664" height="1084"><span><b>ISA Certified Arborist</b>On staff, FL-10017A</span></li>
         <li><svg><use href="#star5"/></svg><span><b>Veteran-owned</b>Woman-owned too</span></li>
         <li><svg><use href="#shield"/></svg><span><b>Fully insured</b>Incl. workers' comp</span></li>
-        <li><svg><use href="#leaf"/></svg><span><b>ISA Certified</b>Arborist on staff</span></li>
-        <li><svg><use href="#bolt"/></svg><span><b>24/7</b>Storm response</span></li>
+                <li><svg><use href="#bolt"/></svg><span><b>24/7</b>Storm response</span></li>
       </ul>
     </div>
   </div>
@@ -810,7 +900,7 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
 
 <div class="creds" aria-label="Credentials">
   <div class="track" id="credTrack">
-    <span>Hazardous tree removal</span><span>Crane work</span><span>Grapple saw</span><span>Palm trimming</span><span>Stump grinding</span><span>Storm response</span><span>Land clearing</span><span>FEMA contracted</span><span>Free estimates</span>
+    <span class="isa-i"><img src="img/isa-certified-arborist.webp" alt="" width="664" height="1084">ISA Certified Arborist on staff</span><span>Hazardous tree removal</span><span>Crane work</span><span>Grapple saw</span><span>Palm trimming</span><span>Stump grinding</span><span>Storm response</span><span>Land clearing</span><span>FEMA contracted</span><span>Free estimates</span>
   </div>
 </div>
 
@@ -840,13 +930,14 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
         </figure>
       </div>
     </div>
-    <div class="pulls">
-      <figure class="pull rv tilt"><span class="qm" aria-hidden="true">&ldquo;</span><blockquote>They were not the least expensive and not the most expensive, but <mark>they were absolutely the company we trusted the most.</mark></blockquote><figcaption class="who"><span class="av" style="background:#0f8a73">L</span><span>Liz S.<small>a month ago</small></span><svg class="g"><use href="#G"/></svg></figcaption></figure>
-      <figure class="pull rv tilt"><span class="qm" aria-hidden="true">&ldquo;</span><blockquote><mark>As a veteran, their veteran status is what attracted me.</mark> Sales team didn't use any pressure tactics. Extremely professional.</blockquote><figcaption class="who"><span class="av" style="background:#2d5fa8">D</span><span>Dwight L.<small>a month ago</small></span><svg class="g"><use href="#G"/></svg></figcaption></figure>
-      <figure class="pull rv tilt"><span class="qm" aria-hidden="true">&ldquo;</span><blockquote>They were absolutely amazing with our 5 massive oak trees. [...] Thank you for taking care of our trees quickly and <mark>the clean up was superb.</mark></blockquote><figcaption class="who"><span class="av" style="background:#c2611d">C</span><span>Connie H.<small>4 weeks ago</small></span><svg class="g"><use href="#G"/></svg></figcaption></figure>
+    <div class="gsum rv">
+      <svg class="gG"><use href="#G"/></svg>
+      <div class="gs-t"><b>Excellent</b><span class="gs-r"><b>5.0</b><span class="stars gold twk"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span></span><small>Based on <b data-count="123">123</b> Google reviews</small></div>
+      <a class="gs-btn" href="https://maps.google.com/?cid=14013472372393034137" target="_blank" rel="noopener"><svg><use href="#G"/></svg>See all reviews on Google<svg class="ex" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" d="M9 5h10v10M19 5 6 18"/></svg></a>
     </div>
+    <div class="greviews" id="greviews"></div>
+    <div class="gr-more"><button type="button" id="grMore" class="mono">Show more reviews</button></div>
   </div>
-  <div class="marq" id="marq"></div>
 </section>
 
 <!-- SERVICES -->
@@ -989,8 +1080,8 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
         <p class="lede" style="margin-top:1.3rem">Ranger Tree Care was founded by Adam and Stephanie Brown to lead with integrity, discipline and respect for the communities we serve.</p>
         <p class="mut">Many of our team members are former Army Rangers, and they bring the same standard to your yard: safety first, a clear plan, and the job done right. We are fully insured, including workers' comp and general liability, and we have completed FEMA and municipal contracts with full reporting.</p>
         <div class="arb">
-          <span class="ic"><svg><use href="#shield"/></svg></span>
-          <p><b style="color:#fff">M. David Loats, ISA Certified Arborist FL-10017A</b><br><span class="mut">Also a Certified Tree Climber. Leads our tree assessments.</span></p>
+          <img class="isa-big" src="img/isa-certified-arborist.webp" alt="ISA Certified Arborist" width="664" height="1084" loading="lazy">
+          <p><span class="mono lime" style="font-size:.7rem;letter-spacing:.14em">ISA Certified Arborist on staff</span><br><b style="color:#fff">M. David Loats, Certified Arborist FL-10017A</b><br><span class="mut">Also a Certified Tree Climber. Leads our tree assessments.</span></p>
         </div>
         <div class="kv">
           <div><b><span data-count="10">10</span>+</b><span>jobs a week on average</span></div>
@@ -1141,7 +1232,7 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
           <li><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm1-13h-2v6l5 3 1-1.7-4-2.3z"/></svg><span>Mon to Sat, 7&nbsp;am to 7&nbsp;pm</span></li>
           <li><svg><use href="#bolt"/></svg><span><b>24/7</b> storm and emergency</span></li>
         </ul>
-        <div class="seal"><span class="ic"><svg><use href="#shield"/></svg></span><span><b>ISA Certified Arborist</b><small>FL-10017A on staff. Fully insured, incl. workers' comp</small></span></div>
+        <div class="seal"><img class="isa-big" src="img/isa-certified-arborist.webp" alt="ISA Certified Arborist" width="664" height="1084" loading="lazy"><span><b>ISA Certified Arborist on staff</b><small>M. David Loats, FL-10017A. Fully insured, incl. workers' comp</small></span></div>
       </div>
     </div>
     <div class="ft-bot">
@@ -1212,22 +1303,16 @@ if(!RM){
 const ct=$('#credTrack');ct.innerHTML+=ct.innerHTML;
 
 /* reviews */
-const REV=[
- ["Melissa T.","3 months ago","Thank goodness for Ranger Tree Care! They were very professional and did an excellent job removing our poinciana tree from a tight spot. They were great to work with every step of the way–from answering the phone, having an estimator quickly to the house and getting a fast estimate, and finally to the whole crew showing up on time and working hard in very hot weather! Thanks again. I highly recommend Ranger Tree Care.","#7a4f9c"],
- ["Liz S.","a month ago","We spoke with and received estimates from four different tree companies before choosing Ranger Tree Care, and we’re very glad we went with them. They were not the least expensive and not the most expensive, but they were absolutely the company we trusted the most.","#0f8a73"],
- ["Deborah D.","3 weeks ago","Ranger Tree Care removed a tree and ground out the stump at my Melbourne Beach property, and they handled everything professionally from start to finish. They were quick to respond, communicated clearly throughout the process, kept their pricing fair, and left the site spotless when they were done.","#b0255c"],
- ["Dwight L.","a month ago","Really good experience with Ranger. As a veteran, their veteran status is what attracted me. Sales team didn't use any pressure tactics. Extremely professional. I had two trees trimmed and one removed. Work was efficient and well done. Displayed great integrity. Highly recommend!","#2d5fa8"],
- ["Connie H.","4 weeks ago","We used Ranger today. They were absolutely amazing with our 5 massive oak trees. They love trees as much as we love our trees. Super professional and so good at what they do. Thank you for taking care of our trees quickly and the clean up was superb. They are now our Tree company!!!!","#c2611d"],
- ["Kram R.","5 months ago","This is by far the premium tree service for this area of Brevard county. This team is incredibly professional and friendly. The price was also unbeatable. Use Ranger, you will be glad you did!","#4b6b2a"],
- ["Karyl D.","10 months ago","No need for second bids! Ranger tree service led by Adam and Stephanie, provided excellent service, competitive rates, and the entire crew was an absolute pleasure to work with! [...] watching them clear our lot of over 60 trees in less than two days!","#8a3b2e"],
- ["Bill C.","3 months ago","Fantastic experience from start to finish! Ranger Tree Care was exceptionally professional, prompt, and easy to work with. They arrived on time (even a few minutes early) and handled the job with great efficiency and care. From my initial call to the completed service, the entire process took only 5 days.","#5a5f1a"],
- ["Greg H.","7 months ago","They can adapt and over come the challenges. Professional crew. Excellent job and clean up. I would highly recommend this outstanding Ranger Tree care. LLC. \"Hooya!\"","#1f6f8b"]
-];
-const star='<svg><use href="#star"/></svg>'.repeat(5);
-const card=r=>`<article class="rc ch"><span class="stars">${star}</span><p>${r[2]}</p><div class="who"><span class="av" style="background:${r[3]}">${r[0][0]}</span><span>${r[0]}<small>${r[1]}, Google</small></span><svg class="g"><use href="#G"/></svg></div></article>`;
-const rest=[REV[0],REV[2],REV[5],REV[6],REV[7],REV[8]];
-const row=(arr,cls)=>'<div class="mrow '+cls+'">'+arr.map(card).join('')+arr.map(card).join('')+'</div>';
-$('#marq').innerHTML=row(rest,'');
+const GR={"count": 123, "rating": 5, "checkedOn": "2026-12-05", "source": "Hand-pulled verbatim from the Ranger Tree Care LLC Google Business Profile (cid 14013472372393034137). Same shape as tree-king src/data/google-reviews.json so it can be wired to the daily feed later. 'age' is Google's relative label on checkedOn; 'date' is left null because Google only shows relative ages.", "reviews": [{"id": "ja", "name": "J A.", "stars": 5, "date": null, "age": "a month ago", "text": "Adam at Ranger Tree Care treated this like a deliberate operation, not a routine work order.\nThe mission was three very large pines plus about ten other trees, all in a tight AO near the house. From the initial recon to final site clearance, the crew stayed locked in. They hit the ground on time, conducted a proper site survey, briefed the plan of attack, and executed with precision. PPE was squared away, the drop zones were controlled, and comms between the crew were tight. All three pines came down on target, and the remaining trees were cleared without collateral damage. Stumps were ground below grade, debris was policed up, and the AO was left cleaner than they found it.\nNo mission creep, no half measures, no after-action excuses. Disciplined, professional, and mission complete. If you need large tree removal and a full tree-clearing package handled by a crew that operates with Ranger standards, this is the call.\nFive stars. Would task them again without hesitation. Rangers Lead The Way in tree care."}, {"id": "liz", "name": "Liz S.", "stars": 5, "date": null, "age": "a month ago", "text": "We spoke with and received estimates from four different tree companies before choosing Ranger Tree Care, and we’re very glad we went with them. They were not the least expensive and not the most expensive, but they were absolutely the company we trusted the most.\nThis was a complicated job that affected three neighboring homes, and Ranger was respectful of everyone involved from start to finish. Stephanie was straightforward, responsive and incredibly patient with all of our questions. I tend to be very cautious with this kind of work, especially when large trees, multiple properties and liability are involved, and she never made me feel like I was being a nuisance.\nThe crew was just as impressive on the day of the job. They were professional, respectful of all three homes, and extremely accommodating. In fact, we all liked them so much that each household ended up asking for additional work here and there while they were on site, and they handled every request without a problem.\nTheir climber was amazing to watch. The level of skill and control he had working high in the tree was genuinely impressive.\nWhen you’re dealing with large trees close to homes and neighboring properties, trust, communication and professionalism matter just as much as price. Ranger Tree Care gave us the greatest confidence of all four companies we vetted, and we would absolutely recommend them."}, {"id": "deborah", "name": "Deborah D.", "stars": 5, "date": null, "age": "3 weeks ago", "text": "Ranger Tree Care removed a tree and ground out the stump at my Melbourne Beach property, and they handled everything professionally from start to finish. They were quick to respond, communicated clearly throughout the process, kept their pricing fair, and left the site spotless when they were done. The crew was friendly and careful with their work, showed up on time, and did quality work I'm completely satisfied with."}, {"id": "connie", "name": "Connie H.", "stars": 5, "date": null, "age": "4 weeks ago", "text": "We used Ranger today. They were absolutely amazing with our 5 massive oak trees. They love trees as much as we love our trees. Super professional and so good at what they do. Thank you for taking care of our trees quickly and the clean up was superb. They are now our Tree company!!!! Thank you again- Connie"}, {"id": "dwight", "name": "Dwight L.", "stars": 5, "date": null, "age": "a month ago", "text": "Really good experience with Ranger. As a veteran, their veteran status is what attracted me. Sales team didn't use any pressure tactics. Extremely professional. I had two trees trimmed and one removed. Work was efficient and well done. Displayed great integrity. Highly recommend!"}, {"id": "melissa", "name": "Melissa T.", "stars": 5, "date": null, "age": "3 months ago", "text": "Thank goodness for Ranger Tree Care! They were very professional and did an excellent job removing our poinciana tree from a tight spot. They were great to work with every step of the way–from answering the phone, having an estimator quickly to the house and getting a fast estimate, and finally to the whole crew showing up on time and working hard in very hot weather! Thanks again. I highly recommend Ranger Tree Care."}, {"id": "bill", "name": "Bill C.", "stars": 5, "date": null, "age": "3 months ago", "text": "Fantastic experience from start to finish! Ranger Tree Care was exceptionally professional, prompt, and easy to work with. They arrived on time (even a few minutes early) and handled the job with great efficiency and care. From my initial call to the completed service, the entire process took only 5 days. Their clean-up was thorough, and the crew went above and beyond. I couldn't be happier with the results and will definitely use them again for any future tree service needs. Highly recommended!"}, {"id": "kram", "name": "Kram R.", "stars": 5, "date": null, "age": "5 months ago", "text": "This is by far the premium tree service for this area of Brevard county. This team is incredibly professional and friendly. The price was also unbeatable. Use Ranger, you will be glad you did!"}, {"id": "greg", "name": "Greg H.", "stars": 5, "date": null, "age": "7 months ago", "text": "They can adapt and over come the challenges.\nProfessional crew. Excellent job and clean up.\nI would highly recommend this outstanding Ranger Tree care. LLC. \"Hooya!\""}, {"id": "karyl", "name": "Karyl D.", "stars": 5, "date": null, "age": "10 months ago", "text": "No need for second bids!\nRanger tree service led by Adam and Stephanie, provided excellent service, competitive rates, and the entire crew was an absolute pleasure to work with!\nDue to Brevard County permitting process, we had to delay Ranger Tree multiple times over an eight month period. Not only did they honor the original price, they were extremely accommodating and super friendly every time I called to change the schedule. Once on site, It was quite an interesting process, watching them clear our lot of over 60 trees in less than two days! They were personable, professional, and extremely experienced!\nAnd the best part of it all is that we loved working with a veteran owned company🇺🇸"}]};
+const AVC=['#0f8a73','#b0255c','#c2611d','#2d5fa8','#7a4f9c','#5a5f1a','#4b6b2a','#1f6f8b','#8a3b2e','#2e3a22'];
+const esc=t=>t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const gstar='<svg><use href="#star"/></svg>'.repeat(5);
+const gcard=(r,i)=>'<article class="gr'+(i>=6?' later':'')+'"><header><span class="av" style="background:'+AVC[i%AVC.length]+'">'+r.name[0]+'</span><span class="nm"><b>'+esc(r.name)+'</b><small>'+r.age+'</small></span><svg class="g" aria-label="Google review"><use href="#G"/></svg></header><div class="st"><span class="stars gold">'+gstar+'</span><svg class="vt" viewBox="0 0 24 24" aria-label="Verified Google review"><circle cx="12" cy="12" r="11" fill="#1a73e8"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><p class="tx">'+esc(r.text).replace(/\n/g,'<br>')+'</p><button type="button" class="more" hidden>Read more</button></article>';
+$('#greviews').innerHTML=GR.reviews.filter(r=>r.id!=='ja').map(gcard).join('');
+const fitMore=()=>$$('#greviews .gr').forEach(c=>{const t=c.querySelector('.tx'),m=c.querySelector('.more');if(c.classList.contains('open'))return;m.hidden=!(t.scrollHeight>t.clientHeight+2)});
+fitMore();addEventListener('resize',fitMore);if(document.fonts)document.fonts.ready.then(fitMore);
+$('#greviews').addEventListener('click',e=>{const m=e.target.closest('.more');if(!m)return;const c=m.closest('.gr');c.classList.toggle('open');m.textContent=c.classList.contains('open')?'Show less':'Read more'});
+$('#grMore').addEventListener('click',()=>{$('#greviews').classList.add('all');$('#grMore').parentNode.remove();fitMore()});
 
 /* gallery strip */
 const G=[["crane-tree-removal-brevard","Crane removal in a Brevard back yard"],["climber-rigging-melbourne","Climber rigging a limb in Melbourne"],["ranger-dump-trailer-brevard","Ranger Tree Care dump trailer loaded with brush"],["grapple-saw-over-oak-melbourne","Grapple saw working over an oak in Melbourne"],["storm-limb-cutting-melbourne","Crew cutting storm-damaged limbs"],["land-clearing-logs-brevard","Loader moving logs on a land clearing job"],["climber-high-in-live-oak-pensacola","Climber high in a live oak"],["chainsaw-crew-melbourne","Ranger crew member with a chainsaw"],["palm-removal-climber-satellite-beach","Climber removing a palm in Satellite Beach"],["crane-and-loader-storm-job-brevard","Crane and loader on a storm job"],["ranger-crew-saws-brevard","Ranger crew with their saws"]];
