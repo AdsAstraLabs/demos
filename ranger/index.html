@@ -831,6 +831,23 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
 
 @media (max-width:1100px){.gsum{grid-template-areas:none}}
 @media (max-width:700px){.rvw-cta{grid-template-columns:1fr}.gsum{gap:.8rem}}
+
+/* round 6: bigger hero lines */
+.hero h1{gap:.45rem}
+.hero h1 .k1{font:600 clamp(1rem,3.5vh,1.2rem)/1.15 var(--mono);letter-spacing:.1em;color:#f4f1e6;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.hero h1 .d1{font-size:clamp(2rem,6.6vh,2.6rem);line-height:.98;text-shadow:0 3px 18px rgba(0,0,0,.55)}
+@media (min-width:701px) and (min-height:780px){.hero h1 .d1{font-size:2.6rem}}
+@media (max-width:700px){.hero h1 .k1{font-size:.95rem;letter-spacing:.06em}.hero h1 .d1{font-size:1.55rem}}
+
+/* round 6b: motto + dark Google badge */
+.wm .tg{font-size:clamp(1.02rem,3.4vh,1.15rem)!important;letter-spacing:.16em;color:var(--lime);text-shadow:0 2px 8px rgba(0,0,0,.7)}
+@media (max-width:700px){.wm .tg{font-size:.86rem!important;letter-spacing:.12em}}
+.gbadge{background:linear-gradient(160deg,rgba(30,38,22,.82),rgba(10,12,8,.86));backdrop-filter:blur(10px) saturate(1.2);-webkit-backdrop-filter:blur(10px) saturate(1.2);border:1px solid rgba(255,255,255,.14);color:#f4f1e6;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 1px 2px rgba(0,0,0,.4),0 14px 30px -12px rgba(0,0,0,.7);padding:.34rem .95rem .34rem .36rem;gap:.6rem}
+.gbadge .gc{background:#fff;box-shadow:0 0 0 1px rgba(255,255,255,.4),0 2px 6px rgba(0,0,0,.35)}
+.gbadge .sc{font:800 1.22rem/1 var(--body);background:linear-gradient(100deg,#fff 0%,#fff 38%,#f2c94c 50%,#fff 62%,#fff 100%)!important;background-size:250% 100%!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent}
+.gbadge .gl3{color:#c9a13a;opacity:.85}
+.gbadge .cnt{color:#c4c6ba!important;font-weight:500}
+.gbadge:hover{border-color:rgba(255,255,255,.28)}
 </style>
 </head>
 <body>
