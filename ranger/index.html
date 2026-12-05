@@ -471,6 +471,94 @@ footer a:hover{color:var(--lime)}
   #mission .stick{grid-template-columns:1fr}
   .brief{padding:2rem 1.2rem}
 }
+
+/* ===== round 3: pro pass ===== */
+.kick{display:inline-flex;align-items:center;gap:.75rem;font:600 .76rem/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--lime)}
+.on-light .kick,.light .kick{color:var(--od)}
+.kick i{font-style:normal;padding:.32rem .42rem .28rem;border:1px solid currentColor}
+.kick::after{content:"";width:56px;height:1px;background:currentColor;opacity:.45}
+.brand-slot{display:block;height:46px;margin-right:auto;flex:none}
+.fly{position:fixed!important;left:0;top:0;margin:0;z-index:55;transform-origin:0 0;will-change:transform;cursor:pointer}
+.fly .hrope{opacity:calc(1 - var(--p,0)*4)}
+.wm .tg{opacity:calc(1 - var(--p,0)*3)!important;clip-path:inset(0 100% 0 0);animation:stamp .6s 1.05s cubic-bezier(.7,0,.2,1) forwards!important}
+.btn::before{background:linear-gradient(115deg,var(--bg) 0 40%,rgba(255,255,255,.55) 50%,var(--bg) 60% 100%);background-size:280% 100%;background-position:100% 0;transition:background-position .7s cubic-bezier(.2,.7,.2,1)}
+.btn:hover::before{background-position:0 0}
+.btn::after{transform:translate(4px,4px)}
+.btn:hover::after{transform:translate(6px,6px)}
+.svc{transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.svc:hover{transform:translateY(-4px)}
+.svc img,.mosaic img,.strip img,.ph-stack img,.vidframe video{filter:saturate(.9) contrast(1.05)}
+.svc-grid{grid-auto-rows:clamp(230px,21vw,280px)}
+.svc{min-height:0}
+.svc.big{grid-column:span 2;grid-row:span 2}
+.svc.big h3{font-size:clamp(2.4rem,3.6vw,3.4rem)}
+.svc.big p{font-size:1.05rem;max-width:44ch}
+.creds{background:var(--ink2);color:var(--sand);border-block:1px solid rgba(210,253,13,.22)}
+.creds span{font-size:1.2rem;letter-spacing:.12em}
+.creds span::before{width:8px;height:8px;background:var(--lime)}
+.creds .track{padding:.7rem 0}
+.rvw{background:var(--sand)}
+.rvw-grid{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:clamp(1.6rem,3.6vw,3.2rem);align-items:stretch}
+.rvw-score{background:var(--ink);color:#fff;padding:clamp(1.6rem,3vw,2.4rem) clamp(1.2rem,2.4vw,2rem);display:grid;gap:.9rem;align-content:center;justify-items:center;text-align:center;--c:26px;position:relative;overflow:hidden}
+.rvw-score::after{content:"";position:absolute;inset:0;background:url(img/topo-lime.svg) center/640px auto;opacity:.35;pointer-events:none}
+.rvw-score>*{position:relative;z-index:1}
+.rvw-score .big{font:600 1.08rem/1.35 var(--body);color:#e9e6dc}
+.rvw-score .big b{font:800 1.5rem/1 var(--body);background:linear-gradient(100deg,#d9a520,#fff1c2,#d9a520);-webkit-background-clip:text;background-clip:text;color:transparent}
+.rvw-score .gl{display:inline-flex;align-items:center;gap:.5rem;color:#fff;font-weight:700;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3);padding-bottom:.2rem}
+.rvw-score .gl:hover{border-color:var(--lime)}
+.rvw-score .gl svg{width:20px;height:20px}
+.rvw-score .stars svg{width:26px;height:26px}
+.rvw-cta{display:grid;gap:.8rem;width:100%;margin-top:.4rem}
+.rvw-cta .btn{justify-content:center}
+.rvw-main{display:grid;align-content:start}
+.rvw-main h2{max-width:16ch}
+.feat{margin:0;background:#fff;border:1px solid #d6cdb1;padding:clamp(1.4rem,2.6vw,2.2rem) clamp(1.4rem,2.8vw,2.4rem) clamp(1.2rem,2.2vw,1.8rem);position:relative;display:grid;gap:1.1rem;box-shadow:none;clip-path:none}
+.qm{position:absolute;top:-.12em;right:.18em;font:400 9rem/1 var(--disp);color:var(--lime);text-shadow:3px 3px 0 var(--ink);pointer-events:none}
+.feat blockquote{margin:0;font:500 clamp(1.08rem,1.5vw,1.26rem)/1.6 var(--body);color:#1c2014;max-width:62ch;padding-right:3rem}
+blockquote mark{background:linear-gradient(transparent 60%,rgba(210,253,13,.8) 60%);color:inherit;padding:0 .08em}
+.who{display:flex;align-items:center;gap:.75rem;font-weight:700;color:#1c2014}
+.who small{display:block;font-weight:500;color:#6b6f60;font-size:.86rem}
+.who .stars.sm svg{width:15px;height:15px}
+.who .g{margin-left:auto;width:22px;height:22px}
+.pulls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1rem}
+.pull{margin:0;background:#fff;border:1px solid #d6cdb1;padding:1.5rem 1.4rem 1.2rem;position:relative;display:grid;gap:1rem;align-content:space-between}
+.pull .qm{font-size:6rem;top:-.1em;right:.15em}
+.pull blockquote{margin:0;font:500 1.02rem/1.6 var(--body);color:#1c2014;padding-right:1.8rem}
+.rc{border:1px solid #d6cdb1;box-shadow:none;clip-path:none}
+.marq{margin-top:1rem}
+.mrow{animation-duration:90s}
+.mbg{position:absolute;inset:0;z-index:0}
+.mbg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;filter:grayscale(1) contrast(1.1);transition:opacity 1s ease,transform 6s ease;transform:scale(1.06)}
+.mbg img.on{opacity:.2;transform:scale(1)}
+.mbg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(28,36,20,.55),rgba(28,36,20,.88) 55%)}
+#mission .stick::before{z-index:1}
+.rope-col,.brief{z-index:2}
+.anchor{position:absolute;top:calc(var(--hh) + .2rem);left:50%;transform:translateX(-50%);width:auto;height:auto;display:flex;flex-direction:column;align-items:center;color:var(--lime);gap:.2rem}
+.anchor svg{width:30px;height:30px}
+.anchor span{font-size:.62rem;color:#a9ad9c;position:absolute;left:38px;top:8px;white-space:nowrap}
+.rope b{box-shadow:none}
+.cp.on::before{box-shadow:0 0 0 5px rgba(210,253,13,.14)}
+[data-par]{will-change:transform}
+@media (max-width:1100px){
+  .rvw-grid{grid-template-columns:1fr}
+  .rvw-score{order:2}
+  .pulls{grid-template-columns:1fr}
+  .svc.big{grid-column:span 2;grid-row:span 1}
+}
+@media (max-width:700px){
+  .brand-slot{height:34px}
+  .svc.big{grid-column:auto;grid-row:auto}
+  .svc.big h3{font-size:1.85rem}
+  .svc-grid{grid-auto-rows:auto}
+  .qm{font-size:6.5rem}
+  .pull blockquote{font-size:.98rem}
+  .rvw-cta{grid-template-columns:1fr 1fr}
+  .anchor span{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .wm b span,.wm .tg{clip-path:none!important}
+  .mbg img{transition:none}
+}
 </style>
 </head>
 <body>
@@ -492,10 +580,7 @@ footer a:hover{color:var(--lime)}
 
 <header class="hdr" id="hdr">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="Ranger Tree Care home">
-      <img src="img/ranger-climber-light.webp" alt="" width="370" height="664">
-      <span><b>RANGER TREE CARE</b><small>Rangers lead the way</small></span>
-    </a>
+    <a class="brand-slot" id="slot" href="#top" aria-label="Ranger Tree Care, back to top"></a>
     <nav class="nav" aria-label="Main">
       <a href="#reviews">Reviews</a><a href="#services">Services</a><a href="#mission">How we work</a><a href="#crane">Crane work</a><a href="#area">Service area</a>
     </nav>
@@ -548,47 +633,50 @@ footer a:hover{color:var(--lime)}
 </div>
 
 <!-- REVIEWS -->
-<section id="reviews" class="pad light topo-bg on-light">
-  <div class="wrap" style="position:relative">
-    <div class="shead rv">
-      <span class="rtab" data-t="FIELD REPORTS">FIELD REPORTS</span>
-      <h2>Homeowners call it<br>a mission complete.</h2>
-    </div>
-    <div class="rv-top">
-      <div class="laurel-card ch rv">
-        <div class="lr"><svg class="laurel"><use href="#laurel"/></svg><div class="score">5.0</div><svg class="laurel r"><use href="#laurel"/></svg></div>
-        <span class="stars twk"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
-        <p class="big"><b data-count="123">123</b> five-star Google reviews<br>and counting</p>
-        <a class="gl" href="https://maps.google.com/?cid=14013472372393034137" target="_blank" rel="noopener"><svg><use href="#G"/></svg>Read them all on Google</a>
-      </div>
-      <div class="feat ch rv">
-        <span class="tag rtab" data-t="TOP REVIEW" data-w="190">TOP REVIEW</span>
-        <span class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
-        <p class="q">"Adam at Ranger Tree Care treated this like a deliberate operation, not a routine work order. [...] They hit the ground on time, conducted a proper site survey, briefed the plan of attack, and executed with precision. [...] <mark>All three pines came down on target</mark>, and the remaining trees were cleared without collateral damage. Stumps were ground below grade, debris was policed up, and the AO was left cleaner than they found it. [...] Five stars. Would task them again without hesitation. Rangers Lead The Way in tree care."</p>
-        <div class="who"><span class="av" style="background:#2e3a22">J</span><span>J A.<small>a month ago, Google</small></span><svg class="g"><use href="#G"/></svg></div>
-      </div>
-    </div>
-  </div>
-  <div class="marq rv" id="marq"></div>
+<section id="reviews" class="pad light on-light rvw">
   <div class="wrap">
-    <div class="sec-cta">
-      <a class="btn btn-call" href="tel:+13213238733"><svg><use href="#phone"/></svg>Call (321) 323-8733</a>
-      <a class="btn btn-est" href="#estimate"><svg><use href="#clip"/></svg>Get your free estimate</a>
-      <p class="mut">Detailed estimates, with proof of insurance up front.</p>
+    <div class="rvw-grid">
+      <aside class="rvw-score ch rv">
+        <div class="lr"><svg class="laurel"><use href="#laurel"/></svg><div class="score">5.0</div><svg class="laurel r"><use href="#laurel"/></svg></div>
+        <span class="stars twk gold"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
+        <p class="big"><b data-count="123">123</b> Google reviews<br>and counting</p>
+        <a class="gl" href="https://maps.google.com/?cid=14013472372393034137" target="_blank" rel="noopener"><svg><use href="#G"/></svg>Read all reviews on Google</a>
+        <div class="rvw-cta">
+          <a class="btn btn-call" href="tel:+13213238733"><svg><use href="#phone"/></svg>Call (321) 323-8733</a>
+          <a class="btn btn-est" href="#estimate"><svg><use href="#clip"/></svg>Free estimate</a>
+        </div>
+      </aside>
+      <div class="rvw-main">
+        <div class="shead rv">
+          <span class="kick"><i>01</i>Field reports</span>
+          <h2>Homeowners call it a mission complete.</h2>
+        </div>
+        <figure class="feat rv">
+          <span class="qm" aria-hidden="true">&ldquo;</span>
+          <blockquote>Adam at Ranger Tree Care treated this like a deliberate operation, not a routine work order. [...] <mark>All three pines came down on target</mark>, and the remaining trees were cleared without collateral damage. Stumps were ground below grade, debris was policed up, and the AO was left cleaner than they found it.</blockquote>
+          <figcaption class="who"><span class="av" style="background:#2e3a22">J</span><span>J A.<small>a month ago</small></span><span class="stars sm"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span><svg class="g"><use href="#G"/></svg></figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="pulls">
+      <figure class="pull rv"><span class="qm" aria-hidden="true">&ldquo;</span><blockquote>They were not the least expensive and not the most expensive, but <mark>they were absolutely the company we trusted the most.</mark></blockquote><figcaption class="who"><span class="av" style="background:#0f8a73">L</span><span>Liz S.<small>a month ago</small></span><svg class="g"><use href="#G"/></svg></figcaption></figure>
+      <figure class="pull rv"><span class="qm" aria-hidden="true">&ldquo;</span><blockquote><mark>As a veteran, their veteran status is what attracted me.</mark> Sales team didn't use any pressure tactics. Extremely professional.</blockquote><figcaption class="who"><span class="av" style="background:#2d5fa8">D</span><span>Dwight L.<small>a month ago</small></span><svg class="g"><use href="#G"/></svg></figcaption></figure>
+      <figure class="pull rv"><span class="qm" aria-hidden="true">&ldquo;</span><blockquote>They were absolutely amazing with our 5 massive oak trees. [...] Thank you for taking care of our trees quickly and <mark>the clean up was superb.</mark></blockquote><figcaption class="who"><span class="av" style="background:#c2611d">C</span><span>Connie H.<small>4 weeks ago</small></span><svg class="g"><use href="#G"/></svg></figcaption></figure>
     </div>
   </div>
+  <div class="marq" id="marq"></div>
 </section>
 
 <!-- SERVICES -->
 <section id="services" class="pad on-dark">
   <div class="wrap">
     <div class="shead rv">
-      <span class="rtab" data-t="WHAT WE TAKE ON">WHAT WE TAKE ON</span>
+      <span class="kick"><i>02</i>Services</span>
       <h2>Big trees. Tight yards.<br><span class="lime">No guesswork.</span></h2>
-      <p class="mut">Brevard grows big live oaks and slash pines close to houses. We bring the right tool for each one: a climber, a crane, or the grapple saw.</p>
+      <p class="mut">Residential, HOA and municipal tree work, assessed by a Certified Arborist and run by a veteran-led crew. Brevard grows big live oaks and slash pines close to houses, so we bring the right tool for each one: a climber, a crane or the grapple saw.</p>
     </div>
     <div class="svc-grid">
-      <a class="svc ch rv" href="#estimate"><img src="img/hazardous-tree-removal-melbourne-fl-800.webp" alt="Ranger crew cutting a storm-damaged pine in Melbourne, FL" loading="lazy" width="800" height="533"><span class="n">01</span><div class="bd"><h3>Hazardous Tree Removal</h3><p>Dead, split, leaning or rotting trees taken down with a controlled plan.</p><span class="go">Get an estimate<svg><use href="#arrow"/></svg></span></div></a>
+      <a class="svc big ch rv" href="#estimate"><img src="img/hazardous-tree-removal-melbourne-fl.webp" alt="Ranger crew cutting a storm-damaged pine in Melbourne, FL" loading="lazy" width="800" height="533"><span class="n">01</span><div class="bd"><h3>Hazardous Tree Removal</h3><p>Dead, split, leaning or rotting trees taken down with a controlled plan.</p><span class="go">Get an estimate<svg><use href="#arrow"/></svg></span></div></a>
       <a class="svc ch rv" href="#crane"><img src="img/crane-pick-pine-top-brevard-800.webp" alt="Crane lifting a pine top away from a Brevard County home" loading="lazy" width="800" height="1200" style="object-position:50% 30%"><span class="n">02</span><div class="bd"><h3>Crane-Assisted Removal</h3><p>Heavy sections lifted straight up and away from roofs, pools and fences.</p><span class="go">See crane work<svg><use href="#arrow"/></svg></span></div></a>
       <a class="svc ch rv" href="#grapple"><img src="img/grapple-saw-truck-outriggers-brevard-800.webp" alt="Ranger Tree Care grapple saw truck with outriggers set in Brevard County" loading="lazy" width="800" height="654"><span class="n">03</span><div class="bd"><h3>Grapple Saw Removal</h3><p>Hold, cut and set each piece down. Ideal when a tree is unsafe to climb.</p><span class="go">How it works<svg><use href="#arrow"/></svg></span></div></a>
       <a class="svc ch rv" href="#estimate"><img src="img/oak-pruning-climber-melbourne-fl-800.webp" alt="Climber pruning a live oak in Melbourne, FL" loading="lazy" width="800" height="533"><span class="n">04</span><div class="bd"><h3>Trimming &amp; Pruning</h3><p>Oaks and pines thinned and raised for health, clearance and storm season.</p><span class="go">Get an estimate<svg><use href="#arrow"/></svg></span></div></a>
@@ -610,8 +698,14 @@ footer a:hover{color:var(--lime)}
 <!-- SIGNATURE: THE RAPPEL -->
 <section id="mission" class="on-dark" aria-label="How we work">
   <div class="stick">
+    <div class="mbg" aria-hidden="true">
+      <img src="img/ranger-leadership-crane-job-brevard-800.webp" alt="" loading="lazy" class="on">
+      <img src="img/climber-rigging-melbourne-800.webp" alt="" loading="lazy">
+      <img src="img/crane-pick-pine-top-brevard-800.webp" alt="" loading="lazy">
+      <img src="img/ranger-dump-trailer-brevard-800.webp" alt="" loading="lazy">
+    </div>
     <div class="rope-col" aria-hidden="true">
-      <div class="anchor"><div class="beam"></div></div>
+      <div class="anchor"><svg viewBox="0 0 40 40"><rect x="8" y="2" width="24" height="10" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M20 12v6M13 30a7 9 0 1 0 14 0V22a7 7 0 0 0-14 0z" fill="none" stroke="currentColor" stroke-width="2.5"/></svg><span class="mono">Anchor point</span></div>
       <div class="rope" id="rope"><i></i><b id="ropeDone"></b></div>
       <div class="climber" id="climber"><img src="img/ranger-climber-light.webp" alt="" width="370" height="664"></div>
     </div>
@@ -646,7 +740,7 @@ footer a:hover{color:var(--lime)}
         <span class="rec mono">Grapple saw / live job</span>
       </div>
       <div class="rv">
-        <span class="rtab" data-t="UNSAFE TO CLIMB?">UNSAFE TO CLIMB?</span>
+        <span class="kick"><i>03</i>Grapple saw</span>
         <h2 style="margin-top:1rem">We send the<br>grapple saw.</h2>
         <p style="margin-top:1rem;font-size:1.12rem">Our knuckle boom grapple saw grabs a section, cuts it, and sets it down exactly where we choose. When a tree is too damaged or dead to trust with a climber, nobody has to go up in it.</p>
         <ul>
@@ -668,7 +762,7 @@ footer a:hover{color:var(--lime)}
   <div class="wrap" style="position:relative">
     <div class="job-top">
       <div class="shead rv" style="margin:0">
-        <span class="rtab" data-t="FROM THE FIELD">FROM THE FIELD</span>
+        <span class="kick"><i>04</i>From the field</span>
         <h2>An oak through the roof.<br><span class="lime">130-ton crane. Lifted off.</span></h2>
         <p class="mut">A storm-damaged Southern live oak came down on a West Pensacola home. Our Melbourne crew brought a climber and a 130-ton crane, lifted the oak off the house, then took down the rest of the tree before it could fall too.</p>
       </div>
@@ -703,8 +797,8 @@ footer a:hover{color:var(--lime)}
   <div class="wrap">
     <div class="about">
       <div class="ph-stack rv">
-        <img class="a ch" src="img/ranger-tree-care-crew-melbourne-800.webp" alt="Ranger Tree Care crew standing under a big oak in Melbourne" loading="lazy" width="800" height="1000">
-        <img class="b ch" src="img/ranger-leadership-crane-job-brevard-800.webp" alt="Ranger Tree Care team planning a crane job in Brevard County" loading="lazy" width="800" height="533">
+        <img class="a ch" data-par="-28" src="img/ranger-tree-care-crew-melbourne-800.webp" alt="Ranger Tree Care crew standing under a big oak in Melbourne" loading="lazy" width="800" height="1000">
+        <img class="b ch" data-par="34" src="img/ranger-leadership-crane-job-brevard-800.webp" alt="Ranger Tree Care team planning a crane job in Brevard County" loading="lazy" width="800" height="533">
         <span class="cap">Founded 2022</span>
       </div>
       <div class="rv">
@@ -739,7 +833,7 @@ footer a:hover{color:var(--lime)}
   <div class="wrap" style="position:relative">
     <div class="est">
       <div class="side rv">
-        <span class="rtab" data-t="REQUEST SUPPORT">REQUEST SUPPORT</span>
+        <span class="kick"><i>05</i>Free estimate</span>
         <h2>Get your free<br>estimate.</h2>
         <p style="font-size:1.12rem">Tell us about the tree. We'll come out to look and send a detailed estimate, with proof of insurance included.</p>
         <div class="cta-row"><a class="btn btn-call" href="tel:+13213238733"><svg><use href="#phone"/></svg>Call us at (321) 323-8733</a></div>
@@ -781,7 +875,7 @@ footer a:hover{color:var(--lime)}
   <div class="wrap">
     <div class="area">
       <div class="rv">
-        <span class="rtab" data-t="AREA OF OPERATIONS">AREA OF OPERATIONS</span>
+        <span class="kick"><i>06</i>Area of operations</span>
         <h2 style="margin-top:1rem">Brevard County<br>to <span class="lime">Greater Orlando.</span></h2>
         <p class="mut" style="margin-top:1rem">Our crews work out of Melbourne. We serve Melbourne, Palm Bay, Satellite Beach &amp; Viera, up to Orlando and the surrounding areas.</p>
         <div id="towns"></div>
@@ -846,8 +940,31 @@ $$('.rtab').forEach(el=>{
 
 /* header */
 const hdr=$('#hdr'),mbar=$('#mbar');
-const onScroll=()=>{const y=scrollY;hdr.classList.toggle('solid',y>40);mbar.classList.toggle('show',y>innerHeight*.7)};
+const onScroll=()=>{const y=scrollY;mbar.classList.toggle('show',y>innerHeight*.7);if(!window.__fly)hdr.classList.toggle('solid',y>40)};
 addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* logo flight: hero lockup glides into the header */
+(function(){
+  const lock=$('.hero .lockup'),slot=$('#slot');if(!lock||!slot)return;
+  const fly=lock.cloneNode(true);fly.classList.add('fly');fly.removeAttribute('aria-label');fly.setAttribute('aria-hidden','true');
+  document.body.appendChild(fly);lock.style.visibility='hidden';window.__fly=1;
+  fly.addEventListener('click',()=>scrollTo({top:0,behavior:RM?'auto':'smooth'}));
+  const L={};const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+  const measure=()=>{fly.style.transform='none';const r=lock.getBoundingClientRect();L.x=r.left;L.y=r.top+scrollY;L.w=r.width;
+    const mk=fly.querySelector('.mark').offsetHeight;const sh=phone()?34:46;L.s=sh/mk;slot.style.width=Math.round(L.w*L.s)+'px';
+    const sr=slot.getBoundingClientRect();L.ex=sr.left;L.ey=sr.top+(sh-mk*L.s)/2;L.D=Math.max(180,L.y*0.9);tick()};
+  const tick=()=>{const y=scrollY;const p=Math.min(1,Math.max(0,y/L.D));const e=ease(p);
+    const sy=L.y-y;const x=L.x+(L.ex-L.x)*e,yy=sy+(L.ey-sy)*e,sc=1+(L.s-1)*e;
+    fly.style.transform='translate3d('+x.toFixed(1)+'px,'+yy.toFixed(1)+'px,0) scale('+sc.toFixed(4)+')';fly.style.setProperty('--p',p.toFixed(3));
+    hdr.classList.toggle('solid',p>.5)};
+  addEventListener('scroll',()=>requestAnimationFrame(tick),{passive:true});
+  addEventListener('resize',measure);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(measure);
+  measure();
+})();
+/* subtle parallax */
+const PX=$$('[data-par]');
+if(!RM&&PX.length){const pt=()=>{const h=innerHeight;PX.forEach(el=>{const r=el.getBoundingClientRect();if(r.bottom<0||r.top>h)return;const c=(r.top+r.height/2-h/2)/h;el.style.transform='translateY('+(c*(+el.dataset.par)).toFixed(1)+'px)'})};addEventListener('scroll',()=>requestAnimationFrame(pt),{passive:true});pt()}
 
 /* hero video */
 const hv=$('#heroVid');
@@ -874,9 +991,8 @@ const REV=[
 ];
 const star='<svg><use href="#star"/></svg>'.repeat(5);
 const card=r=>`<article class="rc ch"><span class="stars">${star}</span><p>${r[2]}</p><div class="who"><span class="av" style="background:${r[3]}">${r[0][0]}</span><span>${r[0]}<small>${r[1]}, Google</small></span><svg class="g"><use href="#G"/></svg></div></article>`;
-const a=REV.slice(0,5),b=REV.slice(5).concat(REV.slice(0,1));
-const row=(arr,cls)=>`<div class="mrow ${cls}">${arr.map(card).join('')}${arr.map(card).join('')}</div>`;
-$('#marq').innerHTML=row(a,'')+row(b,'rev');
+const rest=[REV[0],REV[2],REV[5],REV[6],REV[7],REV[8]];
+$('#marq').innerHTML=row(rest,'');
 
 /* gallery strip */
 const G=[["crane-tree-removal-brevard","Crane removal in a Brevard back yard"],["climber-rigging-melbourne","Climber rigging a limb in Melbourne"],["ranger-dump-trailer-brevard","Ranger Tree Care dump trailer loaded with brush"],["grapple-saw-over-oak-melbourne","Grapple saw working over an oak in Melbourne"],["storm-limb-cutting-melbourne","Crew cutting storm-damaged limbs"],["land-clearing-logs-brevard","Loader moving logs on a land clearing job"],["climber-high-in-live-oak-pensacola","Climber high in a live oak"],["chainsaw-crew-melbourne","Ranger crew member with a chainsaw"],["palm-removal-climber-satellite-beach","Climber removing a palm in Satellite Beach"],["crane-and-loader-storm-job-brevard","Crane and loader on a storm job"],["ranger-crew-saws-brevard","Ranger crew with their saws"]];
@@ -884,7 +1000,9 @@ const st=$('#strip');const imgs=G.map(g=>`<img class="ch" src="img/${g[0]}-800.w
 
 /* reveals */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.08});
-$$('.rv,.wipe').forEach((el,i)=>{el.style.transitionDelay=((i%4)*.08)+'s';io.observe(el)});
+$$('.rv').forEach((el,i)=>{el.style.transitionDelay=((i%4)*.08)+'s';io.observe(el)});
+const wo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){[...e.target.querySelectorAll('.wipe')].forEach((w,i)=>{w.style.transitionDelay=(i*.09)+'s';w.classList.add('vis')});wo.unobserve(e.target)}}),{threshold:.05});
+$$('.mosaic').forEach(m=>wo.observe(m));
 
 /* counters */
 const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const el=e.target,n=+el.dataset.count;if(RM)return;const t0=performance.now(),d=1400;const f=t=>{const p=Math.min(1,(t-t0)/d);el.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};el.textContent='0';requestAnimationFrame(f)}),{threshold:.6});
@@ -908,7 +1026,7 @@ const tick=()=>{
   cl.style.transform=`translate(-36%,${y}px)`;done.style.height=Math.max(0,(y-rope.offsetTop)+ch*.05)+'px';
   const pos=0.04+p*0.72;let idx=0;CPF.forEach((f,i)=>{if(pos>=f-0.01)idx=i});
   cps.forEach((c,i)=>c.classList.toggle('on',pos>=CPF[i]-0.01));
-  if(idx!==last){last=idx;steps.forEach((s,i)=>s.classList.toggle('on',i===idx));$('#phase').textContent='0'+(idx+1);$('#status').textContent=idx===3?'Mission complete':NAMES[idx]}
+  if(idx!==last){last=idx;$$('.mbg img').forEach((m,i)=>m.classList.toggle('on',i===idx));steps.forEach((s,i)=>s.classList.toggle('on',i===idx));$('#phase').textContent='0'+(idx+1);$('#status').textContent=idx===3?'Mission complete':NAMES[idx]}
 };
 if(!RM){build();addEventListener('resize',()=>{build();tick()});addEventListener('scroll',()=>requestAnimationFrame(tick),{passive:true});tick()}
 else steps.forEach(s=>s.classList.add('on'));
