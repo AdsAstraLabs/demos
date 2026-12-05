@@ -1269,6 +1269,16 @@ h3{font-weight:800;letter-spacing:-.015em}
 .svc:hover h3::after,.svc:focus-visible h3::after,.svc.lit h3::after{transform:scaleX(1)}
 @media (max-width:700px){.r3c .tx{font-size:1rem!important}}
 @media (prefers-reduced-motion:reduce){.brush path{stroke-dashoffset:0;transition:none}.hl{background-size:100% 100%,100% 2px;transition:none}.svc h3::after{transform:scaleX(1);transition:none}}
+
+/* mission steps: opened text types out, larger and brighter (Luke 12-05) */
+#steps .step p{position:relative;font-size:clamp(1.05rem,2.5vh,1.22rem)!important;line-height:1.55;color:#fff;font-weight:500;letter-spacing:.005em}
+#steps .step.on p{max-height:14em}
+#steps .step.on{padding-top:clamp(.6rem,1.8vh,1.15rem);padding-bottom:clamp(.6rem,1.8vh,1.15rem)}
+#steps .step p .tw-ghost{opacity:0}
+#steps .step p .tw-typed{position:absolute;inset:0}
+#steps .step p .tw-typed.typing::after{content:"";display:inline-block;width:.45em;height:1.05em;margin-left:3px;vertical-align:-.17em;background:var(--lime);animation:twblink .75s steps(1) infinite}
+@keyframes twblink{50%{opacity:0}}
+@media (max-width:760px){#steps .step p{font-size:1.04rem!important}}
 </style>
 </head>
 <body>
@@ -1844,6 +1854,12 @@ const NAMES=['Recon','Brief','Execute','Police the area'];const CPF=[0.1,0.32,0.
 let cps=[];
 const build=()=>{cps.forEach(c=>c.remove());cps=[];const rh=rope.offsetHeight;
   CPF.forEach((f,i)=>{const c=document.createElement('div');c.className='cp';c.style.top=(rope.offsetTop+rh*f)+'px';c.innerHTML=`<span class="mono">${String(i+1).padStart(2,'0')} ${NAMES[i]}</span>`;rope.parentNode.appendChild(c);cps.push(c)})};
+
+/* typewriter for the opened mission step */
+const typeStep=st=>{const p=st&&st.querySelector('p');if(!p)return;
+  if(!p.dataset.full){p.dataset.full=p.textContent.trim();p.textContent='';const g=document.createElement('span');g.className='tw-ghost';g.textContent=p.dataset.full;const t=document.createElement('span');t.className='tw-typed';t.setAttribute('aria-hidden','true');p.append(g,t)}
+  const t=p.querySelector('.tw-typed'),full=p.dataset.full;clearInterval(p._iv);let i=0;t.textContent='';t.classList.add('typing');
+  p._iv=setInterval(()=>{i+=1;t.textContent=full.slice(0,i);if(i>=full.length){clearInterval(p._iv);setTimeout(()=>t.classList.remove('typing'),900)}},13)};
 let last=-1;
 const tick=()=>{
   if(RM)return;
@@ -1852,7 +1868,7 @@ const tick=()=>{
   cl.style.transform=`translate(-36%,${y}px)`;done.style.height=Math.max(0,(y-rope.offsetTop)+ch*.05)+'px';
   const pos=0.04+p*0.72;let idx=0;CPF.forEach((f,i)=>{if(pos>=f-0.01)idx=i});
   cps.forEach((c,i)=>c.classList.toggle('on',pos>=CPF[i]-0.01));
-  if(idx!==last){last=idx;$$('.mbg img').forEach((m,i)=>m.classList.toggle('on',i===idx));steps.forEach((s,i)=>s.classList.toggle('on',i===idx));$('#phase').textContent='0'+(idx+1);$('#status').textContent=idx===3?'Mission complete':NAMES[idx]}
+  if(idx!==last){last=idx;$$('.mbg img').forEach((m,i)=>m.classList.toggle('on',i===idx));steps.forEach((s,i)=>s.classList.toggle('on',i===idx));typeStep(steps[idx]);$('#phase').textContent='0'+(idx+1);$('#status').textContent=idx===3?'Mission complete':NAMES[idx]}
 };
 if(!RM){build();addEventListener('resize',()=>{build();tick()});addEventListener('scroll',()=>requestAnimationFrame(tick),{passive:true});tick()}
 else steps.forEach(s=>s.classList.add('on'));
