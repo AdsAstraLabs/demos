@@ -1353,6 +1353,27 @@ button.btn{background:transparent;-webkit-appearance:none;appearance:none}
 .est-photo{filter:drop-shadow(0 2px 2px rgba(28,36,20,.3)) drop-shadow(0 16px 26px rgba(28,36,20,.28))}
 /* work strip */
 .strip .row{filter:drop-shadow(0 2px 2px rgba(0,0,0,.35)) drop-shadow(0 14px 22px rgba(0,0,0,.3));padding:6px 0 18px}
+
+/* ==== reviews: shorter preview, larger text (Luke 12-05) ==== */
+.r3c .tx{font-size:1.2rem!important;line-height:1.55!important;-webkit-line-clamp:4!important}
+@media (max-width:700px){.r3c .tx{font-size:1.08rem!important}}
+/* ==== map alive (Luke 12-05): richer tiles, flowing zone outlines, pulsing markers ==== */
+#map .leaflet-tile-pane{filter:grayscale(.45) sepia(.25) hue-rotate(35deg) saturate(1.35) brightness(.8) contrast(1.12)!important}
+#map path.zone{animation:zoneFlow 14s linear infinite;filter:drop-shadow(0 0 6px rgba(201,217,143,.45))}
+@keyframes zoneFlow{to{stroke-dashoffset:-280}}
+.pin{position:relative}
+.pin::after{content:"";position:absolute;inset:-6px;border:2px solid rgba(201,217,143,.7);opacity:0;animation:pinPulse 3.2s cubic-bezier(.2,.7,.2,1) infinite;animation-delay:inherit}
+@keyframes pinPulse{0%{opacity:.8;transform:scale(.6)}70%{opacity:0;transform:scale(1.7)}100%{opacity:0}}
+.pin:hover,.pin.hl{transform:rotate(45deg) scale(1.35)!important;background:#e7f5b4!important}
+@media (prefers-reduced-motion:reduce){#map path.zone{animation:none}.pin::after{display:none}}
+/* ==== area panels: equal footing, link pinned to the bottom ==== */
+.ar-panel{display:flex!important;flex-direction:column}
+.ar-panel .ap-fit{margin-top:auto;align-self:flex-start}
+@media (max-width:1100px){.ar-tabs~.ar-grid .ar-panel:not(.on){display:none!important}}
+/* ==== footer: credentials on one line ==== */
+.ft-brand .tags{flex-wrap:nowrap;white-space:nowrap}
+.ft-brand .tags li{font-size:.74rem;letter-spacing:0}
+.ft-brand .tags li+li::before{margin:0 .45rem .18em}
 </style>
 </head>
 <body>
@@ -1811,7 +1832,7 @@ button.btn{background:transparent;-webkit-appearance:none;appearance:none}
         <h4>Areas served</h4>
         <p class="grp2"><i class="sw lime"></i>Brevard County</p>
         <ul class="sq two"><li>Melbourne</li><li>Palm Bay</li><li>Satellite Beach</li><li>Viera</li><li>Cocoa</li></ul>
-        <p class="grp2"><i class="sw sand"></i>Greater Orlando</p>
+        <p class="grp2"><i class="sw lime"></i>Greater Orlando</p>
         <ul class="sq two"><li>Orlando</li><li>Winter Park</li><li>Maitland</li><li>Oviedo</li><li>Sanford</li><li>Lake Nona</li><li>Dr. Phillips</li><li>Windermere</li><li>Kissimmee</li><li>Celebration</li></ul>
       </div>
       <div class="ft-col">
@@ -1988,7 +2009,7 @@ const initMap=()=>{if(!document.getElementById('lfcss')){const l=document.create
   const m=L.map('map',{scrollWheelZoom:false,zoomControl:true,attributionControl:true,zoomSnap:.25}).setView([28.35,-81.0],9);
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:17,attribution:'&copy; OpenStreetMap'}).addTo(m);
   const COL=['#c9d98f','#c9d98f'];
-  const AREAS=TOWNS.map((g,gi)=>L.polygon(buf(g[1],0.075),{color:COL[gi],weight:1.5,dashArray:'6 6',fillColor:COL[gi],fillOpacity:0.12,interactive:false}).addTo(m));
+  const AREAS=TOWNS.map((g,gi)=>L.polygon(buf(g[1],0.075),{color:COL[gi],weight:2,dashArray:'7 7',fillColor:COL[gi],fillOpacity:0.2,interactive:false,className:'zone'}).addTo(m));
   const mk={};const all=[];let n=0;
   TOWNS.forEach((g,gi)=>g[1].forEach(t=>{const hq=false;const ic=L.divIcon({className:'',html:'<div class="pin g'+gi+(hq?' hq':'')+'" style="animation-delay:'+(0.25+n++*0.07).toFixed(2)+'s"></div>',iconSize:hq?[20,20]:[14,14],iconAnchor:hq?[10,10]:[7,7]});
     const x=L.marker([t[1],t[2]],{icon:ic,keyboard:false}).addTo(m).bindTooltip(t[0]+(hq?' (home base)':''),{className:'tt',direction:hq?'left':'top',offset:hq?[-12,0]:[0,-10],permanent:false});mk[t[0]]=x;all.push([t[1],t[2]])}));
