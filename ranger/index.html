@@ -1333,6 +1333,26 @@ button.btn{background:transparent;-webkit-appearance:none;appearance:none}
 .ar-panel.p0,.ar-panel.p1{border-top:2px solid #c9d98f}
 .sw.a0,.sw.a1{background:#c9d98f}
 .pin.g0,.pin.g1{background:#c9d98f}
+
+/* ==== photo depth 12-05: images get the same bevel / rim light / layered shadow as the CTA buttons ==== */
+:root{--rim:inset 0 1px 0 rgba(255,255,255,.34),inset 0 0 0 1px rgba(255,255,255,.09),inset 0 -40px 60px -30px rgba(0,0,0,.35)}
+/* service cards: top light band layered onto the existing caption gradient, rim, lift */
+.svc::before{background:linear-gradient(180deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,0) 16%),linear-gradient(0deg,rgba(8,10,6,.95) 0%,rgba(8,10,6,.6) 46%,rgba(8,10,6,.05) 75%),radial-gradient(120% 90% at 50% 30%,rgba(0,0,0,0) 55%,rgba(0,0,0,.35) 100%)!important;box-shadow:var(--rim)}
+.svc{filter:drop-shadow(0 2px 2px rgba(0,0,0,.35)) drop-shadow(0 14px 22px rgba(0,0,0,.3));transition:filter .35s,transform .5s cubic-bezier(.2,.7,.2,1)}
+.svc:hover{--ty:-4px;filter:drop-shadow(0 3px 3px rgba(0,0,0,.35)) drop-shadow(0 22px 32px rgba(0,0,0,.38))}
+/* crane mosaic */
+.mosaic figure::after{background:linear-gradient(180deg,rgba(255,255,255,.14) 0%,rgba(255,255,255,0) 18%),radial-gradient(120% 100% at 50% 40%,rgba(0,0,0,0) 60%,rgba(0,0,0,.3) 100%);box-shadow:var(--rim);z-index:1}
+.mosaic figure{transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.mosaic figure:hover{transform:translateY(-3px)}
+/* team / commercial photo frames */
+.t-ph{position:relative}
+.t-ph::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(255,255,255,.14) 0%,rgba(255,255,255,0) 18%,rgba(0,0,0,0) 72%,rgba(0,0,0,.22) 100%);box-shadow:var(--rim)}
+.t-main,.com-ph,.ph-stack,.arb-ph{filter:drop-shadow(0 2px 2px rgba(0,0,0,.35)) drop-shadow(0 16px 26px rgba(0,0,0,.32)) drop-shadow(0 34px 50px rgba(0,0,0,.22))}
+/* estimate photo */
+.est-photo::after{background:linear-gradient(180deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,0) 18%,rgba(0,0,0,0) 55%,rgba(10,12,8,.75));box-shadow:var(--rim)}
+.est-photo{filter:drop-shadow(0 2px 2px rgba(28,36,20,.3)) drop-shadow(0 16px 26px rgba(28,36,20,.28))}
+/* work strip */
+.strip .row{filter:drop-shadow(0 2px 2px rgba(0,0,0,.35)) drop-shadow(0 14px 22px rgba(0,0,0,.3));padding:6px 0 18px}
 </style>
 </head>
 <body>
