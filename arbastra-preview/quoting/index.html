@@ -1,0 +1,1434 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quoting update | Arb Astra</title>
+<meta name="description" content="A product update to quoting in Arb Astra. The estimator says the job out loud and the quote fills itself in, on the tree company's own paper. In production with Bisson Services.">
+
+<link rel="canonical" href="https://arbastra.com/quoting">
+
+<!-- The same brand mark the app uses (green lambda on black), inlined so the tab is right on the
+     first paint rather than after a round trip. Kept byte-identical to +html.tsx: a launch page whose
+     tab icon does not match the product it is announcing looks like somebody else's page. -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a0f0a'/%3E%3Cpath d='M7,25L16,8L25,25' fill='none' stroke='%233fb950' stroke-width='5' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="/demos/arbastra-preview/apple-touch-icon.png">
+<meta name="theme-color" content="#0a0f0a">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Arb Astra">
+<meta property="og:title" content="Quoting update: now you can just say it out loud">
+<meta property="og:description" content="The quote fills itself in from the estimator's voice, on the tree company's own paper. In production with Bisson Services.">
+<meta property="og:url" content="https://arbastra.com/quoting">
+<meta property="og:image" content="https://arbastra.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Quoting update: now you can just say it out loud">
+<meta name="twitter:description" content="The quote fills itself in from the estimator's voice, on the tree company's own paper. In production with Bisson Services.">
+<meta name="twitter:image" content="https://arbastra.com/og-image.png">
+
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Inter:wght@400..700&display=swap">
+<style>
+:root{--ink:#060a07;--ink2:#0a110c;--panel:#0f1812;--panel2:#142019;--line:rgba(225,240,228,.09);--line2:rgba(225,240,228,.16);
+--text:#eef4ef;--soft:#c9d4cc;--muted:#97a79c;--green:#3fb950;--green-hi:#62dd73;--green-deep:#0c3a19;--on-green:#03200b;
+--display:"Archivo",ui-sans-serif,system-ui,"Segoe UI",Roboto,Arial,sans-serif;--body:"Inter",ui-sans-serif,system-ui,"Segoe UI",Roboto,Arial,sans-serif;
+--accent:var(--green);--raised:var(--panel);--rule:var(--line2);--ground:var(--ink);--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");--r:14px;--cut:12px;--max:1200px;--ease:cubic-bezier(.2,.75,.15,1)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--text);font-family:var(--body);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img,video,svg{max-width:100%}
+a{color:var(--green-hi)}
+::selection{background:var(--green);color:var(--on-green)}
+:focus-visible{outline:2px solid var(--green-hi);outline-offset:3px;border-radius:4px}
+.ic{width:18px;height:18px;flex:0 0 18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--green);color:var(--on-green);padding:10px 14px;border-radius:8px;font-weight:700}
+.skip:focus{top:12px}
+
+/* Mark + wordmark */
+.mk{width:28px;height:25px;color:var(--green);flex:0 0 auto;overflow:visible}
+.mk .mk-star{fill:var(--text);transform-origin:32px 7px;animation:twinkle 4.5s ease-in-out infinite}
+.mk.sm{width:18px;height:16px}
+@keyframes twinkle{0%,78%,100%{opacity:.9;transform:scale(1)}86%{opacity:1;transform:scale(1.45) rotate(20deg)}}
+.wm{font-family:var(--display);font-stretch:125%;font-weight:900;letter-spacing:.06em;white-space:nowrap;color:var(--text)}
+
+/* Buttons: cut corners taken from the Λ, dimensional fill, a light sweep that keeps them alive */
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:26px}
+.ctas-note{flex-basis:100%;margin:2px 0 0;font-size:14.5px;color:var(--muted)}
+.btn{white-space:nowrap;position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:13px 22px;font-family:var(--display);font-stretch:112%;font-weight:800;font-size:15.5px;letter-spacing:.01em;text-decoration:none;color:var(--on-green);
+background:linear-gradient(180deg,#6fe57f 0%,#3fb950 48%,#2f9d40 100%);clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut));
+filter:drop-shadow(0 10px 22px rgba(63,185,80,.28)) drop-shadow(0 2px 3px rgba(0,0,0,.5));transition:transform .25s var(--ease),filter .25s var(--ease);overflow:hidden;isolation:isolate}
+.btn::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.35),rgba(255,255,255,0) 45%);z-index:-1;pointer-events:none}
+.btn::after{content:"";position:absolute;top:0;bottom:0;left:0;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:translateX(-160%) skewX(-18deg);animation:sweep 5.5s ease-in-out infinite 1.2s;pointer-events:none}
+.btn .ic{transition:transform .25s var(--ease)}
+.btn:hover{transform:translateY(-2px);filter:drop-shadow(0 16px 30px rgba(63,185,80,.42)) drop-shadow(0 2px 3px rgba(0,0,0,.5))}
+.btn:hover .ic{transform:translateX(4px)}
+.btn:active{transform:translateY(0)}
+.btn.ghost{color:var(--text);background:linear-gradient(180deg,rgba(255,255,255,.11),rgba(255,255,255,.04));filter:drop-shadow(0 8px 18px rgba(0,0,0,.35))}
+.btn.ghost::before{background:linear-gradient(180deg,rgba(255,255,255,.12),transparent 50%);box-shadow:inset 0 0 0 1px rgba(225,240,228,.18)}
+.btn.ghost::after{display:none}
+.btn.ghost:hover{background:linear-gradient(180deg,rgba(255,255,255,.17),rgba(255,255,255,.07))}
+.btn.ghost .ic{color:var(--green-hi)}
+.btn.sm{min-height:40px;padding:9px 16px;font-size:14px;--cut:9px}
+@keyframes sweep{0%,70%{transform:translateX(-160%) skewX(-18deg)}100%{transform:translateX(330%) skewX(-18deg)}}
+
+/* Header */
+.hd{position:fixed;top:0;left:0;right:0;z-index:60;transition:background .35s var(--ease),box-shadow .35s var(--ease),backdrop-filter .35s}
+.hd.solid,.hd.scrolled{background:rgba(6,10,7,.82);-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);box-shadow:0 1px 0 var(--line),0 12px 30px rgba(0,0,0,.35)}
+.hd-in{max-width:var(--max);margin:0 auto;height:68px;padding:0 24px;display:flex;align-items:center;gap:24px}
+.hd-brand{display:flex;align-items:center;text-decoration:none;min-width:190px;height:44px}
+.hd-slot{display:inline-flex;align-items:center;gap:10px}
+.hd-slot .wm{font-size:17px}
+.hd-nav{display:flex;align-items:center;gap:4px;margin-left:8px}
+.hd-nav>a,.dd>summary{color:var(--soft);text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:8px;cursor:pointer;list-style:none;position:relative}
+.dd>summary::-webkit-details-marker,.mm>summary::-webkit-details-marker{display:none}
+.dd>summary::after{content:"";display:inline-block;width:6px;height:6px;margin-left:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-3px) rotate(45deg);opacity:.7}
+.hd-nav>a:hover,.dd>summary:hover,.hd-nav>a[aria-current]{color:var(--text)}
+.hd-nav>a[aria-current]::after{content:"";position:absolute;left:12px;right:12px;bottom:4px;height:2px;background:var(--green)}
+.dd{position:relative}
+.dd-panel{position:absolute;top:calc(100% + 10px);left:-12px;width:560px;display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:10px;background:linear-gradient(180deg,#132019,#0c140f);border-radius:14px;box-shadow:0 0 0 1px var(--line2),0 30px 60px rgba(0,0,0,.6);animation:drop .22s var(--ease)}
+.dd-panel a{display:block;padding:12px 14px;border-radius:10px;text-decoration:none;color:var(--text)}
+.dd-panel a:hover{background:rgba(63,185,80,.09)}
+.dd-panel b{display:block;font-size:15px}.dd-panel small{display:block;color:var(--muted);font-size:13.5px}
+@keyframes drop{from{opacity:0;transform:translateY(-6px)}}
+.hd-act{margin-left:auto;display:flex;align-items:center;gap:14px}
+.hd-login{color:var(--soft);text-decoration:none;font-weight:600;font-size:15px;padding:10px 6px}
+.hd-login:hover{color:var(--text)}
+.mm{display:none;position:relative}
+.mm>summary{list-style:none;display:grid;place-items:center;width:44px;height:44px;border-radius:10px;cursor:pointer;color:var(--text);box-shadow:inset 0 0 0 1px var(--line2)}
+.mm>summary .ic{width:22px;height:22px}
+.mm-panel{position:absolute;right:0;top:calc(100% + 10px);width:min(86vw,320px);display:flex;flex-direction:column;padding:10px;background:linear-gradient(180deg,#132019,#0c140f);border-radius:14px;box-shadow:0 0 0 1px var(--line2),0 30px 60px rgba(0,0,0,.6);animation:drop .22s var(--ease)}
+.mm-panel a{color:var(--text);text-decoration:none;padding:12px 12px;border-radius:8px;font-weight:600;font-size:15.5px}
+.mm-panel a:hover{background:rgba(63,185,80,.09)}
+@media (max-width:1060px){.hd-nav{display:none}.mm{display:block}}
+@media (max-width:640px){.hd-in{height:60px;padding:0 16px;gap:10px}.hd-login{display:none}.hd-brand{min-width:0}.hd-slot .wm{font-size:15px}.hd .btn.sm{padding:8px 12px;font-size:13.5px}}
+@media (max-width:480px){.hd .btn.sm{display:none}}
+
+/* Sections, kickers, headings */
+main{display:block}
+.sec{position:relative;padding:104px 0;overflow:hidden;background:radial-gradient(120% 80% at 85% 0%,rgba(63,185,80,.07),transparent 55%),linear-gradient(180deg,var(--ink2),var(--ink))}
+.sec::before{content:"";position:absolute;inset:0;background-image:var(--grain);opacity:.035;pointer-events:none}
+.sec+.sec{box-shadow:inset 0 1px 0 var(--line)}
+.in{position:relative;max-width:var(--max);margin:0 auto;padding:0 24px}
+.kick{display:flex;align-items:center;gap:10px;margin:0 0 18px;font-family:var(--display);font-stretch:118%;font-weight:800;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--green-hi)}
+.kick::before{content:"";width:28px;height:2px;background:linear-gradient(90deg,var(--green),transparent)}
+.kick .mk{width:18px;height:16px}.kick:has(.mk)::before{display:none}
+.h2{font-family:var(--display);font-stretch:108%;font-weight:850;font-size:clamp(32px,4.4vw,56px);line-height:1.02;letter-spacing:-.02em;margin:0;max-width:16ch;text-wrap:balance}
+.h2 em{font-style:normal;color:var(--green-hi)}
+.lede{font-size:19px;line-height:1.6;color:var(--soft);max-width:60ch;margin:20px 0 0}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:end}
+@media (max-width:900px){.split{grid-template-columns:1fr;gap:20px}.sec{padding:76px 0}}
+@media (max-width:640px){.in{padding:0 16px}.sec{padding:64px 0}.lede{font-size:17px}}
+
+/* Phone frame */
+.phone{position:relative;margin:0;width:300px;max-width:100%;aspect-ratio:390/844;border-radius:46px;padding:11px;background:linear-gradient(145deg,#2b3a30,#0b110d 40%,#1c2a21);
+box-shadow:0 0 0 1px rgba(255,255,255,.08),inset 0 0 0 2px rgba(0,0,0,.6),0 50px 80px -20px rgba(0,0,0,.75),0 20px 40px rgba(0,0,0,.4),0 0 80px rgba(63,185,80,.10)}
+.phone img{display:block;width:100%;height:100%;object-fit:cover;border-radius:36px;background:#0a0f0a}
+.phone::after{content:"";position:absolute;inset:11px;border-radius:36px;background:linear-gradient(125deg,rgba(255,255,255,.10),transparent 32%);pointer-events:none}
+.phone-notch{position:absolute;top:20px;left:50%;width:92px;height:24px;margin-left:-46px;border-radius:14px;background:#000;z-index:2}
+
+/* Reveal */
+html.js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+html.js .rv.in{opacity:1;transform:none}
+html.js .rv.d1{transition-delay:.08s}html.js .rv.d2{transition-delay:.16s}html.js .rv.d3{transition-delay:.24s}html.js .rv.d4{transition-delay:.32s}
+
+/* Footer */
+.ft{position:relative;background:#040705;color:var(--muted)}
+.ft-band{position:relative;overflow:hidden;padding:96px 0 120px;background:radial-gradient(70% 120% at 50% 0%,rgba(63,185,80,.16),transparent 60%),linear-gradient(180deg,#0b1a10,#050906)}
+.ft-band::before{content:"";position:absolute;inset:0;background-image:var(--grain);opacity:.04;pointer-events:none}
+.ft-band-in{position:relative;max-width:var(--max);margin:0 auto;padding:0 24px;text-align:center}
+.ft-band .kick{justify-content:center}
+.ft-band .ctas{justify-content:center}
+.ft-big{font-family:var(--display);font-stretch:112%;font-weight:900;font-size:clamp(38px,6vw,84px);line-height:.98;letter-spacing:-.025em;color:var(--text);margin:0}
+.ft-big em{font-style:normal;color:var(--green-hi)}
+.ridge{position:absolute;left:0;right:0;bottom:0;width:100%;height:80px}
+.ridge path{fill:none;stroke:var(--green);stroke-width:1.5;stroke-dasharray:2600;stroke-dashoffset:2600;opacity:.55;animation:ridge 6s var(--ease) forwards .3s}
+@keyframes ridge{to{stroke-dashoffset:0}}
+.ft-in{max-width:var(--max);margin:0 auto;padding:64px 24px 30px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+.ft-mark{display:inline-flex;align-items:center;gap:12px;text-decoration:none}.ft-mark .wm{font-size:22px}.ft-mark .mk{width:34px;height:30px}
+.ft-brand p{font-size:15px;line-height:1.6;max-width:40ch;margin:18px 0 0}
+.ft-col{display:flex;flex-direction:column;gap:6px}
+.ft-col p{margin:0 0 8px;font-family:var(--display);font-stretch:118%;font-weight:800;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--text)}
+.u{color:var(--soft);text-decoration:none;background:linear-gradient(var(--green),var(--green)) 0 100%/0 2px no-repeat;transition:background-size .35s var(--ease),color .2s;padding:3px 0;align-self:flex-start;font-size:15px}
+.u:hover,.u:focus-visible{background-size:100% 2px;color:var(--text)}
+.ft-brand .u{color:var(--green-hi);background-size:100% 1px;background-image:linear-gradient(rgba(98,221,115,.45),rgba(98,221,115,.45))}
+.ft-brand .u:hover{background-image:linear-gradient(var(--green),var(--green));background-size:100% 2px}
+.ft-legal{max-width:var(--max);margin:0 auto;padding:22px 24px 40px;border-top:1px solid var(--line);font-size:13.5px}
+@media (max-width:900px){.ft-in{grid-template-columns:1fr 1fr}.ft-brand{grid-column:1/-1}}
+@media (max-width:640px){.ft-band{padding:72px 0 96px}.ft-in{padding:48px 16px 24px;gap:28px}.ft-legal{padding:20px 16px 96px}}
+
+/* Phone sticky bar */
+.sticky-cta{display:none}
+@media (max-width:760px){.sticky-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:55;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(5,9,6,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 -1px 0 var(--line);transition:transform .3s var(--ease)}
+.sticky-cta.off{transform:translateY(110%)}.sticky-cta .btn{flex:1;min-height:48px;font-size:15px}.sticky-cta .btn.ghost{flex:0 0 auto}}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}html.js .rv{opacity:1;transform:none}.ridge path{stroke-dashoffset:0}}
+</style>
+<style>
+  /* ── Tokens ───────────────────────────────────────────────────────────
+     Neutrals carry a green bias so they read as chosen, not inherited.
+     Dark is the default ground: this is a product used at dusk in a yard. */
+  :root {
+    --bark:  #0C1210;
+    --moss:  #17211B;
+    --edge:  #253027;
+    --blade: #E7EDE8;
+    --ash:   #86958A;
+    --sap:   #3FB950;
+    --sap-dim: #2E8B3D;
+    --rust:  #EE6C1F;
+    /* Semantic, not the accent. These figures are money leaving, and green would say the opposite. */
+    --loss:  #E5534B;
+    --loss-dim: #C0392E;
+
+    --ground: var(--bark);
+    --raised: var(--moss);
+    --rule:   var(--edge);
+    --text:   var(--blade);
+    --muted:  var(--ash);
+    --accent: var(--sap);
+
+    --display: "Archivo", ui-sans-serif, system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+    --body: "Inter", ui-sans-serif, system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+    /* The label face. It used to be a monospace, which turned every caption, figure and eyebrow on
+       the page into little grey blocks. Tree service owners are reading this on a phone in a truck. */
+  --mono: "Inter", ui-sans-serif, system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+  }
+
+  /* Dark is the default, unconditionally. This page used to follow prefers-color-scheme and render
+     light on a light-mode phone, which is most of them in daylight - so the trial link opened light
+     and off-brand (every other Arb Astra surface is dark). The light palette is kept below but only
+     applies when data-theme="light" is set explicitly; nothing on this page sets it. */
+  :root[data-theme="light"] {
+    --ground: #EFF2EE;
+    --raised: #FFFFFF;
+    --rule:   #D3DAD3;
+    --text:   #0C1210;
+    --muted:  #5C6A60;
+    --accent: var(--sap-dim);
+    --loss:   var(--loss-dim);
+  }
+  :root[data-theme="dark"] {
+    --ground: var(--bark);
+    --raised: var(--moss);
+    --rule:   var(--edge);
+    --text:   var(--blade);
+    --muted:  var(--ash);
+    --accent: var(--sap);
+    --loss:   #E5534B;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--text);
+    font-family: var(--body);
+    font-size: 18px;
+    line-height: 1.62;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 28px 96px; }
+
+  /* ── Masthead ─────────────────────────────────────────────────────── */
+  .q-mast {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 34px 0 18px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .mark {
+    font-family: var(--display);
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    font-size: 15px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--text);
+  }
+  .mark span { color: var(--accent); }
+  .stamp {
+    font-family: var(--mono);
+    font-size: 14px;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .stamp b { color: var(--accent); font-weight: 600; }
+
+  /* ── Hero: the thesis. A spoken sentence, and the quote pulled out of it. */
+  .hero { padding: 72px 0 8px; }
+
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: 14px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 22px;
+  }
+
+  h1 {
+    font-family: var(--display);
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    line-height: 0.98;
+    font-size: clamp(44px, 7.2vw, 82px);
+    margin: 0 0 26px;
+    text-wrap: balance;
+  }
+  h1 em { font-style: normal; color: var(--accent); }
+
+  .standfirst {
+    font-size: 20px;
+    line-height: 1.55;
+    color: var(--muted);
+    max-width: 60ch;
+    margin: 0;
+  }
+
+  /* The transformation. Spoken words on the left; what the machine took from
+     them on the right. This is the most characteristic thing in the product. */
+  .transform {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    margin: 56px 0 0;
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    overflow: hidden;
+    background: var(--raised);
+  }
+  @media (max-width: 780px) { .transform { grid-template-columns: 1fr; } }
+
+  .said { padding: 30px 32px; border-right: 1px solid var(--rule); }
+  @media (max-width: 780px) {
+    .said { border-right: none; border-bottom: 1px solid var(--rule); }
+  }
+  .said .cap, .got .cap {
+    font-family: var(--mono);
+    font-size: 13px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: block;
+    margin-bottom: 16px;
+  }
+  .said p { font-size: 21px; line-height: 1.5; margin: 0; font-style: italic; }
+  .said u {
+    text-decoration: none;
+    border-bottom: 2px solid color-mix(in srgb, var(--accent) 55%, transparent);
+    padding-bottom: 1px;
+  }
+
+  .got { padding: 30px 32px; background: color-mix(in srgb, var(--accent) 5%, var(--raised)); }
+  .fields {
+    font-family: var(--mono);
+    font-size: 15px;
+    font-variant-numeric: tabular-nums;
+    display: grid;
+    gap: 9px;
+    margin: 0;
+  }
+  .fields div {
+    display: grid;
+    grid-template-columns: 74px 1fr;
+    gap: 12px;
+    align-items: baseline;
+  }
+  .fields dt {
+    color: var(--muted);
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .fields dd { margin: 0; color: var(--text); }
+  .fields dd b { color: var(--accent); font-weight: 600; }
+
+  /* ── Section rhythm ───────────────────────────────────────────────── */
+  section { padding-top: 78px; }
+
+  h2 {
+    font-family: var(--display);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    font-size: clamp(26px, 3.4vw, 34px);
+    line-height: 1.12;
+    margin: 0 0 14px;
+    text-wrap: balance;
+  }
+  .lede { color: var(--muted); max-width: 62ch; margin: 0 0 34px; }
+
+  /* ── The pipeline. Numbered because it genuinely is a sequence: the order
+     is the product. ─────────────────────────────────────────────────── */
+  ol.flow {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 1px;
+    background: var(--rule);
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    overflow: hidden;
+  }
+  ol.flow > li {
+    background: var(--raised);
+    padding: 26px 30px;
+    display: grid;
+    grid-template-columns: 46px 1fr;
+    gap: 22px;
+    align-items: start;
+  }
+  @media (max-width: 640px) {
+    ol.flow > li { grid-template-columns: 1fr; gap: 10px; }
+  }
+  .n {
+    font-family: var(--mono);
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--accent);
+    padding-top: 6px;
+    letter-spacing: 0.04em;
+  }
+  ol.flow h3 {
+    font-family: var(--display);
+    font-weight: 700;
+    letter-spacing: -0.012em;
+    font-size: 19px;
+    margin: 0 0 7px;
+  }
+  ol.flow p { margin: 0; color: var(--muted); max-width: 64ch; }
+  ol.flow p strong {
+    color: var(--text);
+    font-weight: 400;
+    box-shadow: inset 0 -0.55em 0 color-mix(in srgb, var(--accent) 16%, transparent);
+  }
+
+  /* ── Evidence band. Three numbers, and where each one came from. ──── */
+  .fx {
+    font-family: var(--mono);
+    font-size: 0.92em;
+    font-weight: 600;
+    color: var(--text);
+    background: color-mix(in srgb, var(--accent) 12%, transparent);
+    padding: 2px 6px;
+    border-radius: 2px;
+  }
+  .evidence {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1px;
+    background: var(--rule);
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    overflow: hidden;
+  }
+  .evidence > div { background: var(--raised); padding: 26px 26px 28px; }
+  .evidence .big {
+    font-family: var(--display);
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    font-size: 46px;
+    line-height: 1;
+    color: var(--accent);
+    margin: 0 0 12px;
+    font-variant-numeric: tabular-nums;
+  }
+  .evidence p:not(.big) { margin: 0; color: var(--muted); font-size: 15px; }
+  .evidence strong { color: var(--text); font-weight: 400; }
+
+  .cite {
+    margin: 16px 0 0;
+    font-family: var(--mono);
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--muted);
+    max-width: 78ch;
+  }
+  .cite a { color: var(--muted); text-decoration-color: var(--rule); }
+  .cite a:hover { color: var(--accent); }
+
+  /* ── ROI calculator. Their numbers, TCIA's formula. ────────────────── */
+  .calc {
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    background: var(--raised);
+    overflow: hidden;
+  }
+  .inputs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px 26px;
+    padding: 28px 30px;
+  }
+  .inputs label { display: grid; gap: 7px; }
+  .inputs label.wide { grid-column: 1 / -1; }
+  .inputs span {
+    font-family: var(--mono);
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .inputs input[type="number"] {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 22px;
+    font-variant-numeric: tabular-nums;
+    color: var(--text);
+    background: var(--ground);
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    padding: 9px 12px;
+    width: 100%;
+  }
+  .inputs input[type="range"] { width: 100%; accent-color: var(--accent); }
+  .inputs output {
+    font-family: var(--mono);
+    font-size: 14px;
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+  }
+  .inputs input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  .outputs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1px;
+    background: var(--rule);
+    border-top: 1px solid var(--rule);
+  }
+  .outputs > div {
+    background: color-mix(in srgb, var(--accent) 6%, var(--raised));
+    padding: 22px 24px;
+    display: grid;
+    gap: 6px;
+  }
+  /* Grid columns: a narrow caption that says whose row this is, then the four figures. */
+  .outputs { grid-template-columns: 0.62fr repeat(4, 1fr); }
+  @media (max-width: 900px) {
+    .outputs { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+  }
+
+  /* These figures are money leaving the business. Green would say the opposite of what they mean. */
+  .outputs.cost > div { background: color-mix(in srgb, var(--loss) 7%, var(--raised)); }
+  .outputs.cost dd { color: var(--loss); }
+  /* The same year, the other way up. */
+  .outputs.gain > div { background: color-mix(in srgb, var(--accent) 8%, var(--raised)); }
+  .outputs.gain dd { color: var(--accent); }
+
+  /* The caption reads as a sentence across the join: "Being slow / costs you", "Arb Astra / gives it
+     back". It is the only cell without a number, so it is set as language, not as data. */
+  .outputs .rowcap { align-content: center; gap: 2px; }
+  .outputs .rowcap dt {
+    font-family: var(--display);
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--text);
+  }
+  .outputs .rowcap dd {
+    font-family: var(--body);
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: 1.3;
+  }
+  dl.outputs { margin: 0; }
+  .outputs.cost .rowcap dd { color: #ff7b72; }
+  .outputs.gain .rowcap dd { color: var(--accent); }
+
+  .outputs dd small {
+    display: block;
+    font-family: var(--body);
+    font-weight: 400;
+    font-size: 15px;
+    letter-spacing: 0;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+  .outputs dt {
+    font-family: var(--mono);
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .outputs dd {
+    margin: 0;
+    font-family: var(--display);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    font-size: clamp(26px, 3.6vw, 34px);
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* ── Detail grid ──────────────────────────────────────────────────── */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(258px, 1fr));
+    gap: 26px 34px;
+  }
+  .grid h3 {
+    font-family: var(--display);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: -0.005em;
+    margin: 0 0 6px;
+    padding-top: 14px;
+    border-top: 2px solid var(--accent);
+  }
+  .grid p { margin: 0; color: var(--muted); font-size: 15.5px; }
+
+  /* ── Bisson. The one place the orange is spent. ───────────────────── */
+  .client {
+    margin-top: 78px;
+    border: 1px solid var(--rule);
+    border-left: 3px solid var(--rust);
+    border-radius: 3px;
+    background: var(--raised);
+    padding: 38px 40px;
+  }
+  @media (max-width: 640px) { .client { padding: 28px 24px; } }
+
+  .client .cap {
+    font-family: var(--mono);
+    font-size: 13px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--rust);
+    display: block;
+    margin-bottom: 18px;
+  }
+  .client .name {
+    font-family: var(--display);
+    font-weight: 800;
+    letter-spacing: -0.028em;
+    font-size: clamp(30px, 4.4vw, 42px);
+    line-height: 1.05;
+    margin: 0 0 4px;
+  }
+  .client .who {
+    font-family: var(--mono);
+    font-size: 14px;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin: 0 0 22px;
+  }
+  .client blockquote { margin: 0; font-size: 19px; line-height: 1.55; max-width: 58ch; }
+  .client blockquote p { margin: 0 0 14px; }
+  .client blockquote p:last-child { margin-bottom: 0; }
+
+  /* ── Ledger of facts ──────────────────────────────────────────────── */
+  .ledger {
+    margin-top: 30px;
+    border-top: 1px solid var(--rule);
+    padding-top: 22px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 22px;
+  }
+  .ledger div { display: grid; gap: 4px; }
+  .ledger dt {
+    font-family: var(--mono);
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .ledger dd {
+    margin: 0;
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 20px;
+    letter-spacing: -0.01em;
+    font-variant-numeric: tabular-nums;
+  }
+  .ledger dd small {
+    display: block;
+    font-family: var(--body);
+    font-weight: 400;
+    font-size: 15px;
+    color: var(--muted);
+    letter-spacing: 0;
+    margin-top: 1px;
+  }
+
+  /* ── Honest note ──────────────────────────────────────────────────── */
+  .note {
+    margin-top: 74px;
+    padding: 24px 28px;
+    border: 1px dashed var(--rule);
+    border-radius: 3px;
+  }
+  .note h3 {
+    font-family: var(--mono);
+    font-size: 13px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 10px;
+    font-weight: 600;
+  }
+  .note p { margin: 0; color: var(--muted); font-size: 15.5px; max-width: 70ch; }
+  .note p + p { margin-top: 14px; }
+  /* The roadmap item is the one thing in this box that is a promise rather than a caveat. */
+  .note .next { color: var(--accent); font-weight: 700; }
+  .note .mini-cta, .client .mini-cta { margin-top: 24px; max-width: none; }
+
+  .q-foot {
+    margin-top: 74px;
+    padding-top: 22px;
+    border-top: 1px solid var(--rule);
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    font-family: var(--mono);
+    font-size: 13.5px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .q-foot a { color: var(--muted); text-decoration: none; }
+  .q-foot a:hover { color: var(--accent); }
+
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+  /* The underlines in the spoken sentence draw themselves: the machine reading
+     the words. One orchestrated moment, nothing else moves. */
+  @media (prefers-reduced-motion: no-preference) {
+    .said u {
+      background-image: linear-gradient(color-mix(in srgb, var(--accent) 55%, transparent), color-mix(in srgb, var(--accent) 55%, transparent));
+      background-repeat: no-repeat;
+      background-position: 0 100%;
+      background-size: 0% 2px;
+      border-bottom: none;
+      padding-bottom: 1px;
+      animation: ink 0.5s ease-out forwards;
+    }
+    .said u:nth-of-type(1) { animation-delay: 0.35s; }
+    .said u:nth-of-type(2) { animation-delay: 0.60s; }
+    .said u:nth-of-type(3) { animation-delay: 0.85s; }
+    .said u:nth-of-type(4) { animation-delay: 1.10s; }
+    .said u:nth-of-type(5) { animation-delay: 1.35s; }
+    .fields div { opacity: 0; animation: rise 0.45s ease-out forwards; }
+    .fields div:nth-child(1) { animation-delay: 0.50s; }
+    .fields div:nth-child(2) { animation-delay: 0.75s; }
+    .fields div:nth-child(3) { animation-delay: 1.00s; }
+    .fields div:nth-child(4) { animation-delay: 1.25s; }
+    .fields div:nth-child(5) { animation-delay: 1.50s; }
+    .fields div:nth-child(6) { animation-delay: 1.70s; }
+    @keyframes ink { to { background-size: 100% 2px; } }
+    @keyframes rise { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: none; } }
+  }
+  /* ── Screenshot showcase: real iPhone captures in device frames, each paired with a line of large
+     copy, alternating side to side down the page. Correct aspect (1170x1992) so nothing stretches. ── */
+  .showcase { margin-top: 30px; }
+  .show-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 54px;
+    align-items: center;
+    padding: 62px 0;
+    border-top: 1px solid var(--rule);
+  }
+  .show-row:first-child { border-top: none; padding-top: 26px; }
+  /* Every other row flips: text and phones trade sides so the eye zig-zags down instead of stacking. */
+  .show-row:nth-child(even) .show-media { order: -1; }
+  .show-text h3 {
+    font-family: var(--display);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.04;
+    font-size: clamp(29px, 4vw, 42px);
+    margin: 0 0 16px;
+    color: var(--text);
+  }
+  .show-text p { font-size: 18px; line-height: 1.6; color: var(--muted); margin: 0; max-width: 44ch; }
+
+  .show-media { display: flex; justify-content: center; align-items: flex-start; gap: 22px; }
+  .show-figure { margin: 0; text-align: center; flex: 0 1 auto; }
+  .show-media.pair .show-figure { flex: 1 1 0; min-width: 0; max-width: 236px; }
+  .show-media.single .show-figure { max-width: 300px; }
+  .dev {
+    position: relative;
+    border-radius: 44px;
+    padding: 7px;
+    background: linear-gradient(158deg, #26312b 0%, #10160f 40%, #05080a 100%);
+    border: 1px solid var(--rule);
+    box-shadow: 0 40px 80px -34px rgba(0,0,0,.9), 0 0 60px -26px color-mix(in srgb, var(--accent) 40%, transparent);
+  }
+  /* The screen. A thin dark top inset stands in for the iOS status bar, and the notch (the camera +
+     mic divot) sits in it, so the frame reads as an iPhone 12 without ever covering the app's own top
+     bar. A faint 9:41 and battery finish the illusion. */
+  .dev-scr {
+    position: relative;
+    border-radius: 38px;
+    overflow: hidden;
+    background: #060a08;
+    padding-top: 7.4%;
+  }
+  .dev-scr::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 37%;
+    aspect-ratio: 6.5 / 1;
+    background: #000;
+    border-radius: 0 0 13px 13px;
+    box-shadow: 0 1px 0 rgba(255,255,255,0.06);
+    z-index: 3;
+  }
+  .dev-scr .clock {
+    position: absolute;
+    top: 2.3%;
+    left: 9%;
+    z-index: 3;
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 10px;
+    letter-spacing: 0.02em;
+    color: #eef2ee;
+  }
+  .dev-scr .batt {
+    position: absolute;
+    top: 3.1%;
+    right: 9%;
+    z-index: 3;
+    width: 15px;
+    height: 8px;
+    border-radius: 2px;
+    border: 1px solid rgba(238,242,238,0.7);
+    background: linear-gradient(90deg, #eef2ee 70%, transparent 70%);
+    background-clip: content-box;
+    padding: 1px;
+  }
+  .dev-scr img { display: block; width: 100%; height: auto; }
+  .cap-sm {
+    display: block;
+    margin-top: 13px;
+    font-family: var(--mono);
+    font-size: 11.5px;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .cap-sm b { color: var(--accent); font-weight: 700; }
+  @media (max-width: 820px) {
+    .show-row { grid-template-columns: 1fr; gap: 30px; padding: 46px 0; }
+    .show-row:nth-child(even) .show-media { order: 0; }
+    .show-media.pair { gap: 12px; }
+    .show-media.pair .show-figure { max-width: none; }
+  }
+
+  /* ── Trial call-to-action: the sign-up button, with the brand mark floating and glowing beside it,
+     the same living emblem as the assistant on the Ads Astra agent tab. Repeated down the page. ── */
+  .cta-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    flex-wrap: wrap;
+    margin: 44px 0 6px;
+  }
+  .cta {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 3px;
+    text-decoration: none;
+    padding: 17px 34px;
+    border-radius: 15px;
+    background: var(--accent);
+    color: #04140a;
+    box-shadow: 0 14px 40px -12px color-mix(in srgb, var(--accent) 62%, transparent);
+    transition: transform 0.16s ease, box-shadow 0.16s ease;
+  }
+  .cta:hover { transform: translateY(-2px); box-shadow: 0 20px 50px -12px color-mix(in srgb, var(--accent) 70%, transparent); }
+  .cta-main { font-family: var(--display); font-weight: 800; font-size: 19px; letter-spacing: -0.01em; }
+  .cta-sub { font-family: var(--mono); font-weight: 600; font-size: 11.5px; letter-spacing: 0.05em; opacity: 0.82; }
+  /* Compact trial + demo row at the end of every section that has no big button (every section has a CTA). */
+  .mini-cta { display: flex; flex-wrap: wrap; gap: 10px; margin: 30px 0 0; }
+  .mini-cta a { font-family: var(--display); font-weight: 700; font-size: 15px; letter-spacing: 0; text-transform: none; text-decoration: none; padding: 10px 18px; border-radius: 10px; }
+  .mini-cta-main, .mini-cta a.mini-cta-main { background: var(--accent); color: #04140a; }
+  .mini-cta-alt, .mini-cta a.mini-cta-alt { border: 1px solid var(--rule); color: var(--text); }
+  .q-foot .mini-cta.foot { flex-basis: 100%; margin: 0 0 8px; }
+  .q-foot .mini-cta a.mini-cta-main { color: #04140a; }
+  .q-foot .mini-cta a.mini-cta-alt { color: var(--text); }
+  @media (max-width: 640px) {
+  }
+
+  .cta-orb {
+    position: relative;
+    width: 82px;
+    height: 82px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    perspective: 720px;
+    perspective-origin: 50% 42%;
+  }
+  .cta-orb .halo {
+    position: absolute;
+    top: 52%;
+    left: 50%;
+    width: 138px;
+    height: 138px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(63,185,80,0.32) 0%, rgba(63,185,80,0.12) 38%, transparent 68%);
+    animation: brandOrbHalo 4s ease-in-out infinite;
+    pointer-events: none;
+  }
+  .cta-orb .float { transform-style: preserve-3d; animation: brandOrbFloat 4s ease-in-out infinite; will-change: transform; }
+  .cta-orb img {
+    display: block;
+    width: 82px;
+    height: 82px;
+    object-fit: contain;
+    border-radius: 20px;
+    filter: drop-shadow(0 8px 12px rgba(0,0,0,0.5)) drop-shadow(0 0 14px rgba(63,185,80,0.55)) drop-shadow(0 0 30px rgba(63,185,80,0.3));
+    animation: brandOrbSpin 5.5s ease-in-out infinite;
+  }
+  @keyframes brandOrbFloat { 0%, 100% { transform: translateZ(52px) translateY(0); } 50% { transform: translateZ(52px) translateY(-9px); } }
+  @keyframes brandOrbSpin { 0%, 100% { transform: rotateY(-26deg) rotateX(10deg); } 50% { transform: rotateY(26deg) rotateX(-8deg); } }
+  @keyframes brandOrbHalo { 0%, 100% { opacity: 0.55; transform: translate(-50%, -50%) scale(0.9); } 50% { opacity: 1; transform: translate(-50%, -50%) scale(1.1); } }
+  @media (prefers-reduced-motion: reduce) {
+    .cta-orb .float, .cta-orb img, .cta-orb .halo { animation: none !important; }
+  }
+  /* December 2026 redesign: shared header/footer from lib/siteChrome, display headings stretched like the wordmark. */
+  .wrap { padding-top: 112px; }
+  h1, h2 { font-stretch: 106%; }
+  @media (max-width: 640px) { .wrap { padding-top: 92px; } }
+</style>
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></symbol>
+<symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></symbol>
+<symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+<symbol id="i-clip" viewBox="0 0 24 24"><rect x="5" y="4.5" width="14" height="16.5" rx="2.5"/><path d="M9 4.5V3h6v1.5M8.5 11l2 2 4-4M8.5 17h7"/></symbol>
+<symbol id="i-cash" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><circle cx="12" cy="12" r="2.8"/><path d="M6 9.5v5M18 9.5v5"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.8z"/></symbol>
+<symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15"/><path d="M5 19l8-8"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></symbol>
+<symbol id="i-import" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v2.5A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5V17"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5l5 5L19.5 7"/></symbol>
+<symbol id="i-signal" viewBox="0 0 24 24"><path d="M4 20h.01M8 20v-4M12 20v-8M16 20V8M20 20V4"/></symbol>
+<symbol id="i-sign" viewBox="0 0 24 24"><path d="M3 17c3-1 4-6 6-6s1 6 3 6 3-4 5-4 2 2 4 2"/><path d="M3 21h18"/></symbol>
+<symbol id="i-truck" viewBox="0 0 24 24"><path d="M2.5 6.5h11v10h-11zM13.5 10h4l3 3.5v3h-7"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></symbol>
+</defs></svg>
+<header class="hd solid" id="hd">
+<div class="hd-in">
+<a class="hd-brand" href="/demos/arbastra-preview/"><span class="sr">Arb Astra home</span><span class="hd-slot" id="hdslot" aria-hidden="true"><svg class="mk" viewBox="0 0 64 56" aria-hidden="true" focusable="false"><path d="M8 50 L32 8 L56 50" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path class="mk-star" d="M32 0.5l1.9 4.6 4.6 1.9-4.6 1.9L32 13.5l-1.9-4.6-4.6-1.9 4.6-1.9z"/></svg><span class="wm" aria-hidden="true">ΛRB&nbsp;ΛSTRΛ</span></span></a>
+<nav class="hd-nav" aria-label="Main">
+<details class="dd"><summary>Product</summary><div class="dd-panel"><a href="/demos/arbastra-preview/tree-service-crm"><b>Tree service CRM</b><small>Customers, properties and history</small></a><a href="/demos/arbastra-preview/tree-service-lead-management"><b>Lead management</b><small>Every enquiry, flagged by wait</small></a><a href="/demos/arbastra-preview/tree-service-estimating-software"><b>Estimating</b><small>Say the quote, sign it on site</small></a><a href="/demos/arbastra-preview/tree-service-scheduling-software"><b>Scheduling and crews</b><small>Calendar, crews, weather</small></a><a href="/demos/arbastra-preview/tree-service-time-tracking-software"><b>Time tracking and job costing</b><small>Clocks, payroll, margins</small></a><a href="/demos/arbastra-preview/tree-service-invoicing-software"><b>Invoicing</b><small>Reminders, NET terms, exports</small></a><a href="/demos/arbastra-preview/tree-inventory-software"><b>Tree inventory and PHC</b><small>Trees, risk, treatments</small></a></div></details>
+<a href="/demos/arbastra-preview/quoting" aria-current="page">Quoting</a>
+<a href="/demos/arbastra-preview/compare">Compare</a>
+<a href="/demos/arbastra-preview/pricing">Pricing</a>
+<a href="/demos/arbastra-preview/guides">Guides</a>
+</nav>
+<div class="hd-act">
+<a class="hd-login" href="#preview" data-pv="1">Log in</a>
+<a class="btn sm" href="#preview" data-pv="1" data-cta="header"><span>Start free month</span></a>
+<details class="mm"><summary aria-label="Menu"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg></summary><div class="mm-panel"><a href="/demos/arbastra-preview/tree-service-crm">Tree service CRM</a><a href="/demos/arbastra-preview/tree-service-lead-management">Lead management</a><a href="/demos/arbastra-preview/tree-service-estimating-software">Estimating</a><a href="/demos/arbastra-preview/tree-service-scheduling-software">Scheduling and crews</a><a href="/demos/arbastra-preview/tree-service-time-tracking-software">Time tracking and job costing</a><a href="/demos/arbastra-preview/tree-service-invoicing-software">Invoicing</a><a href="/demos/arbastra-preview/tree-inventory-software">Tree inventory and PHC</a><a href="/demos/arbastra-preview/quoting">Quoting update</a><a href="/demos/arbastra-preview/compare">Compare</a><a href="/demos/arbastra-preview/pricing">Pricing</a><a href="/demos/arbastra-preview/guides">Guides</a><a href="/demos/arbastra-preview/tools">Free tools</a><a href="#preview" data-pv="1">Log in</a></div></details>
+</div>
+</div>
+</header>
+
+<div class="wrap">
+
+  <p class="stamp q-stamp">Product update &nbsp;·&nbsp; <b>Quoting</b> &nbsp;·&nbsp; 14 July 2026</p>
+
+  <div class="hero">
+    <p class="eyebrow">Quoting, updated</p>
+    <h1>Say it out loud. <em>Sign it in the driveway.</em></h1>
+    <p class="standfirst">
+      Quoting was always in Arb Astra. The typing was the problem. Now you just talk, the quote fills
+      itself in, and they sign it before the truck leaves the driveway. No signal out there? It still
+      works.
+    </p>
+
+    <div class="transform">
+      <div class="said">
+        <span class="cap">What you say</span>
+        <p>
+          &ldquo;<u>Margaret Chen</u>, <u>88 Rideau Terrace</u>. Big <u>silver maple</u> out back, crane
+          removal, <u>forty two hundred</u>. Stump grinding, <u>six fifty</u>.&rdquo;
+        </p>
+      </div>
+      <div class="got">
+        <span class="cap">What shows up</span>
+        <dl class="fields">
+          <div><dt>Customer</dt><dd>Margaret Chen</dd></div>
+          <div><dt>Address</dt><dd>88 Rideau Terrace, Ottawa</dd></div>
+          <div><dt>Services</dt><dd>Tree Removal · Stump Grinding</dd></div>
+          <div><dt>Line 1</dt><dd>Crane-assisted removal &nbsp;<b>$4,200.00</b></dd></div>
+          <div><dt>Line 2</dt><dd>Stump grinding &nbsp;<b>$650.00</b></dd></div>
+          <div><dt>Total</dt><dd><b>$5,480.50</b> &nbsp;incl. HST</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <div class="cta-orb" aria-hidden="true">
+        <div class="halo"></div>
+        <div class="float"><img src="/demos/arbastra-preview/icon-512.png" alt="" width="512" height="512"></div>
+      </div>
+      <a class="cta" href="#preview" data-pv="1" data-cta="hero">
+        <span class="cta-main">Start your free month</span>
+        <span class="cta-sub">Free for a month · no card</span>
+      </a>
+    </div>
+    <p class="mini-cta" style="justify-content:center"><a class="mini-cta-alt" href="#preview" data-pv="1" data-cta="hero-demo">Book a demo</a></p>
+
+  </div>
+
+  <section>
+    <h2>The whole job, on the phone in your hand</h2>
+    <p class="lede">
+      Speak it, show it, sign it, send it - here is each step as it actually looks on the device, signal
+      or no signal. Real screens, nothing staged.
+    </p>
+
+    <div class="showcase">
+      <div class="show-row">
+        <div class="show-text">
+          <h3>You talk. It fills itself in.</h3>
+          <p>
+            Say the job the way you would say it to a groundie - the name, the address, the trees, the
+            prices. It lands in the form on its own, priced per line with the tax worked out. You check
+            it, you do not type it.
+          </p>
+        </div>
+        <div class="show-media pair">
+          <figure class="show-figure">
+            <div class="dev"><div class="dev-scr"><span class="clock">9:41</span><span class="batt"></span><img src="/demos/arbastra-preview/qs-speak-before.jpg?v=2" alt="The Speak the quote screen with a spoken job description in the box and the fields below still empty." width="1170" height="2532" loading="lazy"></div></div>
+            <span class="cap-sm"><b>Before</b> · you talk</span>
+          </figure>
+          <figure class="show-figure">
+            <div class="dev"><div class="dev-scr"><span class="clock">9:41</span><span class="batt"></span><img src="/demos/arbastra-preview/qs-speak-after.jpg?v=2" alt="The same screen after rebuilding: customer name, phone, email and address all filled in from the voice note." width="1170" height="2532" loading="lazy"></div></div>
+            <span class="cap-sm"><b>After</b> · it fills in</span>
+          </figure>
+        </div>
+      </div>
+
+      <div class="show-row">
+        <div class="show-text">
+          <h3>Your paper, or ours.</h3>
+          <p>
+            Turn the tablet round to your own letterhead, terms and HST number - the form we rebuilt line
+            for line - or a clean Arb Astra sheet. One tap between them, full screen, with none of your
+            CRM showing.
+          </p>
+        </div>
+        <div class="show-media pair">
+          <figure class="show-figure">
+            <div class="dev"><div class="dev-scr"><span class="clock">9:41</span><span class="batt"></span><img src="/demos/arbastra-preview/qs-preview-custom.jpg?v=2" alt="Presentation mode showing the company's own letterhead proposal: client details, services, line items, total and signature blocks." width="1170" height="2532" loading="lazy"></div></div>
+            <span class="cap-sm"><b>Your paper</b></span>
+          </figure>
+          <figure class="show-figure">
+            <div class="dev"><div class="dev-scr"><span class="clock">9:41</span><span class="batt"></span><img src="/demos/arbastra-preview/qs-preview-arb.jpg?v=2" alt="Presentation mode showing the clean Arb Astra proposal layout for the same quote." width="1170" height="2532" loading="lazy"></div></div>
+            <span class="cap-sm"><b>Arb Astra</b></span>
+          </figure>
+        </div>
+      </div>
+
+      <div class="show-row">
+        <div class="show-text">
+          <h3>They sign. It is done.</h3>
+          <p>
+            They draw their signature on your iPad in the driveway. The signed PDF emails itself over
+            under your name, both signatures on it, and a copy is in their inbox before your seatbelt is
+            done up.
+          </p>
+        </div>
+        <div class="show-media single">
+          <figure class="show-figure">
+            <div class="dev"><div class="dev-scr"><span class="clock">9:41</span><span class="batt"></span><img src="/demos/arbastra-preview/qs-signed.jpg?v=4" alt="The signed confirmation: a green checkmark, Signed and approved, the customer's drawn signature, the date, and a note that a signed copy has been emailed." width="1170" height="2532" loading="lazy"></div></div>
+            <span class="cap-sm"><b>Signed &amp; approved</b></span>
+          </figure>
+        </div>
+      </div>
+
+      <div class="show-row">
+        <div class="show-text">
+          <h3>One bar? Still works.</h3>
+          <p>
+            Build it, sign it, hand it over with no signal at all. It waits on the device in amber, then
+            sends itself and turns green the moment you are back in coverage. You press nothing, and
+            nothing is lost.
+          </p>
+        </div>
+        <div class="show-media pair">
+          <figure class="show-figure">
+            <div class="dev"><div class="dev-scr"><span class="clock">9:41</span><span class="batt"></span><img src="/demos/arbastra-preview/qs-offline-waiting.jpg?v=2" alt="The estimates list with no signal: a quote marked ON THIS DEVICE with Email queued, and a banner saying it is saved and will send when back in coverage." width="1170" height="2532" loading="lazy"></div></div>
+            <span class="cap-sm"><b>Saved</b> · waiting</span>
+          </figure>
+          <figure class="show-figure">
+            <div class="dev"><div class="dev-scr"><span class="clock">9:41</span><span class="batt"></span><img src="/demos/arbastra-preview/qs-offline-sent.jpg?v=2" alt="The same list back in signal: the quote now marked SYNCED and a banner confirming one quote was sent." width="1170" height="2532" loading="lazy"></div></div>
+            <span class="cap-sm"><b>Sent</b> · back in signal</span>
+          </figure>
+        </div>
+      </div>
+    </div>
+    <p class="mini-cta"><a class="mini-cta-main" href="#preview" data-pv="1" data-cta="s1">Start your free month</a><a class="mini-cta-alt" href="#preview" data-pv="1" data-cta="s1-demo">Book a demo</a></p>
+  </section>
+
+  <section>
+    <h2>Nobody reads your quote on its own</h2>
+    <p class="lede">
+      It gets read at a kitchen table, next to two other quotes, with nobody there to defend it. Those
+      jobs do not come back with a no. They just never come back.
+    </p>
+
+    <div class="evidence">
+      <div>
+        <p class="big">Speak</p>
+        <p>Talk through the job like you always would. It lands in the form on its own.</p>
+      </div>
+      <div>
+        <p class="big">Present</p>
+        <p>
+          Turn the tablet round. Your logo, your colours, full screen. Show your hourly rate or hide it,
+          your call.
+        </p>
+      </div>
+      <div>
+        <p class="big">Sign</p>
+        <p>They sign, you sign, done. A quote signed in the driveway has nothing to compete with.</p>
+      </div>
+    </div>
+    <p class="cite">
+      The app needs about four seconds. The other twenty five are you, talking, and we cannot speed you up.
+    </p>
+    <p class="mini-cta"><a class="mini-cta-main" href="#preview" data-pv="1" data-cta="s2">Start your free month</a><a class="mini-cta-alt" href="#preview" data-pv="1" data-cta="s2-demo">Book a demo</a></p>
+  </section>
+
+  <section>
+    <h2>How many jobs is slow costing you?</h2>
+    <p class="lede">
+      Think about your last 100 quotes. How many would you have won <em>if it had been signed before you
+      drove away</em>? You know the number. The math below is just your number, worked out.
+    </p>
+
+    <div class="calc">
+      <div class="inputs">
+        <label>
+          <span>Quotes you give in a week</span>
+          <input id="q" type="number" min="1" max="200" value="25" inputmode="numeric">
+        </label>
+        <label>
+          <span>Your average job</span>
+          <input id="v" type="number" min="0" step="50" value="1600" inputmode="numeric">
+        </label>
+        <label>
+          <span>Gross margin (%)</span>
+          <input id="m" type="number" min="0" max="100" value="37" inputmode="numeric">
+        </label>
+        <label>
+          <span>Minutes to write one quote by hand</span>
+          <input id="t" type="number" min="1" max="120" value="5" inputmode="numeric">
+        </label>
+        <label class="wide">
+          <span>
+            Out of every 100 quotes, how many did you lose because you were not fast enough to get it
+            signed on the spot?
+          </span>
+          <input id="lift" type="range" min="1" max="25" value="5">
+          <output id="liftOut">5 lost in every 100</output>
+        </label>
+      </div>
+
+      <!-- Two rows, and they are the same year twice. Above the line, what being slow takes off you.
+           Below it, the identical figures with the sign flipped, which is the only honest way to say
+           what the tool is worth: it is not new money, it is your money, currently walking. -->
+      <dl class="outputs cost">
+        <div class="rowcap"><dt>Being slow</dt><dd>costs you</dd></div>
+        <div>
+          <dt>Jobs lost a year</dt>
+          <dd id="jobs">65</dd>
+        </div>
+        <div>
+          <dt>Revenue walking away</dt>
+          <dd id="rev">$104,000</dd>
+        </div>
+        <div>
+          <dt>Gross profit lost</dt>
+          <dd id="gp">$38,480</dd>
+        </div>
+        <div>
+          <dt>Hours writing quotes out</dt>
+          <dd id="hlost">108 h</dd>
+        </div>
+      </dl>
+
+      <dl class="outputs gain">
+        <div class="rowcap"><dt>Arb Astra</dt><dd>gives it back</dd></div>
+        <div>
+          <dt>Jobs back on the board</dt>
+          <dd id="jobs2">65</dd>
+        </div>
+        <div>
+          <dt>Revenue you keep</dt>
+          <dd id="rev2">$104,000</dd>
+        </div>
+        <div>
+          <dt>Gross profit gained</dt>
+          <dd id="gp2">$38,480</dd>
+        </div>
+        <div>
+          <dt>Time saved a year</dt>
+          <dd id="hrs">98 h<small id="hrsDays">about 12 working days, back</small></dd>
+        </div>
+      </dl>
+    </div>
+    <p class="cite">
+      Same year, printed twice. Red is what slow quotes take. Green is the same money, kept. We are not
+      making you new money, just stopping yours from walking down the drive. Think we are flattering
+      ourselves? Drag the slider to one and look again.
+    </p>
+
+    <div class="cta-row">
+      <div class="cta-orb" aria-hidden="true">
+        <div class="halo"></div>
+        <div class="float"><img src="/demos/arbastra-preview/icon-512.png" alt="" width="512" height="512"></div>
+      </div>
+      <a class="cta" href="#preview" data-pv="1" data-cta="roi">
+        <span class="cta-main">Get that money back - free for a month</span>
+        <span class="cta-sub">Free for a month · no card</span>
+      </a>
+    </div>
+    <p class="mini-cta" style="justify-content:center"><a class="mini-cta-alt" href="#preview" data-pv="1" data-cta="roi-demo">Book a demo</a></p>
+  </section>
+
+  <section>
+    <h2>How a visit goes now</h2>
+    <p class="lede">Five steps. We took out everything that used to sit between them.</p>
+
+    <ol class="flow">
+      <li><span class="n">01</span><div><h3>You talk</h3><p>Describe the job. It speaks arborist: <strong>&ldquo;forty two hundred&rdquo; is $4,200</strong>, per line, never doubled.</p></div></li>
+      <li><span class="n">02</span><div><h3>You check it, you don&rsquo;t type it</h3><p>Nudge a price, add the tree they forgot, knock a bit off. A discount comes off <strong>before tax</strong>.</p></div></li>
+      <li><span class="n">03</span><div><h3>You turn the tablet round</h3><p>Full screen, your logo, their quote. <strong>Show your hourly rate or hide it.</strong> It won&rsquo;t wander into your CRM while they hold it.</p></div></li>
+      <li><span class="n">04</span><div><h3>They sign. You sign too.</h3><p><strong>Draw yours once</strong> and it&rsquo;s on every quote after. They draw theirs on your iPad. A typed name is not a signature.</p></div></li>
+      <li><span class="n">05</span><div><h3>The paperwork does itself</h3><p>The signed PDF <strong>emails itself over under your name</strong> - your logo, terms, HST number, both signatures. Replies come to you.</p></div></li>
+    </ol>
+    <p class="mini-cta"><a class="mini-cta-main" href="#preview" data-pv="1" data-cta="s4">Start your free month</a><a class="mini-cta-alt" href="#preview" data-pv="1" data-cta="s4-demo">Book a demo</a></p>
+  </section>
+
+  <section>
+    <h2>It all works with no signal</h2>
+    <p class="lede">
+      Tree work happens down a gravel driveway with one bar and a spinning wheel. Every step above works in
+      airplane mode.
+    </p>
+
+    <div class="grid">
+      <div><h3>It still opens</h3><p>The app lives on the device. No blank screen, no App Store - add it to your home screen once.</p></div>
+      <div><h3>It still listens</h3><p>Your phone does the transcribing, not the internet. &ldquo;Forty two hundred&rdquo; is still $4,200 in a dead zone.</p></div>
+      <div><h3>They still sign</h3><p>Both signatures keep the time they were really made, not when the phone found a mast on the way home.</p></div>
+      <div><h3>It sends itself</h3><p>Waiting quotes sit at the top in amber and turn green the second they send. You press nothing.</p></div>
+    </div>
+
+    <p class="cite">
+      Build a quote in airplane mode, sign it, turn the signal back on. It&rsquo;s in their inbox before your
+      seatbelt is done up.
+    </p>
+    <p class="mini-cta"><a class="mini-cta-main" href="#preview" data-pv="1" data-cta="s5">Start your free month</a><a class="mini-cta-alt" href="#preview" data-pv="1" data-cta="s5-demo">Book a demo</a></p>
+  </section>
+
+  <section>
+    <h2>The details that decide if you keep using it</h2>
+    <p class="lede">
+      The parts that decide whether your estimator is still using it in March, or back on the paper pad.
+    </p>
+
+    <div class="grid">
+      <div><h3>Your paper, not ours</h3><p>Your logo, checklist, terms and HST number. For Phil we rebuilt <em>his</em> form line for line. Yours too - just ask.</p></div>
+      <div><h3>Your name on everything</h3><p>Quotes, reminders and signed copies go out as you; replies come to you. The homeowner never finds out we exist.</p></div>
+      <div><h3>Signatures that hold up</h3><p>Everyone signs as themselves. Yours is saved for you and never used unless you press the button; theirs is never reused.</p></div>
+      <div><h3>Change it and resend</h3><p>Take a tree off, it goes straight back out - same link, new numbers. Delete a quote and it waits in a 45-day archive, restorable in one tap.</p></div>
+    </div>
+    <p class="mini-cta"><a class="mini-cta-main" href="#preview" data-pv="1" data-cta="s6">Start your free month</a><a class="mini-cta-alt" href="#preview" data-pv="1" data-cta="s6-demo">Book a demo</a></p>
+  </section>
+
+  <div class="client">
+    <span class="cap">First one on it</span>
+    <p class="name">Bisson&nbsp;Services</p>
+    <p class="who">Phil Bisson &nbsp;·&nbsp; Professional Tree Care &nbsp;·&nbsp; Ottawa, Ontario</p>
+
+    <blockquote>
+      <p>
+        We took the form Phil has been ticking for years, rebuilt it line for line, and taught it to fill
+        itself in while he talks. He did not change one thing about how he quotes. He just stopped writing
+        it down.
+      </p>
+    </blockquote>
+
+    <dl class="ledger">
+      <div><dt>Status</dt><dd>Live<small>quoting real jobs</small></dd></div>
+      <div><dt>Time to quote</dt><dd>~30s<small>spoken, not typed</small></dd></div>
+      <div><dt>Signatures</dt><dd>Both<small>his and theirs</small></dd></div>
+      <div><dt>Signal needed</dt><dd>None<small>it sends itself later</small></dd></div>
+      <div><dt>His paper</dt><dd>1:1<small>rebuilt, not replaced</small></dd></div>
+    </dl>
+    <p class="mini-cta"><a class="mini-cta-main" href="#preview" data-pv="1" data-cta="case">Start your free month</a><a class="mini-cta-alt" href="#preview" data-pv="1" data-cta="case-demo">Book a demo</a></p>
+  </div>
+
+  <div class="note">
+    <h3>What we are still honest about</h3>
+    <p>
+      <strong class="next">Offline has edges.</strong> Some phones can&rsquo;t transcribe on their own yet
+      - on those you tap the keyboard mic instead. Browsing old quotes needs a signal; building new
+      ones never does.
+    </p>
+    <p>
+      Quotes go out through a shared mailbox with your name on the front; sending from your own address
+      needs two records on your domain. And presentation mode can&rsquo;t mute your phone - it asks
+      you to flip on Do Not Disturb so Mrs. Kowalski&rsquo;s <em>&ldquo;the stump is STILL there&rdquo;</em>
+      doesn&rsquo;t land across the screen mid-signature.
+    </p>
+    <p class="mini-cta"><a class="mini-cta-main" href="#preview" data-pv="1" data-cta="honest">Start your free month</a><a class="mini-cta-alt" href="#preview" data-pv="1" data-cta="honest-demo">Book a demo</a></p>
+  </div>
+
+  <section style="text-align:center">
+    <h2>One month free on the quoting tool. No card.</h2>
+    <p class="lede" style="margin-left:auto;margin-right:auto">
+      Set it up on your phone, quote your next job out loud, and watch it sign in the driveway. If it does
+      not pay for itself in the first month, walk away and owe nothing.
+    </p>
+
+    <div class="cta-row">
+      <div class="cta-orb" aria-hidden="true">
+        <div class="halo"></div>
+        <div class="float"><img src="/demos/arbastra-preview/icon-512.png" alt="" width="512" height="512"></div>
+      </div>
+      <a class="cta" href="#preview" data-pv="1" data-cta="closing">
+        <span class="cta-main">Start your free month</span>
+        <span class="cta-sub">Free for a month · no card</span>
+      </a>
+    </div>
+    <p class="mini-cta" style="justify-content:center"><a class="mini-cta-alt" href="#preview" data-pv="1" data-cta="closing-demo">Book a demo</a></p>
+  </section>
+
+
+</div>
+
+<footer class="ft">
+<div class="ft-band">
+<div class="ft-band-in">
+<p class="kick"><svg class="mk sm" viewBox="0 0 64 56" aria-hidden="true" focusable="false"><path d="M8 50 L32 8 L56 50" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path class="mk-star" d="M32 0.5l1.9 4.6 4.6 1.9-4.6 1.9L32 13.5l-1.9-4.6-4.6-1.9 4.6-1.9z"/></svg><span>Your first month is free</span></p>
+<p class="ft-big">Quote it tonight.<br><em>Run on it tomorrow.</em></p>
+<div class="ctas"><a class="btn" href="#preview" data-pv="1" data-cta="footer"><span>Start a free month</span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a><a class="btn ghost" href="#preview" data-pv="1" data-cta="footer-demo"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-cal"/></svg><span>Book a demo</span></a><p class="ctas-note">Every feature unlocked from day one. Bring your customers, jobs and invoices from any CRM.</p></div>
+</div>
+<svg class="ridge" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 78 L120 40 L190 62 L330 12 L430 52 L540 26 L640 64 L760 18 L860 50 L980 30 L1080 60 L1200 22"/></svg>
+</div>
+<div class="ft-in">
+<div class="ft-brand"><a class="ft-mark" href="/demos/arbastra-preview/"><span class="sr">Arb Astra home</span><svg class="mk" viewBox="0 0 64 56" aria-hidden="true" focusable="false"><path d="M8 50 L32 8 L56 50" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path class="mk-star" d="M32 0.5l1.9 4.6 4.6 1.9-4.6 1.9L32 13.5l-1.9-4.6-4.6-1.9 4.6-1.9z"/></svg><span class="wm" aria-hidden="true">ΛRB&nbsp;ΛSTRΛ</span></a>
+<p>The CRM for tree service companies, built by <a class="u" href="https://adsastralabs.org/">Ads Astra Labs</a>. Looking for more leads rather than software to manage them? <a class="u" href="https://adsastralabs.org/tree-service-marketing">Ads Astra Labs does tree service marketing.</a></p></div>
+<nav class="ft-col" aria-label="Product"><p>Product</p><a class="u" href="/demos/arbastra-preview/tree-service-crm">Tree service CRM</a><a class="u" href="/demos/arbastra-preview/tree-service-lead-management">Lead management</a><a class="u" href="/demos/arbastra-preview/tree-service-estimating-software">Estimating</a><a class="u" href="/demos/arbastra-preview/tree-service-scheduling-software">Scheduling and crews</a><a class="u" href="/demos/arbastra-preview/tree-service-time-tracking-software">Time tracking and job costing</a><a class="u" href="/demos/arbastra-preview/tree-service-invoicing-software">Invoicing</a><a class="u" href="/demos/arbastra-preview/tree-inventory-software">Tree inventory and PHC</a></nav>
+<nav class="ft-col" aria-label="Resources"><p>Resources</p><a class="u" href="/demos/arbastra-preview/quoting">Quoting update</a><a class="u" href="/demos/arbastra-preview/compare">Compare</a><a class="u" href="/demos/arbastra-preview/best-tree-service-software">Best tree service software</a><a class="u" href="/demos/arbastra-preview/compare/arb-astra-vs-arbostar">ArboStar alternative</a><a class="u" href="/demos/arbastra-preview/compare/arb-astra-vs-jobber">Jobber alternative</a><a class="u" href="/demos/arbastra-preview/guides">Guides</a><a class="u" href="/demos/arbastra-preview/tools">Free tools</a><a class="u" href="/demos/arbastra-preview/pricing">Pricing</a></nav>
+<nav class="ft-col" aria-label="Company"><p>Company</p><a class="u" href="#preview" data-pv="1">Log in</a><a class="u" href="#preview" data-pv="1">Start free month</a><a class="u" href="#preview" data-pv="1">hello@adsastralabs.org</a><a class="u" href="/demos/arbastra-preview/privacy">Privacy</a><a class="u" href="/demos/arbastra-preview/terms">Terms</a></nav>
+</div>
+
+<p class="ft-legal">© 2026 Arb Astra. All rights reserved.</p>
+</footer>
+<div class="sticky-cta" role="complementary" aria-label="Start your free month"><a class="btn" href="#preview" data-pv="1" data-cta="sticky"><span>Start your free month</span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a><a class="btn ghost" href="#preview" data-pv="1" data-cta="sticky-demo"><span>Demo</span></a></div>
+<script>(function(){var d=document,h=d.getElementById('hd'),rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(h&&!h.classList.contains('solid')){var f=function(){h.classList.toggle('scrolled',scrollY>40)};addEventListener('scroll',f,{passive:true});f()}
+var els=d.querySelectorAll('.rv');if(rm||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')})}else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});els.forEach(function(e){io.observe(e)})}
+var b=d.querySelector('.sticky-cta'),c=d.querySelector('.phero .btn,.hero .btn,main .btn,.wrap .cta');if(b&&c&&'IntersectionObserver' in window&&c.getBoundingClientRect().top<innerHeight*1.5){b.classList.add('off');new IntersectionObserver(function(e){b.classList.toggle('off',e[0].isIntersecting)}).observe(c)}
+d.addEventListener('click',function(e){d.querySelectorAll('details.dd[open],details.mm[open]').forEach(function(x){if(!x.contains(e.target))x.removeAttribute('open')})});
+d.addEventListener('keydown',function(e){if(e.key==='Escape')d.querySelectorAll('details[open]').forEach(function(x){if(x.matches('.dd,.mm'))x.removeAttribute('open')})});
+})();</script>
+
+<script>
+  // TCIA's own model: leads x close rate x average job price x profit margin. This update moves the
+  // close rate (sign it on the spot) and the number of quotes you can physically work (say it, do not
+  // type it). Everything here runs on the reader's figures, so nothing has to be taken on trust.
+  (function () {
+    var el = function (id) { return document.getElementById(id); };
+    var q = el('q'), v = el('v'), m = el('m'), t = el('t'), lift = el('lift');
+    var jobs = el('jobs'), rev = el('rev'), gp = el('gp'), hlost = el('hlost');
+    var jobs2 = el('jobs2'), rev2 = el('rev2'), gp2 = el('gp2');
+    var hrs = el('hrs'), hrsDays = el('hrsDays'), liftOut = el('liftOut');
+    if (!q) return;
+
+    var money = function (n) {
+      return '$' + Math.round(n).toLocaleString('en-CA');
+    };
+
+    // Thirty seconds is what a spoken quote costs. Measured on the live system: about four seconds of
+    // that is the machine, the rest is the estimator talking.
+    var SPOKEN_MINUTES = 0.5;
+
+    function run() {
+      var quotesYear = Math.max(0, +q.value || 0) * 52;
+      var points = Math.max(0, +lift.value || 0);
+      var price = Math.max(0, +v.value || 0);
+      var margin = Math.min(100, Math.max(0, +m.value || 0)) / 100;
+      var minutes = Math.max(0, +t.value || 0);
+
+      var extraJobs = quotesYear * (points / 100);
+      var extraRevenue = extraJobs * price;
+      var extraProfit = extraRevenue * margin;
+      var hoursBack = (quotesYear * Math.max(0, minutes - SPOKEN_MINUTES)) / 60;
+
+      var hoursSpent = (quotesYear * minutes) / 60;
+      var count = function (n) { return Math.round(n).toLocaleString('en-CA'); };
+      var hours = function (n) { return count(n) + ' h'; };
+
+      liftOut.textContent = points + ' lost in every 100';
+
+      jobs.textContent = count(extraJobs);
+      rev.textContent = money(extraRevenue);
+      gp.textContent = money(extraProfit);
+      hlost.textContent = hours(hoursSpent);
+
+      jobs2.textContent = count(extraJobs);
+      rev2.textContent = money(extraRevenue);
+      gp2.textContent = money(extraProfit);
+
+      // Hours are abstract. Days off the truck are not.
+      var days = Math.round(hoursBack / 8);
+      hrs.textContent = hours(hoursBack);
+      hrs.appendChild(hrsDays);
+      hrsDays.textContent =
+        days < 1
+          ? 'saved not writing quotes out'
+          : 'about ' + days + (days === 1 ? ' working day' : ' working days') + ', back';
+    }
+
+    [q, v, m, t, lift].forEach(function (i) {
+      i.addEventListener('input', run);
+    });
+    run();
+  })();
+</script>
+
+  
+  
+<style>#pv-note[hidden]{display:none!important}</style><div id="pv-note" role="dialog" aria-modal="true" aria-labelledby="pv-h" hidden style="position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:rgba(0,0,0,.6);padding:16px"><div style="max-width:420px;padding:26px;border-radius:16px;background:#0f1812;color:#eef4ef;font:16px/1.5 Inter,system-ui,sans-serif;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 30px 60px rgba(0,0,0,.6)"><p id="pv-h" style="margin:0 0 8px;font-weight:800;font-size:19px">Design preview</p><p style="margin:0 0 18px;color:#c9d4cc">This is a preview of the new arbastra.com design. Sign-up, log-in and the demo email are switched off here, so nothing is created.</p><button type="button" style="font:inherit;font-weight:700;padding:10px 18px;border-radius:10px;border:0;background:#3fb950;color:#03200b;cursor:pointer" onclick="document.getElementById('pv-note').hidden=true">Got it</button></div></div>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-pv]');if(!a)return;e.preventDefault();var n=document.getElementById('pv-note');n.hidden=false;n.querySelector('button').focus()},true);</script>
+</body>
+</html>
