@@ -1319,6 +1319,15 @@ button.btn{background:transparent;-webkit-appearance:none;appearance:none}
 /* no single-word widows in the footer */
 .ft3 b,.ft3 h4,.ft3 p,.seal b,.seal span{text-wrap:balance}
 .ft-bot{justify-content:space-between}
+
+/* ==== minor polish 12-05 ==== */
+/* grapple video: drop the HUD frame + blinking REC dot (gimmick), clean caption */
+.vidframe .hud{display:none}
+.vidframe .rec::before{display:none}
+.vidframe .rec{font:600 .9rem/1.2 var(--body);background:linear-gradient(90deg,rgba(10,12,8,.75),rgba(10,12,8,0));padding:.45rem 1.2rem .45rem .7rem;left:16px;bottom:16px}
+/* map: same height as the two area panels, no gap under it */
+@media (min-width:1101px){.ar-grid .map-wrap{height:auto!important;min-height:360px!important;align-self:stretch}}
+.ar-grid>*{min-width:0}
 </style>
 </head>
 <body>
@@ -1500,7 +1509,7 @@ button.btn{background:transparent;-webkit-appearance:none;appearance:none}
       <div class="vidframe ch rv">
         <video id="gsVid" muted playsinline loop preload="none" poster="img/grapple-saw-clip-poster.webp" width="960" height="540" aria-label="Grapple saw cutting and lifting tree sections in Brevard County"></video>
         <div class="hud"></div>
-        <span class="rec mono">Grapple saw / live job</span>
+        <span class="rec">Ranger grapple saw on a Brevard removal</span>
       </div>
       <div class="rv">
         <span class="kick">Grapple saw</span>
@@ -1957,7 +1966,7 @@ const initMap=()=>{if(!document.getElementById('lfcss')){const l=document.create
   const AREAS=TOWNS.map((g,gi)=>L.polygon(buf(g[1],0.075),{color:COL[gi],weight:1.5,dashArray:'6 6',fillColor:COL[gi],fillOpacity:0.12,interactive:false}).addTo(m));
   const mk={};const all=[];let n=0;
   TOWNS.forEach((g,gi)=>g[1].forEach(t=>{const hq=!!t[3];const ic=L.divIcon({className:'',html:'<div class="pin g'+gi+(hq?' hq':'')+'" style="animation-delay:'+(0.25+n++*0.07).toFixed(2)+'s"></div>',iconSize:hq?[20,20]:[14,14],iconAnchor:hq?[10,10]:[7,7]});
-    const x=L.marker([t[1],t[2]],{icon:ic,keyboard:false}).addTo(m).bindTooltip(t[0]+(hq?' (home base)':''),{className:'tt',direction:hq?'left':'top',offset:hq?[-12,0]:[0,-10],permanent:hq});mk[t[0]]=x;all.push([t[1],t[2]])}));
+    const x=L.marker([t[1],t[2]],{icon:ic,keyboard:false}).addTo(m).bindTooltip(t[0]+(hq?' (home base)':''),{className:'tt',direction:hq?'left':'top',offset:hq?[-12,0]:[0,-10],permanent:false});mk[t[0]]=x;all.push([t[1],t[2]])}));
   const fit=()=>m.fitBounds(all,{padding:[46,46]});fit();setTimeout(()=>{m.invalidateSize();fit()},350);addEventListener('resize',()=>{m.invalidateSize()});
   $$('.towns button').forEach(b=>{
     b.addEventListener('click',()=>{$$('.towns button').forEach(x=>x.classList.remove('on'));b.classList.add('on');const x=mk[b.dataset.t];m.flyTo(x.getLatLng(),11,{duration:RM?0:.9});x.openTooltip()});
