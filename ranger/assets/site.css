@@ -1724,3 +1724,6 @@ html.mnav-open .hdr{background:rgba(12,14,10,.97)}
 /* climber: bigger and sitting higher (Luke 12-05) */
 .hero .mark,.fly .mark{height:calc(clamp(140px,30vh,290px)*1.45)!important;margin-top:calc(clamp(140px,30vh,290px)*-.34)!important;margin-bottom:calc(clamp(140px,30vh,290px)*-.11)!important}
 @media (max-width:700px){.hero .mark,.fly .mark{height:172px!important;margin-top:-36px!important;margin-bottom:-18px!important}}
+/* climber: a touch higher (Luke 12-05) */
+.hero .mark,.fly .mark{margin-top:calc(clamp(140px,30vh,290px)*-.41)!important;margin-bottom:calc(clamp(140px,30vh,290px)*-.04)!important}
+@media (max-width:700px){.hero .mark,.fly .mark{margin-top:-44px!important;margin-bottom:-10px!important}}
