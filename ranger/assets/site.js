@@ -62,7 +62,7 @@ const gstar='<svg><use href="#star"/></svg>'.repeat(5);
 const HL={liz:"four different tree companies",deborah:"handled everything professionally",connie:"absolutely amazing",dwight:"their veteran status is what attracted me",melissa:"very professional",bill:"exceptionally professional",kram:"the premium tree service",greg:"adapt and over come",karyl:"honor the original price"};
 const hl=(id,t)=>{const k=HL[id];return k&&t.includes(k)?t.replace(k,'<mark class="rhl">'+k+'</mark>'):t};
 const gcard=(r,i)=>'<article class="r3c"><div class="r3s"><span class="gcirc sm"><svg><use href="#G"/></svg></span><span class="stars gold">'+gstar+'</span></div><p class="tx">'+hl(r.id,esc(r.text).replace(/\n/g,' '))+'</p><button type="button" class="more" hidden>Read more</button><p class="r3n"><b>'+esc(r.name)+'</b><em>Google review · '+r.age+'</em></p></article>';
-if($('#greviews')){$('#greviews').innerHTML=GR.reviews.filter(r=>r.id!=='ja').slice(0,6).map(gcard).join('');
+if($('#greviews')){$('#greviews').innerHTML=['liz','dwight','bill','deborah','melissa','connie'].map(id=>GR.reviews.find(r=>r.id===id)).filter(Boolean).map(gcard).join('');
 const fitMore=()=>$$('#greviews .r3c').forEach(c=>{const t=c.querySelector('.tx'),m=c.querySelector('.more');if(c.classList.contains('open'))return;m.hidden=!(t.scrollHeight>t.clientHeight+2)});
 fitMore();addEventListener('resize',fitMore);if(document.fonts)document.fonts.ready.then(fitMore);
 
