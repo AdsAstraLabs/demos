@@ -1976,3 +1976,11 @@ html.mnav-open .fly{opacity:0!important;visibility:hidden;pointer-events:none;tr
 .totop:hover{color:var(--lime);border-color:var(--lime);transform:translateY(-2px);box-shadow:0 10px 18px -10px rgba(0,0,0,.7)}
 .ap-fit{transition:color .25s,border-color .25s}
 .ap-fit:hover{color:var(--lime);border-color:var(--lime)}
+/* footer: review us + find us on (Luke 12-06) */
+.ft-find{display:flex;flex-wrap:wrap;gap:1rem 2.4rem;align-items:center;padding:1.2rem 0;margin-top:1.4rem;border-top:1px solid rgba(255,255,255,.1)}
+.ft-find .ff-g{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem}
+.ft-rev-l{font:700 .82rem/1 var(--body);letter-spacing:.06em;text-transform:uppercase;color:#c9c6b6;margin-right:.35rem}
+.ft-find a{display:inline-flex;align-items:center;gap:.45rem;padding:.5rem .8rem;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#f1eee3;text-decoration:none;font:600 .88rem/1 var(--body);clip-path:polygon(7px 0,100% 0,100% calc(100% - 7px),calc(100% - 7px) 100%,0 100%,0 7px);transition:border-color .25s,color .25s,transform .25s}
+.ft-find a:hover{border-color:var(--lime);color:var(--lime);transform:translateY(-2px)}
+.ft-find a svg{width:16px;height:16px;flex:none}
+@media (max-width:700px){.ft-find{gap:.9rem}.ft-find a{padding:.5rem .65rem;font-size:.84rem}}

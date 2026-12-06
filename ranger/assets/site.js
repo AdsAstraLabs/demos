@@ -149,7 +149,7 @@ $$('.fq-q').forEach(b=>b.addEventListener('click',()=>{const a=b.nextElementSibl
 (function(){const b=$('.brush');if(!b)return;const o=new IntersectionObserver(es=>{if(es[0].isIntersecting){b.classList.add('vis');o.disconnect()}},{threshold:.6});o.observe(b)})();
 /* map */
 const TOWNS=[
- ["Brevard County",[["Melbourne",28.0836,-80.6081,1],["Palm Bay",28.0345,-80.5887],["Satellite Beach",28.1761,-80.5901],["Viera",28.2486,-80.7337],["Cocoa",28.3861,-80.742]]],
+ ["Brevard County",[["Melbourne",28.0836,-80.6081,1],["West Melbourne",28.0717,-80.6534],["Palm Bay",28.0345,-80.5887],["Malabar",28.0036,-80.5656],["Grant-Valkaria",27.9395,-80.5612],["Micco",27.8806,-80.5003],["Barefoot Bay",27.8925,-80.5203],["Indialantic",28.0897,-80.5656],["Melbourne Beach",28.0681,-80.5603],["Indian Harbour Beach",28.1489,-80.5884],["Satellite Beach",28.1761,-80.5901],["Cocoa Beach",28.32,-80.6076],["Cape Canaveral",28.4058,-80.6048],["Palm Shores",28.1956,-80.6639],["Suntree",28.234,-80.693],["Viera",28.2486,-80.7337],["Rockledge",28.3505,-80.7253],["Cocoa",28.3861,-80.742],["Merritt Island",28.3581,-80.6823],["Port St. John",28.4769,-80.7884],["Titusville",28.6122,-80.8076],["Mims",28.665,-80.8448]]],
  ["Greater Orlando",[["Orlando",28.5383,-81.3792],["Winter Park",28.5999,-81.3392],["Maitland",28.6278,-81.3631],["Oviedo",28.67,-81.2081],["Sanford",28.8001,-81.2731],["Lake Nona",28.395,-81.26],["Dr. Phillips",28.4497,-81.4923],["Windermere",28.4956,-81.5348],["Kissimmee",28.292,-81.4076],["Celebration",28.3189,-81.5412]]]
 ];
 if($('#map')){TOWNS.forEach((g,gi)=>{$('#towns'+gi).innerHTML=g[1].map(t=>'<button type="button" data-t="'+t[0]+'" data-g="'+gi+'">'+t[0]+'</button>').join('')});
