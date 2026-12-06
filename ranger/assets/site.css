@@ -1880,3 +1880,13 @@ html.mnav-open .hdr{background:rgba(12,14,10,.97)}
 .r3-feat .r3-qm{left:1.45rem!important;top:1.55rem!important}
 .r3-feat blockquote{max-width:42ch!important}
 @media (max-width:900px){.r3-feat{padding:3.4rem 1.3rem 1.2rem 1.4rem!important;width:auto}.r3-feat .r3-qm{top:1.1rem!important;left:1.4rem!important}}
+/* TV coverage: full-width headline panel, big logos (Luke 12-05) */
+#crane .job-top{display:grid!important;grid-template-columns:1fr!important;gap:1.4rem!important}
+#crane .press{flex-direction:row!important;align-items:center!important;justify-content:space-between;gap:1.6rem!important;padding:1.3rem 1.6rem!important;border-top:0!important;border-left:4px solid var(--lime)!important;background:linear-gradient(120deg,rgba(210,253,13,.10),rgba(255,255,255,.03) 45%)!important;min-width:0!important}
+#crane .press .pr-k{flex-direction:column;align-items:flex-start;gap:.35rem}
+#crane .press .pr-k b{font:800 clamp(1.7rem,2.8vw,2.4rem)/1 var(--body)!important;letter-spacing:-.02em}
+#crane .press .pr-k{font-size:1.05rem!important;color:#d8d5c7!important}
+#crane .press .lgs{flex:1;max-width:760px;gap:1rem}
+#crane .press .lg{padding:1rem 1.6rem!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 14px 28px -12px rgba(0,0,0,.8)}
+#crane .press .lg img{height:clamp(56px,6vw,84px)!important}
+@media (max-width:800px){#crane .press{flex-direction:column!important;align-items:stretch!important}#crane .press .lg img{height:48px!important}}
