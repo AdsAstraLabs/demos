@@ -1993,3 +1993,10 @@ footer .btn:hover{color:var(--fg)!important}
 footer .btn-call:hover{color:var(--ink)!important}
 /* rope stays after he lands (Luke 12-06): no reel-in */
 .hrope2{animation:ropeDrop 1.2s cubic-bezier(.22,.9,.3,1.04) 0s both!important;scale:1 1!important}
+/* 12-06 SEO outline pass: CTA box titles and footer labels moved from h3 to p; same look */
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.cth{text-wrap:balance}
+.band .cth{font:800 clamp(1.5rem,2.6vw,2.2rem)/1.1 var(--body)!important;letter-spacing:-.02em;color:#fff!important;margin:0 0 .45rem}
+.art .ctabox .cth{font:700 1.25rem/1.3 var(--body)!important;letter-spacing:-.015em;color:#fff;margin:0 0 .4rem;max-width:none}
+.acard .cth{font:800 1.15rem/1.2 var(--body)!important;letter-spacing:-.015em;color:#fff;margin:0 0 .4rem;max-width:none}
+.vcard .cth{font:700 1.18rem/1.25 var(--body)!important;letter-spacing:-.015em;color:#fff;margin:0 0 .5rem}
