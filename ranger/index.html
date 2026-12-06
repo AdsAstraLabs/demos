@@ -1328,6 +1328,11 @@ button.btn{background:transparent;-webkit-appearance:none;appearance:none}
 /* map: same height as the two area panels, no gap under it */
 @media (min-width:1101px){.ar-grid .map-wrap{height:auto!important;min-height:360px!important;align-self:stretch}}
 .ar-grid>*{min-width:0}
+
+/* ==== equal service areas 12-05: same colour, same weight, no home-base emphasis ==== */
+.ar-panel.p0,.ar-panel.p1{border-top:2px solid #c9d98f}
+.sw.a0,.sw.a1{background:#c9d98f}
+.pin.g0,.pin.g1{background:#c9d98f}
 </style>
 </head>
 <body>
@@ -1413,7 +1418,7 @@ button.btn{background:transparent;-webkit-appearance:none;appearance:none}
     <div class="r3-top">
       <div class="r3-l">
         <span class="r3-kick"><svg><use href="#star"/></svg>Reviews</span>
-        <h2 class="rv">Brevard homeowners<br><span class="brush">say it best.<svg viewBox="0 0 300 18" preserveAspectRatio="none" aria-hidden="true"><path d="M4 12 C 60 4, 140 3, 296 9 M 30 15 C 110 10, 200 9, 270 13" /></svg></span></h2>
+        <h2 class="rv">Central Florida homeowners<br><span class="brush">say it best.<svg viewBox="0 0 300 18" preserveAspectRatio="none" aria-hidden="true"><path d="M4 12 C 60 4, 140 3, 296 9 M 30 15 C 110 10, 200 9, 270 13" /></svg></span></h2>
         <figure class="r3-feat rv">
           <span class="r3-qm" aria-hidden="true"></span>
           <blockquote>Adam at Ranger Tree Care treated this like a <span class="hl">deliberate operation</span>, not a routine work order. All three pines <span class="hl">came down on target</span>.</blockquote>
@@ -1723,14 +1728,14 @@ button.btn{background:transparent;-webkit-appearance:none;appearance:none}
     <div class="ar-grid">
       <div class="ar-panel p0 on rv" data-g="0">
         <div class="ap-h"><i class="sw a0"></i><b>Brevard County</b><small>5 communities</small></div>
-        <p>Home base is Melbourne. Removals, crane work, trimming and storm response across the Space Coast.</p>
+        <p>Removals, crane-assisted work, trimming and storm response across Brevard County and the Space Coast.</p>
         <div class="towns" id="towns0"></div>
         <button type="button" class="ap-fit" data-g="0">Show Brevard on the map</button>
       </div>
       <div class="map-wrap ch rv"><div id="map" role="region" aria-label="Map of Ranger Tree Care's service area"></div><button class="reset" type="button" id="mapReset">Show both areas</button></div>
       <div class="ar-panel p1 on rv" data-g="1">
         <div class="ap-h"><i class="sw a1"></i><b>Greater Orlando</b><small>10 communities</small></div>
-        <p>A regular run for removals, crane-assisted work and storm cleanup across the Orlando area.</p>
+        <p>Removals, crane-assisted work, trimming and storm response across Orlando and the surrounding cities.</p>
         <div class="towns" id="towns1"></div>
         <button type="button" class="ap-fit" data-g="1">Show Orlando on the map</button>
       </div>
@@ -1962,10 +1967,10 @@ const buf=(ts,r)=>{const out=[];ts.forEach(t=>{for(let i=0;i<16;i++){const a=i/1
 const initMap=()=>{if(!document.getElementById('lfcss')){const l=document.createElement('link');l.id='lfcss';l.rel='stylesheet';l.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';document.head.appendChild(l)}if(!window.L)return setTimeout(initMap,200);
   const m=L.map('map',{scrollWheelZoom:false,zoomControl:true,attributionControl:true,zoomSnap:.25}).setView([28.35,-81.0],9);
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:17,attribution:'&copy; OpenStreetMap'}).addTo(m);
-  const COL=['#c9d98f','#a3b08c'];
+  const COL=['#c9d98f','#c9d98f'];
   const AREAS=TOWNS.map((g,gi)=>L.polygon(buf(g[1],0.075),{color:COL[gi],weight:1.5,dashArray:'6 6',fillColor:COL[gi],fillOpacity:0.12,interactive:false}).addTo(m));
   const mk={};const all=[];let n=0;
-  TOWNS.forEach((g,gi)=>g[1].forEach(t=>{const hq=!!t[3];const ic=L.divIcon({className:'',html:'<div class="pin g'+gi+(hq?' hq':'')+'" style="animation-delay:'+(0.25+n++*0.07).toFixed(2)+'s"></div>',iconSize:hq?[20,20]:[14,14],iconAnchor:hq?[10,10]:[7,7]});
+  TOWNS.forEach((g,gi)=>g[1].forEach(t=>{const hq=false;const ic=L.divIcon({className:'',html:'<div class="pin g'+gi+(hq?' hq':'')+'" style="animation-delay:'+(0.25+n++*0.07).toFixed(2)+'s"></div>',iconSize:hq?[20,20]:[14,14],iconAnchor:hq?[10,10]:[7,7]});
     const x=L.marker([t[1],t[2]],{icon:ic,keyboard:false}).addTo(m).bindTooltip(t[0]+(hq?' (home base)':''),{className:'tt',direction:hq?'left':'top',offset:hq?[-12,0]:[0,-10],permanent:false});mk[t[0]]=x;all.push([t[1],t[2]])}));
   const fit=()=>m.fitBounds(all,{padding:[46,46]});fit();setTimeout(()=>{m.invalidateSize();fit()},350);addEventListener('resize',()=>{m.invalidateSize()});
   $$('.towns button').forEach(b=>{
