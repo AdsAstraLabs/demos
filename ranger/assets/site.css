@@ -1702,3 +1702,16 @@ html.mnav-open .hdr{background:rgba(12,14,10,.97)}
 .btile p{margin:0;color:#d3d1c4;max-width:56ch}
 @media (max-width:1100px){.btile{grid-column:1/-1}}
 @media (max-width:700px){.btile .cta-row{display:grid;grid-template-columns:1fr;gap:.8rem}.btile .btn{justify-content:center}}
+
+/* phone fixes 12-05: alert bar CTA stays on one line, hero Google count never clipped */
+@media (max-width:700px){
+  .ab-call{white-space:nowrap;flex:none;padding:.35rem .6rem;font-size:.78rem}
+  .abar p{font-size:.78rem;line-height:1.25;min-width:0}
+  .gbig{flex-wrap:nowrap;padding:.3rem .7rem .3rem .35rem;gap:.3rem;min-width:0}
+  .gbig .gt{min-width:0}
+  .gbig small{white-space:nowrap;font-size:.86rem!important}
+  .gbig .st svg{width:16px!important;height:16px!important}
+  .gbig>b{font-size:1.5rem!important}
+  .gbig .gl{height:32px!important;width:11px!important}
+  .gbig .gw{width:36px;height:36px}
+}
