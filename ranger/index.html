@@ -364,7 +364,7 @@ form.f{background:#fff;color:var(--dk);padding:clamp(1.4rem,3vw,2.2rem);--c:26px
 /* ---------- footer ---------- */
 footer{background:#070806;border-top:1px solid rgba(210,253,13,.2);padding:clamp(2.6rem,4.5vw,3.6rem) 0 1.6rem}
 .ft{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:2.4rem}
-footer h4{font:400 1.6rem/1 var(--disp);letter-spacing:.04em;margin:0 0 .9rem;color:#fff}
+footer .fh{font:400 1.6rem/1 var(--disp);letter-spacing:.04em;margin:0 0 .9rem;color:#fff}
 footer p,footer a{color:#b8bbab}
 footer a{text-decoration:none}
 footer a:hover{color:var(--lime)}
@@ -628,7 +628,7 @@ footer.ft3{background:#070806;border-top:0;padding:0 0 1.2rem}
 .tags{list-style:none;margin:1rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.4rem}
 .tags li{font-size:.68rem;padding:.38rem .55rem;border:1px solid rgba(210,253,13,.35);color:var(--lime)}
 .ft3 .soc{margin-top:1.1rem}
-.ft-col h4{font:400 1.5rem/1 var(--disp);letter-spacing:.05em;color:#fff;margin:0 0 1rem;padding-bottom:.7rem;border-bottom:1px solid rgba(255,255,255,.1)}
+.ft-col .fh{font:400 1.5rem/1 var(--disp);letter-spacing:.05em;color:#fff;margin:0 0 1rem;padding-bottom:.7rem;border-bottom:1px solid rgba(255,255,255,.1)}
 .sq{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
 .sq li{display:flex;align-items:center;gap:.55rem;color:#b8bbab;font-size:.95rem}
 .sq li::before{content:"";width:6px;height:6px;background:var(--lime);transform:rotate(45deg);flex:none;opacity:.8}
@@ -975,7 +975,7 @@ h3{font-weight:800;letter-spacing:-.015em}
 .stat b,.kv b{font:800 clamp(1.8rem,2.6vw,2.4rem)/1 var(--body)!important;letter-spacing:-.02em;color:#fff!important}
 .tc-t b{font:800 clamp(1.6rem,2.4vw,2rem)/1 var(--body)!important;letter-spacing:-.01em}
 .tc-t small{text-transform:none!important;letter-spacing:.01em!important;font-family:var(--body)!important}
-.ft-col h4{font:700 1.02rem/1 var(--body)!important;letter-spacing:.01em}
+.ft-col .fh{font:700 1.02rem/1 var(--body)!important;letter-spacing:.01em}
 .r2-feat blockquote{font:700 clamp(1.5rem,2.6vw,2.2rem)/1.25 var(--body)!important;letter-spacing:-.015em;text-shadow:none!important;max-width:34ch}
 .r2-feat figcaption b{letter-spacing:.02em;text-transform:none}
 .r2-feat .gr-lbl{text-transform:none;letter-spacing:.01em;color:var(--sage)}
@@ -1094,9 +1094,9 @@ h3{font-weight:800;letter-spacing:-.015em}
 /* footer motion (Brad / TK behaviours, Ranger palette) */
 .ft3 .sq a,.ft3 .ci a,.ft-bot a:not(.totop){position:relative;background:linear-gradient(var(--lime),var(--lime)) 0 100%/0 1px no-repeat;padding-bottom:2px;transition:background-size .45s cubic-bezier(.2,.7,.2,1),color .3s}
 .ft3 .sq a:hover,.ft3 .ci a:hover{background-size:100% 1px;color:#fff}
-.ft-col h4{position:relative;border-bottom:1px solid rgba(255,255,255,.1)}
-.ft-col h4::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:0;background:var(--sage);transition:width .9s cubic-bezier(.2,.7,.2,1) .2s}
-.ft-col.vis h4::after,.ft-brand.vis~.ft-col h4::after{width:42px}
+.ft-col .fh{position:relative;border-bottom:1px solid rgba(255,255,255,.1)}
+.ft-col .fh::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:0;background:var(--sage);transition:width .9s cubic-bezier(.2,.7,.2,1) .2s}
+.ft-col.vis h4::after,.ft-brand.vis~.ft-col .fh::after{width:42px}
 .ft3 .sq li,.ft3 .ci li{transition:transform .3s cubic-bezier(.2,.7,.2,1)}
 .ft3 .sq li:hover,.ft3 .ci li:hover{transform:translateX(3px)}
 .ft3 .sq li::before{transition:background .3s}
@@ -1109,7 +1109,7 @@ h3{font-weight:800;letter-spacing:-.015em}
 .ft-lock img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .ft-lock:hover img{transform:translateY(-4px) rotate(-3deg)}
 .tc-ic::after{border-color:rgba(12,14,10,.5)}
-@media (prefers-reduced-motion:reduce){.js .ft-grid>*{opacity:1;transform:none}.ft-col h4::after{width:42px;transition:none}}
+@media (prefers-reduced-motion:reduce){.js .ft-grid>*{opacity:1;transform:none}.ft-col .fh::after{width:42px;transition:none}}
 
 /* round 6g: reviews on TK's anatomy */
 .rvw3{background:#16200f;position:relative;z-index:2;clip-path:polygon(0 0,100% 0,100% calc(100% - 26px),58% calc(100% - 26px),55% 100%,45% 100%,42% calc(100% - 26px),0 calc(100% - 26px));padding-bottom:calc(clamp(3rem,5.5vw,4.6rem) + 26px)}
@@ -1317,7 +1317,7 @@ button.btn{background:transparent;-webkit-appearance:none;appearance:none}
 /* social: solid, tactile tiles */
 .ft3 .soc a,.soc a{border:0;background:rgba(255,255,255,.07);box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
 /* no single-word widows in the footer */
-.ft3 b,.ft3 h4,.ft3 p,.seal b,.seal span{text-wrap:balance}
+.ft3 b,.ft3 .fh,.ft3 p,.seal b,.seal span{text-wrap:balance}
 .ft-bot{justify-content:space-between}
 
 /* ==== minor polish 12-05 ==== */
@@ -1488,6 +1488,10 @@ button.btn{background:transparent;-webkit-appearance:none;appearance:none}
 /* reviews: underline (not highlighter) on a key phrase in the visible preview (Luke 12-05) */
 .r3c .rhl{background:linear-gradient(var(--lime),var(--lime)) 0 100%/0% 2px no-repeat!important;color:#fff!important;padding:0 0 2px!important;transition:background-size .9s cubic-bezier(.2,.7,.2,1)}
 #greviews.hl-on .rhl{background-size:100% 2px!important}
+
+/* footer column titles: h3 for heading order, styled as before */
+/* LCP: hero video sits 4px inside the hero photo so the sharp first photo stays the main paint */
+.hvid{inset:0 0 4px 0!important;height:calc(100% - 4px)!important}
 </style>
 </head>
 <body>
@@ -1934,20 +1938,20 @@ button.btn{background:transparent;-webkit-appearance:none;appearance:none}
         </div>
       </div>
       <nav class="ft-col" aria-label="Services">
-        <h4>Services</h4>
+        <h3 class="fh">Services</h3>
         <ul class="sq">
           <li><a href="#services">Hazardous tree removal</a></li><li><a href="#crane">Crane-assisted removal</a></li><li><a href="#grapple">Grapple saw removal</a></li><li><a href="#services">Trimming &amp; pruning</a></li><li><a href="#services">Palm trimming &amp; removal</a></li><li><a href="#services">Stump grinding</a></li><li><a href="#services">24/7 storm response</a></li><li><a href="#services">Land clearing</a></li><li><a href="#services">HOA &amp; commercial</a></li>
         </ul>
       </nav>
       <div class="ft-col ft-areas">
-        <h4>Areas served</h4>
+        <h3 class="fh">Areas served</h3>
         <p class="grp2"><i class="sw lime"></i>Brevard County</p>
         <ul class="sq two"><li>Melbourne</li><li>Palm Bay</li><li>Satellite Beach</li><li>Viera</li><li>Cocoa</li></ul>
         <p class="grp2"><i class="sw lime"></i>Greater Orlando</p>
         <ul class="sq two"><li>Orlando</li><li>Winter Park</li><li>Maitland</li><li>Oviedo</li><li>Sanford</li><li>Lake Nona</li><li>Dr. Phillips</li><li>Windermere</li><li>Kissimmee</li><li>Celebration</li></ul>
       </div>
       <div class="ft-col">
-        <h4>Contact</h4>
+        <h3 class="fh">Contact</h3>
         <ul class="ci">
           <li><svg><use href="#phone"/></svg><a href="tel:+13213238733">(321) 323-8733</a></li>
           <li><svg viewBox="0 0 24 24"><path fill="currentColor" d="M3 5h18v14H3zm2 2v.5l7 4.6 7-4.6V7zm14 2.9-7 4.6-7-4.6V17h14z"/></svg><a href="mailto:rangertreecare@gmail.com">rangertreecare@gmail.com</a></li>
