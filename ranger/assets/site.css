@@ -1805,3 +1805,7 @@ html.mnav-open .hdr{background:rgba(12,14,10,.97)}
 .sband .wrap::before{background:linear-gradient(180deg,rgba(10,12,8,.38),rgba(10,12,8,.18),rgba(10,12,8,.45))!important}
 /* services band: real waving flag photo from Ranger's own site, cropped (Luke 12-05) */
 .sband::before{background:url(../img/us-flag-waving.webp) 0 42%/cover no-repeat!important;filter:saturate(.85) brightness(.8) contrast(1.05)!important}
+.sband{padding:2.1rem 0!important}
+.sband::before{background-position:0 30%!important;background-size:cover!important;filter:saturate(.9) brightness(.78) contrast(1.08)!important}
+.sband .wrap::before{inset:-2.1rem 0!important;background:linear-gradient(180deg,rgba(10,12,8,.28),rgba(10,12,8,.08) 50%,rgba(10,12,8,.35))!important}
+@media (max-width:700px){.sband{padding:1.3rem 0!important}.sband .wrap::before{inset:-1.3rem 0!important}}
