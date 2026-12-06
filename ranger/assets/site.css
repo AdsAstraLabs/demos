@@ -1875,3 +1875,8 @@ html.mnav-open .hdr{background:rgba(12,14,10,.97)}
 .sband .sb-list a::after{display:none!important}
 @keyframes sbRun{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.sband .sb-list{animation:none}}
+/* first review card: quote marks clear of the text, gap under the headline, card fits its text (Luke 12-05) */
+.r3-feat{margin-top:clamp(1.6rem,3vw,2.2rem)!important;padding:1.4rem 1.7rem 1.3rem 5rem!important;width:fit-content;max-width:min(100%,780px)}
+.r3-feat .r3-qm{left:1.45rem!important;top:1.55rem!important}
+.r3-feat blockquote{max-width:42ch!important}
+@media (max-width:900px){.r3-feat{padding:3.4rem 1.3rem 1.2rem 1.4rem!important;width:auto}.r3-feat .r3-qm{top:1.1rem!important;left:1.4rem!important}}
