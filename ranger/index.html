@@ -37,7 +37,7 @@
 ]}
 </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need to be home during the work?", "acceptedAnswer": {"@type": "Answer", "text": "No. As long as we can reach the job site, you don't need to be there."}}, {"@type": "Question", "name": "How can I pay?", "acceptedAnswer": {"@type": "Answer", "text": "Cash, Zelle, credit card or check."}}, {"@type": "Question", "name": "Are you insured, including workers' comp?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Proof of insurance comes with every proposal."}}, {"@type": "Question", "name": "Can I add work while you're on site?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Plenty of customers add a tree or a stump while we're there, and we adjust as needed."}}, {"@type": "Question", "name": "Do I need a permit to remove a tree in Melbourne?", "acceptedAnswer": {"@type": "Answer", "text": "Often, yes. Many removals in Brevard County need approval first, and the rules depend on where your property sits. We walk you through what your job needs before we start."}}, {"@type": "Question", "name": "My HOA has rules about trees. Can you work with that?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Many coastal neighborhoods around Melbourne have strict HOA rules on tree work. Every proposal comes with the documentation, including proof of insurance, ready to hand to your board."}}, {"@type": "Question", "name": "Do you call 811 before stump grinding?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We call 811 to have underground utilities marked before any stump grinding or root removal."}}, {"@type": "Question", "name": "How should I get my trees ready for hurricane season?", "acceptedAnswer": {"@type": "Answer", "text": "Have them looked at before the storms come. Sandy soil and coastal wind make palms, oaks and pines more likely to fail, so we check for weak limbs, decay and shallow roots, then trim or remove what poses a risk. If a storm does hit, we offer 24/7 emergency service."}}, {"@type": "Question", "name": "How do I get started?", "acceptedAnswer": {"@type": "Answer", "text": "Call us or send the estimate form. We'll take care of the rest."}}]}</script>
-<link rel="stylesheet" href="assets/site.css?v=1206s">
+<link rel="stylesheet" href="assets/site.css?v=1206t">
 <style>.st-path{fill:url(#starG)}</style>
 <link rel="icon" href="favicon-r5.ico" sizes="any">
 <link rel="icon" href="img/icon-32-r5.png" type="image/png" sizes="32x32">
@@ -391,45 +391,66 @@
   </div>
 </section>
 
-<section id="estimate" class="pad light topo-bg on-light slant">
-  <div class="wrap" style="position:relative">
-    <div class="est">
-      <div class="side rv">
-        <span class="kick">Free estimate</span>
-        <h2>Get your free <br>estimate.</h2>
-        <p style="font-size:1.12rem">Tell us about the tree. We'll come out to look and send a detailed estimate, with proof of insurance included.</p>
-        <div class="cta-row"><a class="btn btn-call" href="tel:+13213238733"><svg><use href="#phone"/></svg>Call us at (321) 323-8733</a></div>
-        <div class="hours ch">
-          <div><span>Monday to Saturday</span><b>7&nbsp;AM to 7&nbsp;PM</b></div>
-          <div><span>Storm and emergency</span><b>24/7</b></div>
-          <div><span>Email</span><a href="mailto:rangertreecare@gmail.com" style="color:#fff">rangertreecare@gmail.com</a></div>
-        </div>
-        <figure class="est-photo ch"><img src="img/grapple-saw-truck-outriggers-brevard-800.webp" alt="Ranger grapple saw truck set up on outriggers for a Brevard County removal" loading="lazy" width="800" height="533"><figcaption>Set up, briefed, ready to work.</figcaption></figure>
+<section id="estimate" class="e2 on-dark" aria-labelledby="e2h">
+  <div class="e2-bg" aria-hidden="true"><img src="img/grapple-saw-truck-outriggers-brevard.webp" alt="" loading="lazy" decoding="async"></div>
+  <div class="wrap e2-grid">
+    <div class="e2-side">
+      <span class="kick">Free estimate</span>
+      <h2 id="e2h">Get your free estimate. <em>Proof of insurance included.</em></h2>
+      <p class="e2-lede">Tell us about the tree. A Ranger crew lead comes out to look, then you get a detailed written estimate. No pressure, no obligation.</p>
+      <ul class="e2-trust">
+        <li><img src="img/isa-certified-arborist-s.webp" alt="" width="40" height="40" loading="lazy"><span><b>ISA Certified Arborist</b> on staff, M. David Loats FL-10017A</span></li>
+        <li><span class="e2-ic"><svg><use href="#shield"/></svg></span><span><b>Fully insured</b>, including workers' comp</span></li>
+        <li><span class="e2-ic"><svg><use href="#flagpatch"/></svg></span><span><b>Veteran and Woman Owned</b>, Melbourne since 2022</span></li>
+      </ul>
+      <div class="e2-contact">
+        <a class="e2-call" href="tel:+13213238733"><span class="e2-ic"><svg><use href="#phone"/></svg></span><span><small>Rather talk it through?</small><b>(321) 323-8733</b></span></a>
+        <dl>
+          <div><dt>Monday to Saturday</dt><dd>7&nbsp;AM to 7&nbsp;PM</dd></div>
+          <div><dt>Storm and emergency</dt><dd>24/7</dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:rangertreecare@gmail.com">rangertreecare@gmail.com</a></dd></div>
+        </dl>
       </div>
-      <form class="f ch rv" id="estForm" novalidate>
-        <label>First name<input name="first" autocomplete="given-name" required></label>
-        <label>Last name<input name="last" autocomplete="family-name"></label>
-        <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
-        <label>Email<input name="email" type="email" autocomplete="email"></label>
-        <label class="full">Property address<input name="addr" autocomplete="street-address"></label>
-        <div class="full"><span style="font:600 .92rem/1.2 var(--body);display:block;margin-bottom:.5rem">What do you need?</span>
-          <div class="chips">
-            <label><input type="checkbox" name="svc" value="removal"><span>Tree removal</span></label>
-            <label><input type="checkbox" name="svc" value="crane"><span>Crane or grapple saw</span></label>
-            <label><input type="checkbox" name="svc" value="trim"><span>Trimming</span></label>
-            <label><input type="checkbox" name="svc" value="stump"><span>Stump grinding</span></label>
-            <label><input type="checkbox" name="svc" value="storm"><span>Storm damage</span></label>
-            <label><input type="checkbox" name="svc" value="land"><span>Land clearing</span></label>
-          </div>
-        </div>
-        <label class="full">Tell us about the tree<textarea name="msg" placeholder="Type of tree, where it is, anything it's close to"></textarea></label>
-        <div class="full sub">
-          <button class="btn btn-call" type="submit"><svg><use href="#clip"/></svg>Send my request</button>
-          <span class="note">Demo form. On the live site this goes straight to Ranger's office.</span>
-        </div>
-        <div class="ok" id="ok"><b>Request received.</b> In the live build this lands with the Ranger office and you get a confirmation text.</div>
-      </form>
     </div>
+    <form class="e2-form" id="estForm" novalidate>
+      <div class="e2-fh">
+        <p class="e2-ft">Request your estimate</p>
+        <p class="e2-fs">Takes about a minute.</p>
+      </div>
+      <fieldset>
+        <legend><span>1</span>You</legend>
+        <div class="e2-row">
+          <label class="e2-f"><input name="first" autocomplete="given-name" required placeholder=" "><span>First name</span></label>
+          <label class="e2-f"><input name="last" autocomplete="family-name" placeholder=" "><span>Last name</span></label>
+        </div>
+        <div class="e2-row">
+          <label class="e2-f"><input name="phone" type="tel" autocomplete="tel" required placeholder=" "><span>Phone</span></label>
+          <label class="e2-f"><input name="email" type="email" autocomplete="email" placeholder=" "><span>Email</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend><span>2</span>The property</legend>
+        <label class="e2-f"><input name="addr" autocomplete="street-address" placeholder=" "><span>Property address</span></label>
+      </fieldset>
+      <fieldset>
+        <legend><span>3</span>The job</legend>
+        <div class="e2-chips" role="group" aria-label="What do you need?">
+          <label><input type="checkbox" name="svc" value="removal"><span>Tree removal</span></label>
+          <label><input type="checkbox" name="svc" value="crane"><span>Crane or grapple saw</span></label>
+          <label><input type="checkbox" name="svc" value="trim"><span>Trimming</span></label>
+          <label><input type="checkbox" name="svc" value="palm"><span>Palms</span></label>
+          <label><input type="checkbox" name="svc" value="stump"><span>Stump grinding</span></label>
+          <label><input type="checkbox" name="svc" value="storm"><span>Storm damage</span></label>
+          <label><input type="checkbox" name="svc" value="land"><span>Land clearing</span></label>
+          <label><input type="checkbox" name="svc" value="hoa"><span>HOA or commercial</span></label>
+        </div>
+        <label class="e2-f e2-ta"><textarea name="msg" placeholder=" "></textarea><span>Tell us about the tree: type, where it is, what it's close to</span></label>
+        <label class="e2-up"><input type="file" name="photos" accept="image/*" multiple><span class="e2-ic"><svg><use href="#clip"/></svg></span><span><b>Add photos</b> of the tree (optional). They help us plan the right equipment.</span></label>
+      </fieldset>
+      <button class="btn btn-call e2-go" type="submit"><svg><use href="#clip"/></svg>Send my request</button>
+      <p class="e2-note">Free and no obligation. Demo form: on the live site this goes straight to Ranger's office.</p>
+      <div class="ok" id="ok"><b>Request received.</b> In the live build this lands with the Ranger office and you get a confirmation text.</div>
+    </form>
   </div>
 </section>
 
@@ -537,6 +558,6 @@
   <a class="btn btn-est" href="#estimate"><svg><use href="#clip"/></svg>Free estimate</a>
 </div>
 
-<script src="assets/site.js?v=1206s" defer></script>
+<script src="assets/site.js?v=1206t" defer></script>
 </body>
 </html>
