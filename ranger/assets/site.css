@@ -1799,3 +1799,7 @@ html.mnav-open .hdr{background:rgba(12,14,10,.97)}
 .sb-l{padding:.5rem .7rem!important;font-size:.76rem!important}
 .sband{padding:1.05rem 0}
 @media (min-width:1101px) and (max-width:1320px){.sb-list i{display:none}}
+/* services band: real flag image (cloth), cropped (Luke 12-05) */
+.sband::after{display:none!important}
+.sband::before{background:url(../img/us-flag-cloth.svg) 0 38%/max(100%,1500px) auto no-repeat!important;filter:saturate(.78) brightness(.82) contrast(1.05)}
+.sband .wrap::before{background:linear-gradient(180deg,rgba(10,12,8,.38),rgba(10,12,8,.18),rgba(10,12,8,.45))!important}
