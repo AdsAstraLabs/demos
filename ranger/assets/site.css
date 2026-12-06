@@ -1817,3 +1817,9 @@ html.mnav-open .hdr{background:rgba(12,14,10,.97)}
 @media (max-width:700px){.sband{padding:1.9rem 0!important}}
 /* Google G circles: dark mode everywhere (Luke 12-05) */
 .gbig .gw,.gcirc,.gbadge .gc,.gcirc.sm{background:radial-gradient(circle at 35% 30%,#2a3122,#0f120c 70%)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 0 0 1px rgba(255,255,255,.16),0 4px 12px rgba(0,0,0,.55)!important}
+/* flag: zoomed out, bleeding down behind the top of the reviews, fading out (Luke 12-05) */
+.sband{padding:2.1rem 0!important;overflow:visible}
+.sband::before{inset:0 0 -360px 0!important;background:url(../img/us-flag-waving.webp) 0 0/100% auto no-repeat!important;filter:saturate(.95) brightness(.85) contrast(1.06)!important;-webkit-mask-image:linear-gradient(180deg,#000 0,#000 30%,rgba(0,0,0,.55) 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 0,#000 30%,rgba(0,0,0,.55) 55%,transparent 100%)}
+#reviews>.wrap{position:relative;z-index:4}
+@media (max-width:900px){.sband::before{background-size:auto 520px!important;inset:0 0 -300px 0!important}}
+@media (max-width:700px){.sband{padding:1.3rem 0!important}}
