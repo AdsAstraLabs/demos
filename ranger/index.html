@@ -1484,6 +1484,10 @@ button.btn{background:transparent;-webkit-appearance:none;appearance:none}
 .safe{align-content:center!important;padding:1.3rem 1.5rem!important}
 @media (max-width:1100px){.arb2{grid-template-columns:150px minmax(0,1fr)!important}}
 @media (max-width:560px){.arb2{grid-template-columns:1fr!important}.arb-ph{width:180px!important}}
+
+/* reviews: underline (not highlighter) on a key phrase in the visible preview (Luke 12-05) */
+.r3c .rhl{background:linear-gradient(var(--lime),var(--lime)) 0 100%/0% 2px no-repeat!important;color:#fff!important;padding:0 0 2px!important;transition:background-size .9s cubic-bezier(.2,.7,.2,1)}
+#greviews.hl-on .rhl{background-size:100% 2px!important}
 </style>
 </head>
 <body>
@@ -2027,7 +2031,7 @@ const GR={"count": 123, "rating": 5, "checkedOn": "2026-12-05", "source": "Hand-
 const AVC=['#0f8a73','#b0255c','#c2611d','#2d5fa8','#7a4f9c','#5a5f1a','#4b6b2a','#1f6f8b','#8a3b2e','#2e3a22'];
 const esc=t=>t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const gstar='<svg><use href="#star"/></svg>'.repeat(5);
-const HL={liz:"absolutely the company we trusted the most",deborah:"left the site spotless",connie:"the clean up was superb",dwight:"their veteran status is what attracted me",melissa:"from a tight spot",bill:"exceptionally professional",kram:"the premium tree service",greg:"adapt and over come",karyl:"honor the original price"};
+const HL={liz:"four different tree companies",deborah:"handled everything professionally",connie:"absolutely amazing",dwight:"their veteran status is what attracted me",melissa:"very professional",bill:"exceptionally professional",kram:"the premium tree service",greg:"adapt and over come",karyl:"honor the original price"};
 const hl=(id,t)=>{const k=HL[id];return k&&t.includes(k)?t.replace(k,'<mark class="rhl">'+k+'</mark>'):t};
 const gcard=(r,i)=>'<article class="r3c"><div class="r3s"><span class="gcirc sm"><svg><use href="#G"/></svg></span><span class="stars gold">'+gstar+'</span></div><p class="tx">'+hl(r.id,esc(r.text).replace(/\n/g,' '))+'</p><button type="button" class="more" hidden>Read more</button><p class="r3n"><b>'+esc(r.name)+'</b><em>Google review · '+r.age+'</em></p></article>';
 $('#greviews').innerHTML=GR.reviews.filter(r=>r.id!=='ja').slice(0,6).map(gcard).join('');
