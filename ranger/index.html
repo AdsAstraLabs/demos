@@ -1284,6 +1284,15 @@ h3{font-weight:800;letter-spacing:-.015em}
 button.btn{background:transparent;-webkit-appearance:none;appearance:none}
 #estForm .sub .btn{font-size:1.12rem;padding:1.15rem 2.2rem 1.1rem;--cut:16px;min-width:min(100%,320px);justify-content:center}
 @media (max-width:760px){#estForm .sub .btn{width:100%}}
+
+/* estimate: fill the side column so there's no dead space beside the form (Luke 12-05) */
+.est{align-items:stretch}
+.est .side{display:flex;flex-direction:column;gap:1.3rem}
+.est-photo{position:relative;margin:0;flex:1 1 auto;min-height:200px;overflow:hidden;clip-path:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px);filter:drop-shadow(0 8px 16px rgba(28,36,20,.22))}
+.est-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.est-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(10,12,8,.75))}
+.est-photo figcaption{position:absolute;left:1.1rem;bottom:.9rem;z-index:1;color:#fff;font:600 1rem/1.2 var(--body)}
+@media (max-width:760px){.est-photo{min-height:220px;flex:none}}
 </style>
 </head>
 <body>
@@ -1639,6 +1648,7 @@ button.btn{background:transparent;-webkit-appearance:none;appearance:none}
           <div><span>Storm and emergency</span><b>24/7</b></div>
           <div><span>Email</span><a href="mailto:rangertreecare@gmail.com" style="color:#fff">rangertreecare@gmail.com</a></div>
         </div>
+        <figure class="est-photo ch"><img src="img/grapple-saw-truck-outriggers-brevard-800.webp" alt="Ranger grapple saw truck set up on outriggers for a Brevard County removal" loading="lazy" width="800" height="533"><figcaption>Set up, briefed, ready to work.</figcaption></figure>
       </div>
       <form class="f ch rv" id="estForm" novalidate>
         <label>First name<input name="first" autocomplete="given-name" required></label>
