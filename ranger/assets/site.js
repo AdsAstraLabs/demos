@@ -195,7 +195,7 @@ addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});upd()})
   const cards=()=>[...g.querySelectorAll('.r3c')];
   const per=()=>{const c=cards()[0];return c?Math.max(1,Math.round(g.clientWidth/(c.getBoundingClientRect().width+parseFloat(getComputedStyle(g).columnGap||0)))):1};
   const upd=()=>{const n=cards().length,p=per(),max=g.scrollWidth-g.clientWidth;const first=Math.min(n-p,Math.round(g.scrollLeft/(max||1)*(n-p)))+1;
-    pv.disabled=g.scrollLeft<4;nx.disabled=g.scrollLeft>max-4;bar.style.width=(p/n*100)+'%';bar.style.transform='translateX('+((first-1)/p*100)+'%)';ct.textContent=first+'–'+Math.min(n,first+p-1)+' of '+n};
+    pv.disabled=g.scrollLeft<4;nx.disabled=g.scrollLeft>max-4;bar.style.width=(p/n*100)+'%';bar.style.transform='translateX('+((first-1)/p*100)+'%)';ct.textContent=(p>1?first+'–'+Math.min(n,first+p-1):first)+' of '+n};
   const step=d=>{const c=cards()[0];if(!c)return;g.scrollBy({left:d*(c.getBoundingClientRect().width+parseFloat(getComputedStyle(g).columnGap||0))*per(),behavior:'smooth'})};
   pv.addEventListener('click',()=>step(-1));nx.addEventListener('click',()=>step(1));
   g.addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});addEventListener('resize',upd);setTimeout(upd,300);upd();
@@ -204,5 +204,20 @@ addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});upd()})
 /* services slider: duplicate the list once for a seamless loop */
 (function(){const l=document.querySelector('.sband .sb-list');if(!l||l.dataset.dup)return;l.dataset.dup=1;[...l.children].forEach(li=>{const c=li.cloneNode(true);c.setAttribute('aria-hidden','true');c.querySelectorAll('a').forEach(a=>a.tabIndex=-1);l.appendChild(c)})})();
 
-/* services slider: duplicate the list once for a seamless loop */
-(function(){const l=document.querySelector('.sband .sb-list');if(!l||l.dataset.dup)return;l.dataset.dup=1;[...l.children].forEach(li=>{const c=li.cloneNode(true);c.setAttribute('aria-hidden','true');c.querySelectorAll('a').forEach(a=>a.tabIndex=-1);l.appendChild(c)})})();
+/* in-page anchors: content-visibility placeholders make native jumps land in the wrong place.
+   Render everything before the jump, offset by the live header, then correct once after it settles. */
+(function(){
+const R=document.documentElement,RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const off=()=>{const h=document.querySelector('.hdr');return (h?Math.max(0,h.getBoundingClientRect().bottom):70)+8};
+const go=(t,smooth)=>{R.classList.add('cvx');
+  const y=()=>Math.max(0,t.getBoundingClientRect().top+scrollY-off());
+  scrollTo({top:y(),behavior:smooth&&!RM?'smooth':'auto'});
+  let n=0;const fix=()=>{const d=y()-scrollY;if(Math.abs(d)>3&&n++<3)scrollTo({top:y(),behavior:'auto'})};
+  setTimeout(fix,smooth&&!RM?900:60);setTimeout(fix,1500)};
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href*="#"]');if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey)return;
+  const u=new URL(a.href,location.href);if(u.origin+u.pathname!==location.origin+location.pathname||!u.hash||u.hash==='#top')return;
+  let t;try{t=document.querySelector(decodeURIComponent(u.hash))}catch(_){return}if(!t)return;
+  e.preventDefault();history.pushState(null,'',u.hash);go(t,true)});
+if(location.hash&&location.hash!=='#top'){let t;try{t=document.querySelector(decodeURIComponent(location.hash))}catch(_){}
+  if(t){const run=()=>go(t,false);document.readyState==='complete'?run():addEventListener('load',run)}}
+})();

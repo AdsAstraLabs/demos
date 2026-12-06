@@ -1484,10 +1484,12 @@ html.mnav-open .hdr{background:rgba(12,14,10,.97)}
 .nav a{white-space:nowrap}
 @media (max-width:1219px){.nav{display:none}.mnav-btn{display:flex}}
 /* ===== r12: inner pages (about, careers, blog) ===== */
-.brand-static{display:flex;align-items:center;gap:.55rem;height:46px;margin-right:auto;flex:none;text-decoration:none}
-.brand-static img{height:44px;width:auto}
-.brand-static span{display:grid;font:400 1.42rem/.86 var(--disp);letter-spacing:.03em;color:#f5f2e8}
-@media (max-width:700px){.brand-static{height:34px}.brand-static img{height:34px}.brand-static span{font-size:1.12rem}}
+/* inner-page header mark matches the docked home mark: same climber size, regular-weight Bebas (no faux bold), tight gap */
+.brand-static{display:flex;align-items:center;gap:3px;height:46px;margin-right:auto;flex:none;text-decoration:none}
+.brand-static img{height:61px;width:auto}
+.brand-static span{display:grid;font:400 1.53rem/.86 var(--disp);letter-spacing:.015em;color:#f5f2e8}
+.brand-static b{font-weight:400}
+@media (max-width:700px){.brand-static{height:34px;gap:2px}.brand-static img{height:45px}.brand-static span{font-size:1.09rem}}
 .nav a[aria-current="page"]{opacity:1}.nav a[aria-current="page"]::after{right:0;background:var(--sage)}
 .crumbs{display:flex;flex-wrap:wrap;gap:.35rem .55rem;align-items:center;margin:0 0 1.1rem;padding:0;list-style:none;font:500 .88rem/1.3 var(--body);color:#b9bcae}
 .crumbs li+li::before{content:"/";margin-right:.55rem;color:rgba(255,255,255,.3)}
@@ -1644,7 +1646,9 @@ html.mnav-open .hdr{background:rgba(12,14,10,.97)}
 .upd{font-size:.92rem;color:#5b5f4f;margin-top:1.2rem}
 .byline{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.1rem;margin-top:1.2rem;font-size:.94rem;color:#b9bcae}
 .byline b{color:#fff;font-weight:700}
-.byline>span+span::before{content:"";display:inline-block;width:4px;height:4px;background:var(--sage);margin-right:1.1rem;vertical-align:middle}
+/* separator dot lives in the gap and is clipped when an item wraps to a new line */
+.byline{overflow:hidden}.byline>span{position:relative}
+.byline>span+span::before{content:"";position:absolute;left:calc(-.55rem - 2px);top:calc(50% - 2px);width:4px;height:4px;background:var(--sage)}
 .aside{position:sticky;top:calc(var(--hh) + var(--ab,0px) + 1.2rem);display:grid;gap:1rem}
 .toc{padding:1.2rem 1.2rem 1rem;background:#fbf9f2;box-shadow:inset 0 1px 0 #fff,0 1px 2px rgba(28,36,20,.12),0 16px 30px rgba(28,36,20,.12)}
 .toc b{display:block;font:700 .82rem/1 var(--body);letter-spacing:.06em;text-transform:uppercase;color:#4f5a40;margin-bottom:.7rem}
@@ -1965,3 +1969,10 @@ html.mnav-open .hdr{background:rgba(12,14,10,.97)}
 #mission~section,#services,#crane,#commercial,#standards,#faq,#estimate,#area{content-visibility:auto;contain-intrinsic-size:auto 900px}
 /* blur only where it's cheap */
 .gbig{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:rgba(12,14,10,.78)!important}
+/* anchor jumps (site.js adds .cvx): render every section so offsets are real */
+html.cvx #mission~section,html.cvx #services,html.cvx #crane,html.cvx #commercial,html.cvx #standards,html.cvx #faq,html.cvx #estimate,html.cvx #area{content-visibility:visible}
+.nw{white-space:nowrap}
+/* blog hub hero: headline left, intro right (same as the home section headers), no empty half */
+@media (min-width:1000px){.bhub-hd{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(2rem,4vw,4rem);align-items:end}.bhub-hd .lede{margin:0 0 .35rem}}
+/* open menu: the flying hero logo must not paint over (or swallow taps on) the menu panel */
+html.mnav-open .fly{opacity:0!important;visibility:hidden;pointer-events:none;transition:opacity .15s}
