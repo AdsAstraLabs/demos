@@ -1948,3 +1948,8 @@ html.mnav-open .hdr{background:rgba(12,14,10,.97)}
 #crane .press .lg{padding:1rem 1.2rem!important}
 #crane .press .lg img{height:clamp(60px,6.4vw,86px)!important}
 @media (max-width:899px){#crane .press .lg img{height:48px!important}}
+/* hero rope: one continuous line into the climber's own rope while he lowers (Luke 12-05) */
+.hrope2{left:calc(32.2% - 1px)!important;bottom:97%!important;width:2px!important;background:linear-gradient(180deg,rgba(201,212,170,0) 0%,rgba(201,212,170,.85) 30%,#c9d4aa 100%)!important;box-shadow:none!important;transform:none!important;animation:ropeDrop 1.2s cubic-bezier(.22,.9,.3,1.04) 0s both,ropeReel .9s cubic-bezier(.6,0,.4,1) 1.6s both!important;transform-origin:50% 100%}
+@keyframes ropeDrop{from{translate:0 -82vh}to{translate:0 0}}
+@keyframes ropeReel{from{scale:1 1}to{scale:1 0}}
+.mark img{animation:rapIn 1.2s cubic-bezier(.22,.9,.3,1.04) 0s both!important}
