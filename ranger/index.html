@@ -1431,6 +1431,14 @@ button.btn{background:transparent;-webkit-appearance:none;appearance:none}
 @media (max-width:700px){.tbar{gap:.55rem .9rem}.tbar .hb{flex:1 1 45%}.tbar .hi{width:32px;height:32px}.gbig{flex:1 1 100%;justify-content:center}}
 @media (prefers-reduced-motion:reduce){.tbar .hi::after,.gbig .st i{animation:none}}
 .nav a+a::before{content:"|";position:absolute;left:-1.05em;top:50%;transform:translateY(-55%);color:rgba(255,255,255,.3);font-weight:400;pointer-events:none}
+
+/* ==== hero climber rappels in on a rope on load, then the rope reels back up into him (Luke 12-05) ==== */
+.mark img{animation:rapIn 1.5s cubic-bezier(.22,.9,.3,1.04) .15s both!important}
+.hrope2{position:absolute;left:30.5%;bottom:94%;width:2px;height:85vh;background:linear-gradient(180deg,rgba(236,230,211,0) 0%,rgba(236,230,211,.9) 35%,#e9e4cf 100%);box-shadow:0 0 6px rgba(0,0,0,.4);transform-origin:50% 100%;animation:ropeIn 2.9s cubic-bezier(.22,.9,.3,1) .15s both;pointer-events:none}
+@keyframes rapIn{0%{transform:translateY(-82vh)}100%{transform:none}}
+@keyframes ropeIn{0%{transform:translateY(-82vh) scaleY(1)}52%{transform:translateY(0) scaleY(1)}66%{transform:translateY(0) scaleY(1)}100%{transform:translateY(0) scaleY(0)}}
+.fly .hrope2{display:none}
+@media (prefers-reduced-motion:reduce){.mark img{animation:none!important}.hrope2{display:none}}
 </style>
 </head>
 <body>
@@ -1475,7 +1483,7 @@ button.btn{background:transparent;-webkit-appearance:none;appearance:none}
   <div class="wrap">
     <div class="hero-in">
       <div class="lockup" aria-label="Ranger Tree Care">
-        <div class="mark"><img src="img/ranger-climber-sage.webp" alt="Ranger Tree Care climber logo" width="370" height="664" fetchpriority="high"></div>
+        <div class="mark"><i class="hrope2" aria-hidden="true"></i><img src="img/ranger-climber-sage.webp" alt="Ranger Tree Care climber logo" width="370" height="664" fetchpriority="high"></div>
         <div class="wm">
           <b class="w1"><span>RANGER</span></b>
           <b class="w2"><span>TREE CARE</span></b>
