@@ -1492,6 +1492,12 @@ button.btn{background:transparent;-webkit-appearance:none;appearance:none}
 /* footer column titles: h3 for heading order, styled as before */
 /* LCP: hero video sits 4px inside the hero photo so the sharp first photo stays the main paint */
 .hvid{inset:0 0 4px 0!important;height:calc(100% - 4px)!important}
+
+/* footer: hover underline on every item, not just services (Luke 12-05) */
+.ft3 .ft-areas .sq a,.ft3 .ci a,.ft3 .ci li>span{position:relative;color:#c9cbbd;text-decoration:none;background:linear-gradient(var(--lime),var(--lime)) 0 100%/0 1px no-repeat;padding-bottom:2px;transition:background-size .45s cubic-bezier(.2,.7,.2,1),color .3s}
+.ft3 .ci a{color:#fff}
+.ft3 .ft-areas .sq li:hover a,.ft3 .ci li:hover a,.ft3 .ci li:hover>span{background-size:100% 1px;color:#fff}
+.ft3 .sq li:hover a{background-size:100% 1px}
 </style>
 </head>
 <body>
@@ -1946,9 +1952,9 @@ button.btn{background:transparent;-webkit-appearance:none;appearance:none}
       <div class="ft-col ft-areas">
         <h3 class="fh">Areas served</h3>
         <p class="grp2"><i class="sw lime"></i>Brevard County</p>
-        <ul class="sq two"><li>Melbourne</li><li>Palm Bay</li><li>Satellite Beach</li><li>Viera</li><li>Cocoa</li></ul>
+        <ul class="sq two"><li><a href="#area">Melbourne</a></li><li><a href="#area">Palm Bay</a></li><li><a href="#area">Satellite Beach</a></li><li><a href="#area">Viera</a></li><li><a href="#area">Cocoa</a></li></ul>
         <p class="grp2"><i class="sw lime"></i>Greater Orlando</p>
-        <ul class="sq two"><li>Orlando</li><li>Winter Park</li><li>Maitland</li><li>Oviedo</li><li>Sanford</li><li>Lake Nona</li><li>Dr. Phillips</li><li>Windermere</li><li>Kissimmee</li><li>Celebration</li></ul>
+        <ul class="sq two"><li><a href="#area">Orlando</a></li><li><a href="#area">Winter Park</a></li><li><a href="#area">Maitland</a></li><li><a href="#area">Oviedo</a></li><li><a href="#area">Sanford</a></li><li><a href="#area">Lake Nona</a></li><li><a href="#area">Dr. Phillips</a></li><li><a href="#area">Windermere</a></li><li><a href="#area">Kissimmee</a></li><li><a href="#area">Celebration</a></li></ul>
       </div>
       <div class="ft-col">
         <h3 class="fh">Contact</h3>
@@ -1956,7 +1962,7 @@ button.btn{background:transparent;-webkit-appearance:none;appearance:none}
           <li><svg><use href="#phone"/></svg><a href="tel:+13213238733">(321) 323-8733</a></li>
           <li><svg viewBox="0 0 24 24"><path fill="currentColor" d="M3 5h18v14H3zm2 2v.5l7 4.6 7-4.6V7zm14 2.9-7 4.6-7-4.6V17h14z"/></svg><a href="mailto:rangertreecare@gmail.com">rangertreecare@gmail.com</a></li>
           <li><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm1-13h-2v6l5 3 1-1.7-4-2.3z"/></svg><span>Mon to Sat, 7&nbsp;am to 7&nbsp;pm</span></li>
-          <li><svg><use href="#bolt"/></svg><span><b>24/7</b> storm and emergency</span></li>
+          <li><svg><use href="#bolt"/></svg><a href="tel:+13213238733"><b>24/7</b> storm and emergency</a></li>
         </ul>
         <div class="seal"><img class="isa-big" src="img/isa-certified-arborist.webp" alt="ISA Certified Arborist" width="664" height="1084" loading="lazy"><span><b>ISA Certified Arborist on staff</b><small>M. David Loats, FL-10017A. Fully insured, incl. workers' comp</small></span></div>
       </div>
