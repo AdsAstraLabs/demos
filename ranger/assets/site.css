@@ -1744,3 +1744,8 @@ html.mnav-open .hdr{background:rgba(12,14,10,.97)}
 .r3-nav .bar{flex:1;max-width:220px;height:2px;background:rgba(255,255,255,.15);position:relative;overflow:hidden}
 .r3-nav .bar i{position:absolute;left:0;top:0;bottom:0;width:50%;background:var(--lime);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
 .r3-nav .ct{font:600 .88rem/1 var(--body);color:#c9c6b6;min-width:6.5em}
+/* hero ISA badge: the real seal, bigger and crisp, no squeezed white tile (Luke 12-05) */
+.tbar .hi.isa{width:auto!important;height:50px!important;padding:0!important;background:none!important;box-shadow:none!important;clip-path:none!important;overflow:visible!important;filter:drop-shadow(0 3px 6px rgba(0,0,0,.55)) drop-shadow(0 0 1px rgba(255,255,255,.25))}
+.tbar .hi.isa img{height:100%!important;width:auto!important;display:block;image-rendering:auto}
+.tbar .hi.isa::after{display:none!important}
+@media (max-width:700px){.tbar .hi.isa{height:42px!important}}
