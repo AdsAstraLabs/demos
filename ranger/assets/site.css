@@ -1721,3 +1721,6 @@ html.mnav-open .hdr{background:rgba(12,14,10,.97)}
   .hero .cta-row .btn{justify-content:center;min-width:0;padding-left:.6rem;padding-right:.6rem;font-size:.95rem}
 }
 @media (max-width:700px){.wm .tg{width:auto!important;max-width:100%;white-space:normal;text-wrap:balance;font-size:.74rem!important;letter-spacing:.08em!important;line-height:1.3}.wm{min-width:0}}
+/* climber: bigger and sitting higher (Luke 12-05) */
+.hero .mark,.fly .mark{height:calc(clamp(140px,30vh,290px)*1.45)!important;margin-top:calc(clamp(140px,30vh,290px)*-.34)!important;margin-bottom:calc(clamp(140px,30vh,290px)*-.11)!important}
+@media (max-width:700px){.hero .mark,.fly .mark{height:172px!important;margin-top:-36px!important;margin-bottom:-18px!important}}
