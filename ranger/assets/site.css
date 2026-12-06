@@ -1749,3 +1749,6 @@ html.mnav-open .hdr{background:rgba(12,14,10,.97)}
 .tbar .hi.isa img{height:100%!important;width:auto!important;display:block;image-rendering:auto}
 .tbar .hi.isa::after{display:none!important}
 @media (max-width:700px){.tbar .hi.isa{height:42px!important}}
+.tbar .hi.isa{display:block!important;flex:none!important;width:31px!important;height:50px!important}
+.tbar .hi.isa img{height:50px!important;width:31px!important;max-width:none;object-fit:contain}
+@media (max-width:700px){.tbar .hi.isa{width:26px!important;height:42px!important}.tbar .hi.isa img{height:42px!important;width:26px!important}}
