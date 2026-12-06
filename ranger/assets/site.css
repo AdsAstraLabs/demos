@@ -2107,3 +2107,6 @@ footer .btn-call:hover{color:var(--ink)!important}
 .e2-g:hover{transform:scale(.92) translateY(-2px)}
 @media (max-width:999px){.e2-bg::after{background:linear-gradient(180deg,rgba(13,17,10,.45) 0,rgba(13,17,10,.82) 22%,#0d110a 40%)}}
 @media (max-width:999px){.e2-grid{display:flex;flex-direction:column;gap:1.5rem}.e2-side{display:contents}.e2-side>.kick{order:1}.e2 h2{order:2;margin:0}.e2-lede{order:3}.e2-form{order:4;margin-top:.5rem}.e2-steps{order:5;margin-top:1.2rem}.e2-arb{order:6}.e2-badges{order:7}.e2-side>.e2-call{order:8}}
+
+/* 12-06 perf: on phones the faint topo texture was the LCP element of every inner page; drop it there */
+@media (max-width:700px){.ph::before{background:none!important}}
