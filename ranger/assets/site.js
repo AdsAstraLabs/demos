@@ -185,3 +185,18 @@ const upd=()=>{let k=0;const y=(parseInt(getComputedStyle(document.documentEleme
 addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});upd()})();
 /* r12: careers role buttons preselect the position */
 (function(){const sel=document.getElementById('posSel');if(!sel)return;document.querySelectorAll('[data-role]').forEach(b=>b.addEventListener('click',()=>{sel.value=b.dataset.role}))})();
+
+/* reviews row: arrows + progress (Luke 12-05) */
+(function(){const g=document.getElementById('greviews');if(!g)return;
+  const arr='<svg viewBox="0 0 24 24"><path fill="currentColor" d="M13.3 5.3 12 6.6 16.4 11H4v2h12.4L12 17.4l1.3 1.3L20 12z"/></svg>';
+  const nav=document.createElement('div');nav.className='r3-nav';
+  nav.innerHTML='<button type="button" class="pv" aria-label="Previous reviews" style="transform:scaleX(-1)">'+arr+'</button><button type="button" class="nx" aria-label="Next reviews">'+arr+'</button><span class="bar" aria-hidden="true"><i></i></span><span class="ct"></span>';
+  g.after(nav);const pv=nav.querySelector('.pv'),nx=nav.querySelector('.nx'),bar=nav.querySelector('.bar i'),ct=nav.querySelector('.ct');
+  const cards=()=>[...g.querySelectorAll('.r3c')];
+  const per=()=>{const c=cards()[0];return c?Math.max(1,Math.round(g.clientWidth/(c.getBoundingClientRect().width+parseFloat(getComputedStyle(g).columnGap||0)))):1};
+  const upd=()=>{const n=cards().length,p=per(),max=g.scrollWidth-g.clientWidth;const first=Math.min(n-p,Math.round(g.scrollLeft/(max||1)*(n-p)))+1;
+    pv.disabled=g.scrollLeft<4;nx.disabled=g.scrollLeft>max-4;bar.style.width=(p/n*100)+'%';bar.style.transform='translateX('+((first-1)/p*100)+'%)';ct.textContent=first+'–'+Math.min(n,first+p-1)+' of '+n};
+  const step=d=>{const c=cards()[0];if(!c)return;g.scrollBy({left:d*(c.getBoundingClientRect().width+parseFloat(getComputedStyle(g).columnGap||0))*per(),behavior:'smooth'})};
+  pv.addEventListener('click',()=>step(-1));nx.addEventListener('click',()=>step(1));
+  g.addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});addEventListener('resize',upd);setTimeout(upd,300);upd();
+})();
