@@ -1803,3 +1803,5 @@ html.mnav-open .hdr{background:rgba(12,14,10,.97)}
 .sband::after{display:none!important}
 .sband::before{background:url(../img/us-flag-cloth.svg) 0 38%/max(100%,1500px) auto no-repeat!important;filter:saturate(.78) brightness(.82) contrast(1.05)}
 .sband .wrap::before{background:linear-gradient(180deg,rgba(10,12,8,.38),rgba(10,12,8,.18),rgba(10,12,8,.45))!important}
+/* services band: real waving flag photo from Ranger's own site, cropped (Luke 12-05) */
+.sband::before{background:url(../img/us-flag-waving.webp) 0 42%/cover no-repeat!important;filter:saturate(.85) brightness(.8) contrast(1.05)!important}
