@@ -1985,3 +1985,9 @@ html.mnav-open .fly{opacity:0!important;visibility:hidden;pointer-events:none;tr
 .ft-find a svg{width:16px;height:16px;flex:none}
 @media (max-width:700px){.ft-find{gap:.9rem}.ft-find a{padding:.5rem .65rem;font-size:.84rem}}
 .ft-find{justify-content:space-between}
+/* footer CTA tiles keep their own colours on hover (the blanket footer a:hover lime made the call tile all green) */
+footer .tapcall,footer .tapcall:hover{color:var(--ink)!important}
+footer .tapcall:hover{filter:brightness(1.05);box-shadow:0 16px 30px -14px rgba(160,200,0,.45)}
+footer .tapcall:hover .tc-ic{color:var(--lime)!important}
+footer .btn:hover{color:var(--fg)!important}
+footer .btn-call:hover{color:var(--ink)!important}
