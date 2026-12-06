@@ -1208,9 +1208,9 @@ h3{font-weight:800;letter-spacing:-.015em}
 .com-grid li{padding:.85rem 1rem;border:1px solid rgba(255,255,255,.1);border-top:2px solid var(--sage);background:linear-gradient(165deg,rgba(255,255,255,.05),rgba(255,255,255,.015));display:grid;gap:.25rem}
 .com-grid b{color:#fff;font-size:1rem}
 .com-grid span{color:#b8bbab;font-size:.9rem;line-height:1.45}
-.rope{padding:.9rem 1.1rem;border-left:2px solid var(--lime);background:rgba(255,255,255,.03)}
-.rope b{color:#fff}
-.rope p{margin-top:.3rem;color:#c4c6ba;font-size:.95rem;line-height:1.55}
+.rope-box{padding:.9rem 1.1rem;border-left:2px solid var(--lime);background:rgba(255,255,255,.03)}
+.rope-box b{color:#fff}
+.rope-box p{margin-top:.3rem;color:#c4c6ba;font-size:.95rem;line-height:1.55}
 /* arborist + safety */
 .stds{background:linear-gradient(180deg,#0c0f09,#131a0e)}
 .std-in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(1.2rem,3vw,2.4rem);align-items:stretch}
@@ -1293,6 +1293,18 @@ button.btn{background:transparent;-webkit-appearance:none;appearance:none}
 .est-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(10,12,8,.75))}
 .est-photo figcaption{position:absolute;left:1.1rem;bottom:.9rem;z-index:1;color:#fff;font:600 1rem/1.2 var(--body)}
 @media (max-width:760px){.est-photo{min-height:220px;flex:none}}
+
+/* ==== 12-05 scan fixes ==== */
+.r3c .rhl{background:linear-gradient(rgba(210,253,13,.38),rgba(210,253,13,.38)) 0 90%/0% 34% no-repeat;color:#fff;padding:0 .06em;transition:background-size .9s cubic-bezier(.2,.7,.2,1)}
+#greviews.hl-on .rhl{background-size:100% 34%}
+#greviews.hl-on .r3c:nth-child(2) .rhl{transition-delay:.15s}#greviews.hl-on .r3c:nth-child(3) .rhl{transition-delay:.3s}
+#greviews.hl-on .r3c:nth-child(4) .rhl{transition-delay:.45s}#greviews.hl-on .r3c:nth-child(5) .rhl{transition-delay:.6s}#greviews.hl-on .r3c:nth-child(6) .rhl{transition-delay:.75s}
+@media (min-width:900px){#services .shead{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(2rem,5vw,4rem);align-items:end}#services .shead .kick{grid-column:1/-1}#services .shead p{margin:0}}
+.svc img[src*="hazardous-tree-removal"]{object-position:50% 78%!important}
+.svc img[src*="land-clearing-mulcher"]{object-position:50% 88%!important}
+.arb-isa{position:static;display:block;height:58px;margin:.7rem 0 0;filter:none}
+.strip{padding:0 0 clamp(1rem,2vw,1.6rem)}
+.ft-lock em{white-space:nowrap;letter-spacing:.07em;font-size:.86rem}
 </style>
 </head>
 <body>
@@ -1387,7 +1399,7 @@ button.btn{background:transparent;-webkit-appearance:none;appearance:none}
       </div>
       <aside class="r3-card rv">
         <a class="r3-rate" href="https://maps.google.com/?cid=14013472372393034137" target="_blank" rel="noopener" aria-label="Rated 5.0 out of 5 from 123 Google reviews">
-          <svg class="gG"><use href="#G"/></svg><b class="r3-score">5.0</b><span class="r3-rs"><span class="stars gold twk"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span><span><b data-count="123">123</b> reviews on Google</span></span>
+          <svg class="gG"><use href="#G"/></svg><b class="r3-score">5.0</b><span class="r3-rs"><span class="stars gold twk"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span><span><b>123</b> reviews on Google</span></span>
         </a>
         <div class="r3-cta">
           <a class="btn btn-call" href="tel:+13213238733"><svg><use href="#phone"/></svg>Call (321) 323-8733</a>
@@ -1543,7 +1555,7 @@ button.btn{background:transparent;-webkit-appearance:none;appearance:none}
         <li><b>Business properties</b><span>Trees near buildings, lots and storefronts.</span></li>
         <li><b>Municipal &amp; FEMA</b><span>Contracts fulfilled with full reporting and compliance.</span></li>
       </ul>
-      <div class="rope"><b>Rope access tree work</b><p>For tight, high-risk spots near buildings, parking areas, fences, rooftops and power lines, our trained climbers remove or trim trees with rope access techniques. Precise, controlled cutting with less ground damage.</p></div>
+      <div class="rope-box"><b>Rope access tree work</b><p>For tight, high-risk spots near buildings, parking areas, fences, rooftops and power lines, our trained climbers remove or trim trees with rope access techniques. Precise, controlled cutting with less ground damage.</p></div>
       <div class="cta-row"><a class="btn btn-call" href="tel:+13213238733"><svg><use href="#phone"/></svg>Call (321) 323-8733</a><a class="btn btn-est" href="#estimate"><svg><use href="#clip"/></svg>Request a proposal</a></div>
     </div>
   </div>
@@ -1571,8 +1583,8 @@ button.btn{background:transparent;-webkit-appearance:none;appearance:none}
         </div>
         <div class="kv">
           <div><b>2022</b><span>founded by Adam and Stephanie Brown</span></div>
-          <div><b><span data-count="10">10</span>+</b><span>jobs a week on average</span></div>
-          <div><b><span data-count="123">123</span></b><span>five-star Google reviews</span></div>
+          <div><b>24/7</b><span>storm and emergency response</span></div>
+          <div><b>5.0</b><span>from 123 Google reviews</span></div>
                   </div>
         <div class="sec-cta">
           <a class="btn btn-call" href="tel:+13213238733"><svg><use href="#phone"/></svg>Have a quick chat with us</a>
@@ -1839,10 +1851,15 @@ const GR={"count": 123, "rating": 5, "checkedOn": "2026-12-05", "source": "Hand-
 const AVC=['#0f8a73','#b0255c','#c2611d','#2d5fa8','#7a4f9c','#5a5f1a','#4b6b2a','#1f6f8b','#8a3b2e','#2e3a22'];
 const esc=t=>t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const gstar='<svg><use href="#star"/></svg>'.repeat(5);
-const gcard=(r,i)=>'<article class="r3c"><div class="r3s"><span class="gcirc sm"><svg><use href="#G"/></svg></span><span class="stars gold">'+gstar+'</span></div><p class="tx">'+esc(r.text).replace(/\n/g,' ')+'</p><button type="button" class="more" hidden>Read more</button><p class="r3n"><b>'+esc(r.name)+'</b><em>Google review · '+r.age+'</em></p></article>';
+const HL={liz:"absolutely the company we trusted the most",deborah:"left the site spotless",connie:"the clean up was superb",dwight:"their veteran status is what attracted me",melissa:"from a tight spot",bill:"exceptionally professional",kram:"the premium tree service",greg:"adapt and over come",karyl:"honor the original price"};
+const hl=(id,t)=>{const k=HL[id];return k&&t.includes(k)?t.replace(k,'<mark class="rhl">'+k+'</mark>'):t};
+const gcard=(r,i)=>'<article class="r3c"><div class="r3s"><span class="gcirc sm"><svg><use href="#G"/></svg></span><span class="stars gold">'+gstar+'</span></div><p class="tx">'+hl(r.id,esc(r.text).replace(/\n/g,' '))+'</p><button type="button" class="more" hidden>Read more</button><p class="r3n"><b>'+esc(r.name)+'</b><em>Google review · '+r.age+'</em></p></article>';
 $('#greviews').innerHTML=GR.reviews.filter(r=>r.id!=='ja').slice(0,6).map(gcard).join('');
 const fitMore=()=>$$('#greviews .r3c').forEach(c=>{const t=c.querySelector('.tx'),m=c.querySelector('.more');if(c.classList.contains('open'))return;m.hidden=!(t.scrollHeight>t.clientHeight+2)});
 fitMore();addEventListener('resize',fitMore);if(document.fonts)document.fonts.ready.then(fitMore);
+
+/* review highlighter draws in when the reviews come into view */
+(function(){const g=document.getElementById('greviews');if(!g)return;if(RM){g.classList.add('hl-on');return}const o=new IntersectionObserver(es=>{if(es[0].isIntersecting){g.classList.add('hl-on');o.disconnect()}},{threshold:.2});o.observe(g)})();
 $('#greviews').addEventListener('click',e=>{const m=e.target.closest('.more');if(!m)return;const c=m.closest('.r3c');c.classList.toggle('open');m.textContent=c.classList.contains('open')?'Show less':'Read more'});
 
 /* gallery strip */
@@ -1850,7 +1867,7 @@ const G=[["crane-tree-removal-brevard","Crane removal in a Brevard back yard"],[
 const st=$('#strip');const imgs=G.map(g=>`<img class="ch" src="img/${g[0]}-800.webp" alt="${g[1]}" loading="lazy" height="300">`).join('');st.innerHTML=imgs+imgs;
 
 /* reveals */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{rootMargin:'0px 0px 12% 0px',threshold:0});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{rootMargin:'0px 0px 45% 0px',threshold:0});
 $$('.rv').forEach((el,i)=>{el.style.transitionDelay=((i%4)*.08)+'s';io.observe(el)});
 const wo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){[...e.target.querySelectorAll('.wipe')].forEach((w,i)=>{w.style.transitionDelay=(i*.09)+'s';w.classList.add('vis')});wo.unobserve(e.target)}}),{threshold:.05});
 $$('.mosaic').forEach(m=>wo.observe(m));
