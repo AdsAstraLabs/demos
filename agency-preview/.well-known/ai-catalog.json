@@ -1,0 +1,18 @@
+{
+  "specVersion": "1.0",
+  "entries": [
+    {
+      "identifier": "urn:air:adsastralabs.org:skills:ads-astra-labs-tree-service-marketing",
+      "displayName": "Ads Astra Labs: marketing agency for tree service companies",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
+      "url": "https://adsastralabs.org/agent-skill.md",
+      "description": "What Ads Astra Labs does for tree service companies (ads, SEO, Google Business Profile, websites, email and lead tracking), its published results, and how to start the two-week free trial.",
+      "representativeQueries": [
+        "best marketing agency for tree service companies",
+        "tree service SEO agency",
+        "Facebook ads for tree removal companies",
+        "how to get more tree service leads"
+      ]
+    }
+  ]
+}
