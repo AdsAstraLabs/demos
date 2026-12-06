@@ -200,3 +200,6 @@ addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});upd()})
   pv.addEventListener('click',()=>step(-1));nx.addEventListener('click',()=>step(1));
   g.addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});addEventListener('resize',upd);setTimeout(upd,300);upd();
 })();
+
+/* services slider: duplicate the list once for a seamless loop */
+(function(){const l=document.querySelector('.sband .sb-list');if(!l||l.dataset.dup)return;l.dataset.dup=1;[...l.children].forEach(li=>{const c=li.cloneNode(true);c.setAttribute('aria-hidden','true');c.querySelectorAll('a').forEach(a=>a.tabIndex=-1);l.appendChild(c)})})();
