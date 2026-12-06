@@ -1374,6 +1374,20 @@ button.btn{background:transparent;-webkit-appearance:none;appearance:none}
 .ft-brand .tags{flex-wrap:nowrap;white-space:nowrap}
 .ft-brand .tags li{font-size:.74rem;letter-spacing:0}
 .ft-brand .tags li+li::before{margin:0 .45rem .18em}
+
+/* ==== hero video back (Luke 12-05): real grapple-saw footage, cinematic grade, stills stay as poster/fallback ==== */
+.hvid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 45%;opacity:0;transition:opacity 1.2s ease;z-index:0;filter:contrast(1.08) saturate(.85) brightness(.88)}
+.hvid.on{opacity:1}
+.hshow.vid picture{opacity:0!important;transition:opacity 1.2s ease}
+@media (max-width:700px){.hvid{object-position:50% 50%}}
+/* ==== arborist + safety: no dead space ==== */
+.std-in{align-items:center!important}
+.arb2{grid-template-columns:auto minmax(0,1fr)!important;align-items:center;padding:1.2rem 1.3rem!important;gap:1.3rem!important}
+.arb-ph{width:clamp(150px,14vw,190px)!important}
+.arb-ph>img:first-child{aspect-ratio:4/5!important}
+.arb-isa{height:44px!important;margin-top:.55rem!important}
+.safe{align-content:center!important;padding:1.3rem 1.4rem!important}
+.safe .cta-row{margin-top:.3rem}
 </style>
 </head>
 <body>
@@ -1410,6 +1424,7 @@ button.btn{background:transparent;-webkit-appearance:none;appearance:none}
 <main id="top">
 <section class="hero on-dark" aria-label="Ranger Tree Care">
   <div class="hshow" aria-hidden="true">
+    <video class="hvid" muted playsinline loop autoplay preload="auto" poster="img/hero-crew-crane-planning-1280.webp" width="1280" height="720"><source media="(max-width:700px)" src="media/grapple-saw-tree-removal-melbourne-fl-phone.mp4" type="video/mp4"><source src="media/grapple-saw-tree-removal-melbourne-fl.mp4" type="video/mp4"></video>
     <picture class="on"><source media="(max-width:700px)" srcset="img/hero-crew-crane-planning-phone.webp"><img src="img/hero-crew-crane-planning-1280.webp" srcset="img/hero-crew-crane-planning-1280.webp 1280w, img/hero-crew-crane-planning-1920.webp 1920w" sizes="100vw" alt="" width="1920" height="1280" fetchpriority="high" decoding="async"></picture>
     <picture><source media="(max-width:700px)" srcset="img/hero-crew-cutting-storm-pine-phone.webp"><img src="img/hero-crew-cutting-storm-pine-1920.webp" alt="" width="1920" height="1280" loading="lazy"></picture>
     <picture><source media="(max-width:700px)" srcset="img/hero-crane-loader-storm-job-phone.webp"><img src="img/hero-crane-loader-storm-job-1920.webp" alt="" width="1920" height="1280" loading="lazy"></picture>
@@ -1909,6 +1924,7 @@ if(!RM){const calls=$$('.btn-call');const vis=new Set();const pick=()=>{calls.fo
 const cio=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));pick()},{threshold:.6});calls.forEach(c=>cio.observe(c));addEventListener('scroll',()=>{clearTimeout(window.__pk);window.__pk=setTimeout(pick,150)},{passive:true})}
 
 /* hero stills: slow crossfade, no zoom */
+(function(){const v=document.querySelector('.hvid');if(v){if(RM){v.remove()}else{v.addEventListener('playing',()=>{v.classList.add('on');document.querySelector('.hshow').classList.add('vid')},{once:true});v.play().catch(()=>{})}}})();
 (function(){const ps=$$('.hshow picture');if(RM||ps.length<2)return;let i=0;setInterval(()=>{ps[i].classList.remove('on');i=(i+1)%ps.length;const im=ps[i].querySelector('img');im.loading='eager';ps[i].classList.add('on')},6000)})();
 
 /* credentials marquee: duplicate for loop */
