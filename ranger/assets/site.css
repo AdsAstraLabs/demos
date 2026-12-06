@@ -1809,3 +1809,9 @@ html.mnav-open .hdr{background:rgba(12,14,10,.97)}
 .sband::before{background-position:0 30%!important;background-size:cover!important;filter:saturate(.9) brightness(.78) contrast(1.08)!important}
 .sband .wrap::before{inset:-2.1rem 0!important;background:linear-gradient(180deg,rgba(10,12,8,.28),rgba(10,12,8,.08) 50%,rgba(10,12,8,.35))!important}
 @media (max-width:700px){.sband{padding:1.3rem 0!important}.sband .wrap::before{inset:-1.3rem 0!important}}
+/* flag band: zoomed out (more stripes), no translucent overlay box (Luke 12-05) */
+.sband .wrap::before{display:none!important}
+.sband{padding:3.4rem 0!important}
+.sband::before{background-size:100% auto!important;background-position:0 46%!important;filter:saturate(.95) brightness(.88) contrast(1.06)!important}
+@media (max-width:900px){.sband::before{background-size:auto 150%!important;background-position:0 40%!important}}
+@media (max-width:700px){.sband{padding:1.9rem 0!important}}
