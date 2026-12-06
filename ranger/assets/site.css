@@ -1823,3 +1823,8 @@ html.mnav-open .hdr{background:rgba(12,14,10,.97)}
 #reviews>.wrap{position:relative;z-index:4}
 @media (max-width:900px){.sband::before{background-size:auto 520px!important;inset:0 0 -300px 0!important}}
 @media (max-width:700px){.sband{padding:1.3rem 0!important}}
+/* flag bleed sits UNDER the reviews content: reviews above the band, its top transparent so the flag shows through */
+#reviews{z-index:4!important;background:linear-gradient(180deg,rgba(22,32,15,0) 0,rgba(22,32,15,.35) 120px,rgba(22,32,15,.85) 260px,#16200f 360px)!important}
+#reviews>.wrap{z-index:auto!important}
+/* Google G circles back to white (Luke 12-05) */
+.gbig .gw,.gcirc,.gbadge .gc,.gcirc.sm{background:#fff!important;box-shadow:0 2px 10px rgba(0,0,0,.4)!important}
