@@ -1752,3 +1752,28 @@ html.mnav-open .hdr{background:rgba(12,14,10,.97)}
 .tbar .hi.isa{display:block!important;flex:none!important;width:31px!important;height:50px!important}
 .tbar .hi.isa img{height:50px!important;width:31px!important;max-width:none;object-fit:contain}
 @media (max-width:700px){.tbar .hi.isa{width:26px!important;height:42px!important}.tbar .hi.isa img{height:42px!important;width:26px!important}}
+/* crane story: TV coverage prominent (Luke 12-05) */
+.job-top{align-items:end}
+.press{flex-direction:column;align-items:stretch;gap:.8rem;padding:1.1rem 1.2rem 1.2rem;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.12);border-top:2px solid var(--lime);box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 18px 34px -16px rgba(0,0,0,.7);min-width:min(100%,420px)}
+.press .pr-k{display:flex;align-items:baseline;gap:.5rem;font:500 .95rem/1.2 var(--body);color:#c9c6b6}
+.press .pr-k b{font:800 1.25rem/1 var(--body);color:#fff;letter-spacing:-.01em}
+.press .lgs{display:flex;gap:.8rem}
+.press .lg{height:auto!important;padding:.8rem 1.2rem!important;flex:1;background:#0d100a!important}
+.press .lg img{height:56px!important}
+@media (max-width:700px){.press{min-width:0}.press .lg img{height:40px!important}}
+/* crane stats: compact single band, no dead space */
+#crane .stats{gap:.8rem;margin-top:1rem}
+#crane .stat{display:flex!important;align-items:baseline;gap:.7rem;padding:.85rem 1.1rem!important}
+#crane .stat b{font-size:clamp(1.7rem,2.4vw,2.2rem)!important}
+#crane .stat span{font-size:.98rem;color:#d8d5c7}
+#crane .sec-cta{margin-top:1rem!important}
+#crane{padding-bottom:clamp(2rem,4vw,3rem)!important}
+@media (max-width:700px){#crane .stat{flex-direction:column;gap:.2rem}}
+/* photos pop more: deeper shadow, lit edge, a little more contrast (Luke 12-05) */
+.mosaic figure,.svc,.t-ph,.est-photo,.com-ph .t-ph,.arb-ph{box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.mosaic,.svc-grid,.t-main,.com-ph,.ph-stack,.arb-ph,.est-photo,.strip .row{filter:drop-shadow(0 2px 3px rgba(0,0,0,.45)) drop-shadow(0 18px 28px rgba(0,0,0,.42)) drop-shadow(0 42px 60px rgba(0,0,0,.3))!important}
+.mosaic img,.svc img,.t-ph img,.est-photo img,.strip img{filter:saturate(1.06) contrast(1.08) brightness(1.02)!important}
+.mosaic figure:hover,.t-ph:hover{transform:translateY(-4px)}
+.mosaic figure:hover img,.t-ph:hover img{transform:scale(1.04)}
+.t-ph img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.t-ph{overflow:hidden;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
