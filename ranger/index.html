@@ -1471,6 +1471,19 @@ button.btn{background:transparent;-webkit-appearance:none;appearance:none}
 .pin:hover,.pin.hl{background:#eaff7a!important}
 .sw.a0,.sw.a1,.ft-areas .sw{background:var(--lime)!important}
 .ar-panel.p0,.ar-panel.p1{border-top-color:var(--lime)!important}
+
+/* ==== arborist + safety rebuild (Luke 12-05) ==== */
+#standards{padding-top:clamp(2.2rem,4.5vw,3.4rem)!important;padding-bottom:clamp(2.2rem,4.5vw,3.4rem)!important}
+.std-in{align-items:stretch!important}
+.arb2{grid-template-columns:clamp(170px,16vw,220px) minmax(0,1fr)!important;align-items:center!important;padding:1.3rem!important;gap:1.4rem!important}
+.arb-ph{width:100%!important}
+.arb-ph>img:first-child{width:100%!important;height:auto!important;aspect-ratio:4/5!important;object-fit:cover;object-position:50% 30%!important;display:block}
+.arb-nm{display:flex;align-items:center;gap:.8rem}
+.arb-isa2{height:52px;width:auto;flex:none;filter:drop-shadow(0 4px 10px rgba(0,0,0,.45))}
+.arb-c{gap:.55rem!important}
+.safe{align-content:center!important;padding:1.3rem 1.5rem!important}
+@media (max-width:1100px){.arb2{grid-template-columns:150px minmax(0,1fr)!important}}
+@media (max-width:560px){.arb2{grid-template-columns:1fr!important}.arb-ph{width:180px!important}}
 </style>
 </head>
 <body>
@@ -1767,10 +1780,10 @@ button.btn{background:transparent;-webkit-appearance:none;appearance:none}
 <section id="standards" class="pad on-dark stds">
   <div class="wrap std-in">
     <article class="arb2 rv">
-      <div class="arb-ph"><img src="img/lead-certified-arborist-david-loats.webp" alt="Lead Certified Arborist M. David Loats in a climbing helmet beside a live oak" loading="lazy" width="414" height="414"><img class="arb-isa" src="img/isa-certified-arborist.webp" alt="ISA Certified Arborist" width="664" height="1084" loading="lazy"></div>
+      <div class="arb-ph"><img src="img/lead-certified-arborist-david-loats.webp" alt="Lead Certified Arborist M. David Loats in a climbing helmet beside a live oak" loading="lazy" width="414" height="414"></div>
       <div class="arb-c">
         <span class="kick">Meet our lead certified arborist</span>
-        <h3>M. David Loats</h3>
+        <div class="arb-nm"><h3>M. David Loats</h3><img class="arb-isa2" src="img/isa-certified-arborist.webp" alt="ISA Certified Arborist" width="664" height="1084" loading="lazy" decoding="async"></div>
         <p class="cred">Certified Arborist FL-10017A<br>Certified Tree Climber, CTC FL-10017AT</p>
         <p>David assesses hazardous trees before we quote, bringing hands-on expertise and a commitment to protecting your property and Florida's trees to the highest standard.</p>
       </div>
