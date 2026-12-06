@@ -1933,3 +1933,18 @@ html.mnav-open .hdr{background:rgba(12,14,10,.97)}
 #crane .press .lg{padding:.55rem .8rem!important}
 #crane .press .lg img{height:46px!important}
 @media (max-width:899px){#crane .press{margin-top:1rem}#crane .press .lg img{height:38px!important}}
+/* crane header: headline + one sentence on the left, big TV panel on the right (Luke 12-05) */
+@media (min-width:900px){
+  #crane .job-top .shead{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)!important;grid-template-rows:auto auto auto!important;row-gap:.9rem!important;align-items:start!important}
+  #crane .job-top .shead h2{grid-column:1!important;grid-row:2!important;align-self:end!important}
+  #crane .job-top .shead p{grid-column:1!important;grid-row:3!important;border-left:0!important;padding-left:0!important;font-size:1.15rem!important;max-width:46ch}
+  #crane .job-top .shead .press{grid-column:2!important;grid-row:2/4!important;align-self:center}
+}
+#crane .press{flex-direction:column!important;align-items:stretch!important;gap:.9rem!important;padding:1.2rem 1.3rem!important}
+#crane .press .pr-k{flex-direction:row!important;align-items:baseline!important;gap:.6rem!important}
+#crane .press .pr-k b{font-size:1.5rem!important}
+#crane .press .pr-k{font-size:1rem!important}
+#crane .press .lgs{gap:.9rem!important}
+#crane .press .lg{padding:1rem 1.2rem!important}
+#crane .press .lg img{height:clamp(60px,6.4vw,86px)!important}
+@media (max-width:899px){#crane .press .lg img{height:48px!important}}
