@@ -48,7 +48,12 @@ if(!RM){const calls=$$('.btn-call');const vis=new Set();const pick=()=>{calls.fo
 const cio=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));pick()},{threshold:.6});calls.forEach(c=>cio.observe(c));addEventListener('scroll',()=>{clearTimeout(window.__pk);window.__pk=setTimeout(pick,150)},{passive:true})}
 
 /* hero stills: slow crossfade, no zoom */
-(function(){const v=document.querySelector('.hvid');if(!v)return;if(RM){v.remove();return}const go=()=>{v.addEventListener('playing',()=>{v.classList.add('on');document.querySelector('.hshow').classList.add('vid')},{once:true});v.preload='auto';v.load();v.play().catch(()=>{})};if(document.readyState==='complete')setTimeout(go,400);else addEventListener('load',()=>setTimeout(go,400),{once:true})})();
+(function(){const v=document.querySelector('.hvid');if(!v)return;if(RM){v.remove();return}const go=()=>{v.addEventListener('playing',()=>{v.classList.add('on');document.querySelector('.hshow').classList.add('vid')},{once:true});v.preload='auto';v.load();v.play().catch(()=>{})};const c=navigator.connection||{};if(c.saveData||/(^|-)2g|3g/.test(c.effectiveType||''))return;
+let st=0;const once=()=>{if(st)return;st=1;go()};
+['pointerdown','keydown','touchstart','scroll'].forEach(e=>addEventListener(e,once,{once:true,passive:true}));
+const idle=window.requestIdleCallback||(f=>setTimeout(f,200));
+const arm=()=>idle(()=>setTimeout(once,2500),{timeout:3000});
+if(document.readyState==='complete')arm();else addEventListener('load',arm,{once:true})})();
 (function(){const ps=$$('.hshow picture');if(RM||ps.length<2)return;let i=0;setInterval(()=>{ps[i].classList.remove('on');i=(i+1)%ps.length;const im=ps[i].querySelector('img');im.loading='eager';ps[i].classList.add('on')},6000)})();
 
 /* credentials marquee: duplicate for loop */
@@ -148,7 +153,7 @@ const hull=pts=>{pts=pts.slice().sort((a,b)=>a[0]-b[0]||a[1]-b[1]);const cr=(o,a
   for(const p of pts.slice().reverse()){while(up.length>=2&&cr(up[up.length-2],up[up.length-1],p)<=0)up.pop();up.push(p)}
   return lo.slice(0,-1).concat(up.slice(0,-1))};
 const buf=(ts,r)=>{const out=[];ts.forEach(t=>{for(let i=0;i<16;i++){const a=i/16*Math.PI*2;out.push([t[1]+r*Math.sin(a),t[2]+r*Math.cos(a)/Math.cos(t[1]*Math.PI/180)])}});return hull(out)};
-const initMap=()=>{if(!document.getElementById('lfcss')){const l=document.createElement('link');l.id='lfcss';l.rel='stylesheet';l.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';document.head.appendChild(l)}if(!window.L)return setTimeout(initMap,200);
+const initMap=()=>{if(!document.getElementById('lfcss')){const l=document.createElement('link');l.id='lfcss';l.rel='stylesheet';l.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';document.head.appendChild(l)}if(!window.L){if(!document.getElementById('lfjs')){const sc=document.createElement('script');sc.id='lfjs';sc.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';sc.crossOrigin='';sc.onload=initMap;document.head.appendChild(sc)}return}
   const m=L.map('map',{scrollWheelZoom:false,zoomControl:true,attributionControl:true,zoomSnap:.25}).setView([28.35,-81.0],9);
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:17,attribution:'&copy; OpenStreetMap'}).addTo(m);
   const COL=['#d2fd0d','#d2fd0d'];
