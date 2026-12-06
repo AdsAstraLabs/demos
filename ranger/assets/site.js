@@ -54,7 +54,12 @@ let st=0;const once=()=>{if(st)return;st=1;go()};
 const idle=window.requestIdleCallback||(f=>setTimeout(f,200));
 const arm=()=>idle(()=>setTimeout(once,2500),{timeout:3000});
 if(document.readyState==='complete')arm();else addEventListener('load',arm,{once:true})})();
-(function(){const ps=$$('.hshow picture');if(RM||ps.length<2)return;let i=0;setInterval(()=>{ps[i].classList.remove('on');i=(i+1)%ps.length;const im=ps[i].querySelector('img');im.loading='eager';ps[i].classList.add('on')},6000)})();
+(function(){const ps=$$('.hshow picture');if(RM||ps.length<2)return;
+/* later stills load after the page has loaded, so they never compete with the first (LCP) photo */
+const hyd=p=>{p.querySelectorAll('[data-srcset]').forEach(x=>{x.srcset=x.dataset.srcset;x.removeAttribute('data-srcset')});const im=p.querySelector('img[data-src]');if(im){im.src=im.dataset.src;im.removeAttribute('data-src')}};
+const all=()=>ps.forEach(hyd);const idle=window.requestIdleCallback||(f=>setTimeout(f,300));
+if(document.readyState==='complete')idle(all,{timeout:2500});else addEventListener('load',()=>idle(all,{timeout:2500}),{once:true});
+let i=0;setInterval(()=>{const n=(i+1)%ps.length;hyd(ps[n]);const im=ps[n].querySelector('img');const sw=()=>{ps[i].classList.remove('on');i=n;ps[i].classList.add('on')};im.complete&&im.naturalWidth>1?sw():im.addEventListener('load',sw,{once:true})},6000)})();
 
 /* credentials marquee: duplicate for loop */
 
@@ -90,7 +95,7 @@ const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return
 $$('[data-count]').forEach(el=>co.observe(el));
 
 /* in-view video */
-const gv=$('#gsVid');if(gv){
+const gv=$('#gsVid');if(gv){if(gv.dataset.poster){const po=new IntersectionObserver(es=>{if(es[0].isIntersecting){gv.poster=gv.dataset.poster;po.disconnect()}},{rootMargin:'600px'});po.observe(gv)}
 const vo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){if(!gv.src)gv.src='media/grapple-saw-palm-oak-removal-brevard.mp4';if(!RM)gv.play().catch(()=>{})}else gv.pause()}),{threshold:.3});vo.observe(gv);}
 
 /* SIGNATURE: the rappel */
