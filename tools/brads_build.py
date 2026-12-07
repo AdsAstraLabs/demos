@@ -134,14 +134,14 @@ def hero(d, r, crumbs, extra=''):
     w, h = img_size(lg)
     bc = ''.join(('<li><a href="{u}">{t}</a></li>'.format(u=u, t=esc(t)) if u is not None else '<li aria-current="page">{t}</li>'.format(t=esc(t))) for t, u in crumbs)
     return ('<section class="ip-hero dk">'
-            '<img class="ip-hbg" src="{r}{lg}" srcset="{r}{sm} 800w, {r}{lg} {w}w" sizes="100vw" alt="{alt}" width="{w}" height="{h}" fetchpriority="high" decoding="async">'
+            '<img class="ip-hbg" src="{r}{lg}" srcset="{r}{sm} 800w, {r}{lg} {w}w" sizes="(max-width:700px) 300px, 100vw" alt="{alt}" width="{w}" height="{h}" fetchpriority="high" decoding="async">'
             '<div class="wrap ip-hin">'
             '<nav class="ip-bc" aria-label="Breadcrumb"><ol>{bc}</ol></nav>'
             '<span class="kick">{k}</span><h1>{h1}</h1><p class="ip-lede">{lede}</p>'
             '<div class="ip-hcta"><a class="btn btn-call cta2" href="' + TEL + '"><span class="ci"><svg><use href="#i-phone"/></svg></span><span class="ct"><b>' + PHONE + '</b><small>Free estimates · Answered 24/7</small></span></a>'
             '<a class="btn btn-quote cta2" href="{r}#quote"><span class="ci"><svg><use href="#i-clip"/></svg></span><span class="ct"><b>Get a free estimate</b><small>Quick form, photos welcome</small></span></a>'
             + fix_assets(GBIG, r) + '</div>'
-            '<ul class="ip-trust"><li><img src="{r}img/isa-seal.webp" alt="" width="664" height="1084">ISA Certified Arborists</li><li><svg><use href="#i-shield"/></svg>$5M liability + WSIB</li><li><svg><use href="#i-clock"/></svg>24/7 emergency service</li><li><svg><use href="#i-shield"/></svg>Family-run since 2017</li></ul>'
+            '<ul class="ip-trust"><li><img src="{r}img/isa-seal-s.webp" alt="" width="74" height="120">ISA Certified Arborists</li><li><svg><use href="#i-shield"/></svg>$5M liability + WSIB</li><li><svg><use href="#i-clock"/></svg>24/7 emergency service</li><li><svg><use href="#i-shield"/></svg>Family-run since 2017</li></ul>'
             '{extra}</div></section><div class="hivis" aria-hidden="true"></div>').format(
         r=r, lg=lg, sm=sm, w=w, h=h, alt=esc(d.get('hero_alt', '')), bc=bc, k=esc(d['kicker']), h1=esc(d['h1']), lede=esc(d['lede']), extra=extra)
 
@@ -189,7 +189,7 @@ def aside(r, d):
             '<a class="btn btn-quote" href="' + r + '#quote">Free estimate</a>'
             '<ul class="ip-facts"><li><b>Office</b><span>Mon to Fri, 9:00 to 3:30</span></li><li><b>Emergencies</b><span>24 hours, 7 days</span></li><li><b>Estimates</b><span>Free, on site, with Brad</span></li><li><b>Insured</b><span>$5M liability + WSIB</span></li></ul>'
             '<a class="ip-sg" href="' + CID + '" rel="noopener">' + GSVG + '<span><b>4.9</b> ' + STARS + '<small>811 Google reviews</small></span></a>'
-            '<div class="ip-isa"><img src="' + r + 'img/isa-seal.webp" alt="ISA Certified Arborist seal" width="664" height="1084" loading="lazy"><span><b>ISA Certified Arborists</b><small>On every crew</small></span></div>'
+            '<div class="ip-isa"><img src="' + r + 'img/isa-seal-s.webp" alt="ISA Certified Arborist seal" width="74" height="120" loading="lazy"><span><b>ISA Certified Arborists</b><small>On every crew</small></span></div>'
             '</div></aside>')
 
 def fmt_date(s):
@@ -239,7 +239,7 @@ def shell(d, slug, r, main, crumbs, extra_head=''):
             '<meta property="og:type" content="{ogt}"><meta property="og:title" content="{t}"><meta property="og:description" content="{de}"><meta property="og:url" content="{url}"><meta property="og:image" content="{base}{hl}"><meta property="og:site_name" content="Brad\'s Tree Service">\n'
             '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
             '<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700;800&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">\n'
-            '<link rel="preload" as="image" href="{r}{hl}" imagesrcset="{r}{hs} 800w, {r}{hl} 1600w" imagesizes="100vw" fetchpriority="high">\n'
+            '<link rel="preload" as="image" href="{r}{hl}" imagesrcset="{r}{hs} 800w, {r}{hl} 1600w" imagesizes="(max-width:700px) 300px, 100vw" fetchpriority="high">\n'
             '<link rel="stylesheet" href="{r}assets/site.css?v={tag}">\n<link rel="stylesheet" href="{r}assets/inner.css?v={tag}">\n'
             '<link rel="alternate" type="text/plain" href="{r}llms.txt" title="LLM summary">\n'
             '<script type="application/ld+json">{sch}</script>\n{extra}</head>\n').format(
