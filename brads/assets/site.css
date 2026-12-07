@@ -647,3 +647,5 @@ nav.main a{white-space:nowrap}
 /* 12-07: metric-matched fallback so headings don't reflow when Lexend arrives */
 @font-face{font-family:"Lexend fb";src:local("Arial Bold"),local("Arial-BoldMT"),local("Arial");font-weight:500 800;size-adjust:108%;ascent-override:92.6%;descent-override:23.1%;line-gap-override:0%}
 h1,h2,h3,.disp{font-family:Lexend,"Lexend fb",Figtree,sans-serif}
+img.isa-seal{width:auto!important}
+.f-grid2 .fh4{font-family:Lexend,"Lexend fb",sans-serif;font-weight:700;color:var(--lime);font-size:.82rem;margin:0 0 .9rem;letter-spacing:.02em}
