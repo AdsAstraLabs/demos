@@ -2110,3 +2110,11 @@ footer .btn-call:hover{color:var(--ink)!important}
 
 /* 12-06 perf: on phones the faint topo texture was the LCP element of every inner page; drop it there */
 @media (max-width:700px){.ph::before{background:none!important}}
+
+/* ===== 12-07: TK-style breathing room + footer diamond spin ===== */
+:root{--wrap:1200px}
+.wrap{width:min(var(--wrap),90%,100% - 2.4rem)}
+.ft3 .sq li::before,.ft3 .grp2 .sw{transition:transform .5s cubic-bezier(.2,.7,.2,1),background .3s}
+.ft3 .sq li:hover::before{transform:rotate(225deg)}
+.ft3 .grp2:hover .sw{transform:rotate(225deg)}
+@media (prefers-reduced-motion:reduce){.ft3 .sq li::before,.ft3 .grp2 .sw{transition:none}}
