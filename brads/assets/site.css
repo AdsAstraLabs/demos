@@ -635,3 +635,15 @@ nav.main a{white-space:nowrap}
 .ft-links{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;padding:1rem 0;border-top:1px solid rgba(255,255,255,.1)}
 .ft-links a{color:#d6e2d6;text-decoration:none;font-weight:600;font-size:.92rem}
 .ft-links a:hover{color:var(--lime)}
+/* 12-07: shine effects move with transform (no layout shift) */
+.hivis::after{left:0;animation-name:shine2}
+@keyframes shine2{0%,40%{transform:translateX(-200px)}75%,100%{transform:translateX(110vw)}}
+.btn-call::after{left:0;animation-name:sheen2}
+@keyframes sheen2{0%,62%{transform:translateX(-150%)}82%,100%{transform:translateX(300%)}}
+.hi::after{left:0;animation-name:tileshine2}
+@keyframes tileshine2{0%,60%{transform:translateX(-155%) skewX(-18deg)}85%,100%{transform:translateX(289%) skewX(-18deg)}}
+.tapcall::before{left:0;animation-name:sheen3}
+@keyframes sheen3{0%,62%{transform:translateX(-143%)}82%,100%{transform:translateX(343%)}}
+/* 12-07: metric-matched fallback so headings don't reflow when Lexend arrives */
+@font-face{font-family:"Lexend fb";src:local("Arial Bold"),local("Arial-BoldMT"),local("Arial");font-weight:500 800;size-adjust:108%;ascent-override:92.6%;descent-override:23.1%;line-gap-override:0%}
+h1,h2,h3,.disp{font-family:Lexend,"Lexend fb",Figtree,sans-serif}
