@@ -2118,3 +2118,9 @@ footer .btn-call:hover{color:var(--ink)!important}
 .ft3 .sq li:hover::before{transform:rotate(225deg)}
 .ft3 .grp2:hover .sw{transform:rotate(225deg)}
 @media (prefers-reduced-motion:reduce){.ft3 .sq li::before,.ft3 .grp2 .sw{transition:none}}
+
+/* ===== 12-07: phone hero zoomed out: landscape footage framed in the top of the hero, fading into the dark ===== */
+@media (max-width:700px){
+  .hshow{bottom:auto;height:min(60svh,540px);-webkit-mask-image:linear-gradient(#000 58%,transparent);mask-image:linear-gradient(#000 58%,transparent)}
+  .hshow img,.hshow .hvid{object-position:50% 45%!important}
+}
