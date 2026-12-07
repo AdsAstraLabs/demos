@@ -40,20 +40,34 @@
     c.addEventListener('input', run); run();
   }
 
-  // demo request: opens the visitor's email app, filled in
+  // demo request: posts to the site API (appsastra.com); falls back to a filled-in email if that fails
   var f = document.getElementById('demo-form');
   if (f) f.addEventListener('submit', function (e) {
     e.preventDefault();
     var msg = document.getElementById('form-msg');
+    var btn = f.querySelector('button[type=submit]');
     var d = {}; [].forEach.call(f.elements, function (el) { if (el.name) d[el.name] = (el.value || '').trim(); });
     if (!d.name || !d.business || !/^\S+@\S+\.\S+$/.test(d.email)) {
       msg.textContent = 'Please add your name, business name and a valid email.';
       (!d.name ? f.name : !d.business ? f.business : f.email).focus();
       return;
     }
-    var body = 'Name: ' + d.name + '\nBusiness: ' + d.business + '\nWebsite or Instagram: ' + d.website +
-      '\nEmail: ' + d.email + '\nBooks with now: ' + d.platform + '\n\nWhat I wish it did:\n' + d.notes + '\n';
-    location.href = 'mailto:luke@adsastralabs.org?subject=' + encodeURIComponent('Free demo: ' + d.business) + '&body=' + encodeURIComponent(body);
-    msg.textContent = 'Your email app should open with everything filled in. Just press send.';
+    var mail = function () {
+      var body = ['Name: ' + d.name, 'Business: ' + d.business, 'Website or Instagram: ' + d.website,
+        'Email: ' + d.email, 'Books with now: ' + d.platform, '', 'What I wish it did:', d.notes, ''].join('\n');
+      location.href = 'mailto:luke@adsastralabs.org?subject=' + encodeURIComponent('Free demo: ' + d.business) + '&body=' + encodeURIComponent(body);
+      msg.textContent = 'Your email app should open with everything filled in. Just press send.';
+    };
+    var api = f.getAttribute('data-api');
+    if (!api) return mail();
+    btn.disabled = true; msg.textContent = 'Sending...';
+    fetch(api, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok && j.ok, j: j }; }); })
+      .then(function (r) {
+        if (!r.ok) throw new Error('send failed');
+        f.reset(); btn.disabled = false;
+        msg.textContent = 'Thanks ' + d.name.split(' ')[0] + '! We got your request and will be in touch by email soon.';
+      })
+      .catch(function () { btn.disabled = false; mail(); });
   });
 })();

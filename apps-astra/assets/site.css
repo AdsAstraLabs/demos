@@ -273,3 +273,5 @@ p{margin:0 0 1em}
 .ftr-mail{margin:10px 0 18px!important}
 .ftr-mail a{color:var(--gold2);text-decoration:none}
 @media (max-width:420px){.tiles{grid-template-columns:1fr}}
+.hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+.demo-form .btn:disabled{opacity:.6;cursor:wait}

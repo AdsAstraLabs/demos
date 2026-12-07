@@ -10,15 +10,15 @@
 <meta name="theme-color" content="#0b1a13">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Apps Astra">
 <meta property="og:title" content="Book a free demo of your own app | Apps Astra"><meta property="og:description" content="Request a free demo from Apps Astra: we build a working demo of your own booking app with your branding and real programs, then show you around it.">
-<meta property="og:url" content="https://appsastra.com/contact/"><meta property="og:image" content="https://appsastra.com/og.png">
+<meta property="og:url" content="https://appsastra.com/contact/"><meta property="og:image" content="https://appsastra.com/demos/apps-astra/og.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://appsastra.com/og.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://appsastra.com/demos/apps-astra/og.png">
 <link rel="icon" href="/demos/apps-astra/favicon.png" type="image/png"><link rel="apple-touch-icon" href="/demos/apps-astra/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600;700&family=Inter:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/demos/apps-astra/assets/site.css?v=5">
+<link rel="stylesheet" href="/demos/apps-astra/assets/site.css?v=6">
 <script>document.documentElement.classList.add('js')</script>
-<script type="application/ld+json">{"@type": "Organization", "@id": "https://appsastra.com/#org", "name": "Apps Astra", "url": "https://appsastra.com/", "logo": "https://appsastra.com/apple-touch-icon.png", "email": "luke@adsastralabs.org", "description": "Custom booking, membership and client-portal apps for local businesses, branded as theirs, with no per-booking fees. We build the app and move everything over.", "sameAs": ["https://www.instagram.com/apps_astra/", "https://www.facebook.com/profile.php?id=61596896292657", "https://www.linkedin.com/company/appsastra", "https://www.youtube.com/@appsastra"], "areaServed": ["CA", "US"], "@context": "https://schema.org"}</script>
+<script type="application/ld+json">{"@type": "Organization", "@id": "https://appsastra.com/#org", "name": "Apps Astra", "url": "https://appsastra.com/", "logo": "https://appsastra.com/_site/apple-touch-icon.png", "email": "luke@adsastralabs.org", "description": "Custom booking, membership and client-portal apps for local businesses, branded as theirs, with no per-booking fees. We build the app and move everything over.", "sameAs": ["https://www.instagram.com/apps_astra/", "https://www.facebook.com/profile.php?id=61596896292657", "https://www.linkedin.com/company/appsastra", "https://www.youtube.com/@appsastra"], "areaServed": ["CA", "US"], "@context": "https://schema.org"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://appsastra.com/"}, {"@type": "ListItem", "position": 2, "name": "Book a free demo", "item": "https://appsastra.com/contact/"}]}</script>
 </head>
 <body>
@@ -39,7 +39,7 @@
 <ul class="ticks"><li><svg viewBox="0 0 20 20" aria-hidden="true" class="ck"><path d="M4.5 10.5 8.2 14 15.5 6.5"/></svg><span>Free, with no obligation</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true" class="ck"><path d="M4.5 10.5 8.2 14 15.5 6.5"/></svg><span>Your own branding and programs, not a generic sample</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true" class="ck"><path d="M4.5 10.5 8.2 14 15.5 6.5"/></svg><span>A real person replies by email</span></li></ul>
 <p class="alt-cta">Prefer Instagram? <a class="btn btn-ghost" href="https://www.instagram.com/apps_astra/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" class="f"/></svg><span>DM &ldquo;APP&rdquo; on Instagram</span></a></p>
 <p class="small">Or email <a href="mailto:luke@adsastralabs.org">luke@adsastralabs.org</a></p></div>
-<div class="split-media reveal"><form class="demo-form" id="demo-form" novalidate>
+<div class="split-media reveal"><form class="demo-form" id="demo-form" novalidate data-api="">
 <p class="form-h">Book a free demo</p>
 <label>Your name<input name="name" autocomplete="name" required></label>
 <label>Business name<input name="business" autocomplete="organization" required></label>
@@ -47,9 +47,10 @@
 <label>Email<input name="email" type="email" autocomplete="email" required></label>
 <label>What do you book or take payments with now?<input name="platform" placeholder="Your booking software, spreadsheets, paper..."></label>
 <label>Anything you wish it did?<textarea name="notes" rows="3"></textarea></label>
+<label class="hp" aria-hidden="true">Leave this empty<input name="company_site" tabindex="-1" autocomplete="off"></label>
 <button class="btn btn-gold" type="submit">Send my demo request<svg viewBox="0 0 20 20" aria-hidden="true" class="ar"><path d="M4 10h11M11 5.5 15.5 10 11 14.5"/></svg></button>
 <p class="form-msg" id="form-msg" role="status"></p>
-<p class="small">Sending opens your email app with your details filled in, addressed to luke@adsastralabs.org.</p>
+<p class="small" id="form-note">Sending opens your email app with your details filled in, addressed to luke@adsastralabs.org.</p>
 </form></div></div></section>
 </main>
 <section class="band-cta"><div class="wrap band-in reveal">
@@ -66,6 +67,6 @@
 <div class="ftr-col"><p class="ftr-h">Apps Astra</p><a href="/demos/apps-astra/who-its-for/">Who it's for</a><a href="/demos/apps-astra/how-it-works/">How it works</a><a href="/demos/apps-astra/about/">About</a><a href="/demos/apps-astra/contact/">Book a free demo</a></div>
 </div><div class="wrap ftr-base"><span>&copy; 2026 Apps Astra</span><a href="#top">Back to top</a></div></footer>
 <div class="sticky-cta" aria-hidden="false"><a class="btn btn-gold" href="/demos/apps-astra/contact/">Book a free demo</a><a class="btn btn-ghost" href="https://www.instagram.com/apps_astra/" target="_blank" rel="noopener" aria-label="DM APP on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" class="f"/></svg></a></div>
-<script src="/demos/apps-astra/assets/site.js?v=5" defer></script>
+<script src="/demos/apps-astra/assets/site.js?v=6" defer></script>
 </body>
 </html>
