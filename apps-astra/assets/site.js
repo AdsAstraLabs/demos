@@ -54,7 +54,7 @@
     }
     var mail = function () {
       var body = ['Name: ' + d.name, 'Business: ' + d.business, 'Website or Instagram: ' + d.website,
-        'Email: ' + d.email, 'Books with now: ' + d.platform, '', 'What I wish it did:', d.notes, ''].join('\n');
+        'Email: ' + d.email, 'Phone: ' + (d.phone || ''), 'Books with now: ' + d.platform, '', 'What I wish it did:', d.notes, ''].join('\n');
       location.href = 'mailto:luke@adsastralabs.org?subject=' + encodeURIComponent('Free demo: ' + d.business) + '&body=' + encodeURIComponent(body);
       msg.textContent = 'Your email app should open with everything filled in. Just press send.';
     };
