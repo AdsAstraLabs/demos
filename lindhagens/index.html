@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Målare i Örebro | Lindhagens Måleri AB</title>
-<meta name="description" content="Lindhagens Måleri är målare i Örebro. Invändig målning, fasad, tapetsering, spackling och snickerier. 5,0 i betyg från 25 Google-recensioner. Begär offert.">
+<meta name="description" content="Lindhagens Måleri är målare i Örebro. Invändig målning, fasad, tak, tapetsering, spackling och snickerier. 5,0 i betyg från 25 Google-recensioner. Begär offert.">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0f0e0d">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -152,7 +152,7 @@ nav.nv a:hover::after{right:0}
 
 /* hero showcase */
 .hgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,3vw,50px);align-items:center}
-.show{position:relative;height:min(64vh,520px);min-height:340px}
+.showc{position:relative;height:min(64vh,520px);min-height:340px}
 .sc{position:absolute;left:50%;top:50%;margin:0;width:min(25vw,330px);padding:7px;background:#f4efe7;border-radius:3px;
   box-shadow:0 2px 3px rgba(0,0,0,.3),0 24px 50px -14px rgba(0,0,0,.75),0 50px 80px -30px rgba(0,0,0,.6);
   transform:translate(-50%,-50%) rotate(var(--r,0deg)) translate(var(--x,0),var(--y,0)) scale(var(--s,1));
@@ -170,7 +170,7 @@ nav.nv a:hover::after{right:0}
 .sc.p3{--r:-12deg;--x:-40%;--y:10%;--s:.7;opacity:0;z-index:0}
 .slbl{position:absolute;left:50%;bottom:-2px;transform:translateX(-50%);font:700 13.5px var(--fb);color:#cfc6b9;letter-spacing:.04em;white-space:nowrap}
 .slbl b{color:var(--or)}
-@media (max-width:1000px){.hgrid{grid-template-columns:1fr}.show{display:none}}
+@media (max-width:1000px){.hgrid{grid-template-columns:1fr}.showc{display:none}}
 .mcap{display:none}
 @media (max-width:1000px){.mcap{display:block;position:absolute;z-index:3;right:max(5%,1rem);top:calc(var(--hdr) + 14px);font:800 12.5px/1 var(--fb);color:#fff;background:rgba(15,14,13,.72);backdrop-filter:blur(6px);padding:.55em .75em;border-radius:5px;box-shadow:0 0 0 1px rgba(232,104,58,.5) inset;transition:opacity .5s}}
 
@@ -239,14 +239,14 @@ nav.nv a:hover::after{right:0}
 #tjanster{background:var(--ink);padding:clamp(56px,6.5vw,92px) 0}
 .shead{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:clamp(30px,4vw,50px);flex-wrap:wrap}
 .shead .lede{max-width:46ch}
-.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.6vw,22px)}
-.svc{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:clamp(380px,36vw,470px);border-radius:12px;overflow:hidden;text-decoration:none;isolation:isolate;box-shadow:var(--sh);background:#1a1816}
+.sgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.4vw,20px)}
+.svc{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:clamp(380px,32vw,450px);border-radius:12px;overflow:hidden;text-decoration:none;isolation:isolate;box-shadow:var(--sh);background:#1a1816}
 .svc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
 .svc::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(15,14,13,0) 25%,rgba(15,14,13,.72) 58%,rgba(15,14,13,.96))}
 .svc:hover img{transform:scale(1.06)}
 .svc .in{padding:clamp(20px,2vw,28px)}
 .svc .num{position:absolute;top:16px;left:16px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font:900 15px var(--fd);color:#fff;background:rgba(15,14,13,.75);box-shadow:0 0 0 2px #fff inset,0 0 0 5px rgba(15,14,13,.75),0 0 0 7px var(--or);backdrop-filter:blur(4px)}
-.svc h3{font-size:clamp(24px,2.2vw,30px);font-stretch:112%;margin-bottom:.5rem}
+.svc h3{font-size:clamp(22px,1.9vw,27px);font-stretch:112%;margin-bottom:.5rem}
 .svc p{color:#ddd4c8;font-size:16px;line-height:1.55;margin-bottom:1rem}
 .svc .row{display:flex;gap:.6rem;flex-wrap:wrap}
 .svc .row .btn{min-height:44px;font-size:15px;padding:.6em 1em}
@@ -258,6 +258,37 @@ nav.nv a:hover::after{right:0}
 .sbar p{font:700 clamp(17px,1.6vw,20px) var(--fb)}
 .sbar p span{color:var(--or)}
 
+/* ---------- before/after ---------- */
+#fore-efter{background:linear-gradient(180deg,#efe9df,#e6ded1);color:var(--ink);padding:clamp(56px,6.5vw,92px) 0}
+#fore-efter .lede{color:#4a423a}
+.bagrid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,2vw,26px);margin-top:clamp(28px,3.5vw,44px)}
+.ba{background:#fff;border-radius:12px;padding:10px;box-shadow:0 1px 0 rgba(255,255,255,.8) inset,0 2px 4px rgba(40,30,20,.06),0 20px 44px -20px rgba(40,30,20,.35)}
+.ba .pair{display:flex;gap:8px;height:clamp(260px,28vw,380px)}
+.ba figure{position:relative;margin:0;flex:1;overflow:hidden;border-radius:7px;transition:flex .7s cubic-bezier(.2,.7,.2,1)}
+.ba figure img{width:100%;height:100%;object-fit:cover}
+.ba figure.e{flex:1.25}
+.ba:hover figure.e{flex:1.9}
+.ba .lab{position:absolute;top:12px;left:12px;font:800 12.5px/1 var(--fb);letter-spacing:.14em;text-transform:uppercase;padding:.55em .8em;border-radius:4px;background:rgba(15,14,13,.78);color:#fff;backdrop-filter:blur(4px)}
+.ba figure.e .lab{background:var(--or);color:#1a0b04}
+.ba h3{font-size:clamp(19px,1.6vw,22px);font-stretch:108%;margin:.9rem .4rem .2rem}
+.ba p{font-size:15.5px;color:#5a5148;margin:0 .4rem .4rem}
+.bacta{margin-top:clamp(24px,3vw,36px);display:flex;justify-content:space-between;align-items:center;gap:1rem 2rem;flex-wrap:wrap}
+.bacta p{font:700 17px var(--fb);color:#3d362f}
+/* ---------- video reel ---------- */
+#se-oss-jobba{background:radial-gradient(120% 90% at 10% 0%,#2a221c 0%,var(--ink) 55%);padding:clamp(56px,6.5vw,92px) 0;overflow:hidden}
+.reel{display:flex;gap:clamp(12px,1.4vw,18px);overflow-x:auto;scroll-snap-type:x mandatory;padding:6px max(5%,1.2rem) 18px;margin:clamp(26px,3vw,40px) 0 0;scrollbar-width:thin;scrollbar-color:#3a332d transparent}
+.reel figure{flex:none;width:clamp(200px,19vw,250px);margin:0;scroll-snap-align:start;position:relative;border-radius:12px;overflow:hidden;background:#1a1816;box-shadow:var(--sh);aspect-ratio:9/16}
+.reel video{width:100%;height:100%;object-fit:cover;display:block}
+.reel figcaption{position:absolute;left:0;right:0;bottom:0;padding:2.4rem .9rem .85rem;font:800 15px/1.25 var(--fb);color:#fff;background:linear-gradient(180deg,transparent,rgba(10,9,8,.9))}
+.reel figcaption small{display:block;font:600 12.5px var(--fb);color:#d8cfc2;margin-top:.2rem}
+.reelcta{display:flex;justify-content:space-between;align-items:center;gap:1rem 2rem;flex-wrap:wrap;margin-top:clamp(18px,2.4vw,28px)}
+.reelcta p{font:700 17px var(--fb);color:#d6cdc0}
+/* about video inset */
+.abimg .vin{position:absolute;right:-14px;top:-96px;width:clamp(110px,12vw,150px);aspect-ratio:9/16;border-radius:10px;overflow:hidden;border:5px solid #f4efe7;box-shadow:0 20px 40px -12px rgba(0,0,0,.75);transform:rotate(3deg);z-index:2}
+.abimg .vin video{width:100%;height:100%;object-fit:cover;display:block}
+/* video service card + showcase video */
+.svc video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.sc video{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;border-radius:1px;background:#1a1816}
 /* ---------- process ---------- */
 #sa-gar-det-till{background:linear-gradient(180deg,var(--paper) 0%,#ebe4d8 100%);color:var(--ink);padding:clamp(56px,6.5vw,92px) 0;position:relative}
 #sa-gar-det-till .lede{color:#4a423a}
@@ -291,10 +322,16 @@ dialog.lb p{color:#eee;text-align:center;font:700 15px var(--fb);margin-top:.7re
 dialog.lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.4);background:rgba(15,14,13,.8);color:#fff;font:800 20px var(--fb);cursor:pointer}
 dialog.lb button:hover{border-color:var(--or);color:var(--or)}
 
+.mas{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-flow:dense;gap:clamp(10px,1.2vw,16px)}
+.mas figure{margin:0;aspect-ratio:4/5;position:relative;border-radius:10px;overflow:hidden;cursor:zoom-in;box-shadow:var(--sh);background:#1d1a17}
+.mas figure.w{grid-column:span 2;aspect-ratio:8/5}
+.mas img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.mas figure:hover img{transform:scale(1.04)}
+.mas figcaption{position:absolute;left:0;right:0;bottom:0;padding:2.2rem .9rem .75rem;font:700 14px/1.3 var(--fb);background:linear-gradient(180deg,transparent,rgba(10,9,8,.88));color:#f4efe7}
 /* ---------- about ---------- */
 #om-oss{background:var(--ink);padding:clamp(56px,6.5vw,92px) 0;overflow:hidden}
 .ab{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,70px);align-items:center}
-.abimg{position:relative}
+.abimg{position:relative;margin-top:60px}
 .abimg .ph{border-radius:14px;overflow:hidden;box-shadow:var(--sh);aspect-ratio:4/3}
 .abimg .ph img{width:100%;height:100%;object-fit:cover}
 .abimg .tag{position:absolute;right:-14px;bottom:-18px;max-width:300px;background:linear-gradient(180deg,#f08a5b,#e2693b);color:#1a0b04;font:800 16px/1.35 var(--fb);padding:1rem 1.2rem;border-radius:10px;box-shadow:0 18px 40px -14px rgba(0,0,0,.7);transform:rotate(1.5deg)}
@@ -329,7 +366,7 @@ dialog.lb button:hover{border-color:var(--or);color:var(--or)}
 .fl label{position:absolute;left:.95rem;top:1.05rem;font:700 15.5px var(--fb);color:#7a7066;pointer-events:none;transition:.2s}
 .fl input:focus,.fl textarea:focus{border-color:var(--or);box-shadow:0 0 0 4px rgba(232,104,58,.18)}
 .fl input:focus+label,.fl input:not(:placeholder-shown)+label,.fl textarea:focus+label,.fl textarea:not(:placeholder-shown)+label{top:.45rem;font-size:12.5px;letter-spacing:.06em;color:var(--ord)}
-.tiles{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:.55rem}
+.tiles{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:.55rem}
 .tiles legend{font:800 13px var(--fb);letter-spacing:.12em;text-transform:uppercase;color:#6d645a;margin-bottom:.5rem;padding:0}
 .tiles fieldset{display:contents}
 .tile{position:relative}
@@ -421,6 +458,9 @@ footer.ft{background:#0a0908;padding:clamp(50px,6vw,80px) 0 calc(28px + env(safe
   .rcols{grid-template-columns:1fr 1fr}.rcols .rcol:nth-child(3){display:none}
   .rmore{grid-template-columns:1fr 1fr}
   .sgrid{grid-template-columns:1fr 1fr}
+  .bagrid{grid-template-columns:1fr}
+  .mas{grid-template-columns:repeat(2,1fr)}
+  .tiles{grid-template-columns:repeat(3,1fr)}
   .steps{grid-template-columns:1fr 1fr}.steps::before{display:none}
   .mapgrid{grid-template-columns:1fr}
   #map{min-height:460px}
@@ -453,6 +493,9 @@ footer.ft{background:#0a0908;padding:clamp(50px,6vw,80px) 0 calc(28px + env(safe
   .rcols .rcol:nth-child(3){display:block}
   .rmore div,.rmore div+div{padding:1rem 0}
   .tiles{grid-template-columns:1fr 1fr}
+  .ba .pair{height:240px}
+  .mas figure:nth-child(n+13){display:none}
+  .abimg .vin{right:8px;top:-70px;width:84px}
   .fg{grid-template-columns:1fr}
   .svc{min-height:400px}
   .abimg .tag{right:8px;bottom:-22px;max-width:78%}
@@ -474,22 +517,24 @@ footer.ft{background:#0a0908;padding:clamp(50px,6vw,80px) 0 calc(28px + env(safe
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"HousePainter","@id":"#biz","name":"Lindhagens Måleri AB","image":"img/og-lindhagens-maleri-orebro.jpg","telephone":"+46 19 12 11 41","priceRange":"Offert","address":{"@type":"PostalAddress","addressLocality":"Örebro","addressCountry":"SE"},"areaServed":{"@type":"City","name":"Örebro"},
+{"@type":"HousePainter","@id":"#biz","name":"Lindhagens Måleri AB","image":"img/og-lindhagens-maleri-orebro.jpg","telephone":"+46 19 12 11 41","email":"kontakt@lindhagensmaleriab.se","priceRange":"Offert","address":{"@type":"PostalAddress","addressLocality":"Örebro","addressCountry":"SE"},"areaServed":{"@type":"City","name":"Örebro"},
 "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:30","closes":"16:00"}],
 "aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"25","bestRating":"5"},
 "hasMap":"https://www.google.com/maps?cid=3916673546922900607","sameAs":["https://www.google.com/maps?cid=3916673546922900607"],
-"knowsAbout":["Invändig målning","Fasadmålning","Tapetsering","Spackling","Putsning","Målning av snickerier"],
+"knowsAbout":["Invändig målning","Fasadmålning","Takmålning","Tapetsering","Spackling","Putsning","Målning av snickerier","Dekormålning","Väggmålning"],
 "hasOfferCatalog":{"@type":"OfferCatalog","name":"Måleritjänster","itemListElement":[
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Invändig målning"}},
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Fasadmålning"}},
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Tapetsering"}},
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Spackling och putsning"}},
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Målning av snickerier"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Takmålning"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Dekor och väggmålning"}},
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Mindre bygg- och snickeriarbeten"}}]}},
 {"@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"Hur får jag en offert?","acceptedAnswer":{"@type":"Answer","text":"Ring oss på 019-12 11 41 eller fyll i formuläret på sidan. Beskriv jobbet kort och bifoga gärna några bilder."}},
+{"@type":"Question","name":"Hur får jag en offert?","acceptedAnswer":{"@type":"Answer","text":"Ring oss på 019-12 11 41, fyll i formuläret på sidan eller mejla kontakt@lindhagensmaleriab.se. Beskriv jobbet kort och bifoga gärna några bilder."}},
 {"@type":"Question","name":"Vilka tider jobbar ni?","acceptedAnswer":{"@type":"Answer","text":"Måndag till fredag 07:30 till 16:00."}},
-{"@type":"Question","name":"Målar ni både inne och ute?","acceptedAnswer":{"@type":"Answer","text":"Ja. Vi gör invändig målning, fasadmålning, tapetsering, spackling och putsning, målning av snickerier samt mindre bygg- och snickeriarbeten."}},
+{"@type":"Question","name":"Målar ni både inne och ute?","acceptedAnswer":{"@type":"Answer","text":"Ja. Vi gör invändig målning, fasadmålning, takmålning, tapetsering, spackling och putsning, målning av snickerier, dekor och väggmålning samt mindre bygg- och snickeriarbeten."}},
 {"@type":"Question","name":"Kan jag få hjälp med färgval?","acceptedAnswer":{"@type":"Answer","text":"Ja. Vi ger gärna råd om kulör, glans och upplägg när vi går igenom jobbet med dig."}},
 {"@type":"Question","name":"Städar ni efter er?","acceptedAnswer":{"@type":"Answer","text":"Ja. Arbetsplatsen lämnas städad när jobbet är klart."}},
 {"@type":"Question","name":"Gäller ROT-avdrag för måleri?","acceptedAnswer":{"@type":"Answer","text":"Måleriarbete i ditt hem kan ge rätt till ROT-avdrag på arbetskostnaden. Fråga oss när du begär offert."}}]}
@@ -529,12 +574,12 @@ footer.ft{background:#0a0908;padding:clamp(50px,6vw,80px) 0 calc(28px + env(safe
 
 <header class="hd" id="hd"><div class="wrap">
  <a class="brandlink" href="#top" aria-label="Lindhagens Måleri, till toppen"><span class="emslot" id="emslot"></span><span class="hwm">LINDHAGENS <b>MÅLERI</b></span></a>
- <nav class="nv" aria-label="Huvudmeny"><a href="#tjanster">Tjänster</a><a href="#omdomen">Omdömen</a><a href="#jobb">Jobb</a><a href="#om-oss">Om oss</a><a href="#fragor">Frågor</a><a href="#offert">Offert</a></nav>
+ <nav class="nv" aria-label="Huvudmeny"><a href="#tjanster">Tjänster</a><a href="#omdomen">Omdömen</a><a href="#fore-efter">Före/efter</a><a href="#jobb">Jobb</a><a href="#om-oss">Om oss</a><a href="#fragor">Frågor</a><a href="#offert">Offert</a></nav>
  <a class="btn hcall" href="tel:+4619121141"><svg class="i"><use href="#phone"/></svg><span>019-12 11 41</span></a>
  <button class="mbtn" id="mbtn" aria-expanded="false" aria-controls="mpanel"><svg class="i"><use href="#menu"/></svg><span class="mt">Meny</span><span class="sr">Meny</span></button>
 </div></header>
 <div class="mpanel" id="mpanel"><div class="wrap">
- <a class="l" href="#tjanster">Tjänster</a><a class="l" href="#omdomen">Omdömen</a><a class="l" href="#jobb">Senaste jobben</a><a class="l" href="#om-oss">Om oss</a><a class="l" href="#fragor">Vanliga frågor</a><a class="l" href="#omrade">Här målar vi</a>
+ <a class="l" href="#tjanster">Tjänster</a><a class="l" href="#omdomen">Omdömen</a><a class="l" href="#fore-efter">Före och efter</a><a class="l" href="#se-oss-jobba">Se oss jobba</a><a class="l" href="#jobb">Senaste jobben</a><a class="l" href="#om-oss">Om oss</a><a class="l" href="#fragor">Vanliga frågor</a><a class="l" href="#omrade">Här målar vi</a>
  <div class="ctas"><a class="btn" href="tel:+4619121141"><svg class="i"><use href="#phone"/></svg>Ring 019-12 11 41</a><a class="btn dark" href="#offert">Begär offert<svg class="i arrow"><use href="#arr"/></svg></a></div>
 </div></div>
 
@@ -544,6 +589,8 @@ footer.ft{background:#0a0908;padding:clamp(50px,6vw,80px) 0 calc(28px + env(safe
 <section class="hero" id="hero" aria-label="Lindhagens Måleri">
  <div class="slides" id="slides">
   <picture class="on"><source media="(max-width:699px)" srcset="img/hero-m-servicebil-orebro-900.webp"><img src="img/hero-servicebilar-lindhagens-maleri-orebro-1920.webp" srcset="img/hero-servicebilar-lindhagens-maleri-orebro-1280.webp 1280w, img/hero-servicebilar-lindhagens-maleri-orebro-1920.webp 1920w" sizes="100vw" alt="Lindhagens Målers svarta servicebilar med den orangea penseln, parkerade i Örebro" width="1920" height="1080" fetchpriority="high"></picture>
+  <picture data-m="img/hero-m-veranda-orebro-900.webp" data-cap="Inglasad veranda, efter"><img alt="Inglasad veranda med nymålade vita partier i Örebro" width="1920" height="1080"></picture>
+  <picture data-m="img/hero-m-koksluckor-orebro-900.webp" data-cap="Målade köksluckor"><img alt="Nymålade köksluckor i Örebro" width="1920" height="1080"></picture>
   <picture data-m="img/hero-m-vardagsrum-orebro-900.webp" data-cap="Vardagsrum, väggar och tak"><img alt="Nymålat vardagsrum med ljusa väggar i ett hem i Örebro" width="1920" height="1080"></picture>
   <picture data-m="img/hero-m-kok-orebro-900.webp" data-cap="Kök, väggar och tak"><img alt="Kök med nymålade väggar och tak i Örebro" width="1920" height="1080"></picture>
   <picture data-m="img/hero-m-hall-orebro-900.webp" data-cap="Hall, dörrar och snickerier"><img alt="Hall med nymålade dörrar och snickerier bredvid en tegelvägg" width="1920" height="1080"></picture>
@@ -567,13 +614,14 @@ footer.ft{background:#0a0908;padding:clamp(50px,6vw,80px) 0 calc(28px + env(safe
   </div>
   <div class="hmeta rv0"><span><svg class="i"><use href="#clock"/></svg>Mån&ndash;fre 07:30&ndash;16:00</span><span><svg class="i"><use href="#pinI"/></svg>Hem och fastigheter i Örebro</span></div>
  </div>
- <div class="show rv0" id="show" aria-label="Utvalda jobb">
+ <div class="showc rv0" id="show" aria-label="Utvalda jobb">
   <figure class="sc l"><img src="img/fasad-kvall-nybygge-orebro-635.webp" alt="Nymålad fasad på nybyggt hus i kvällsljus, Örebro" width="635" height="407"><figcaption>Nybygge, fasad i kvällsljus</figcaption></figure>
+  <figure class="sc"><img src="img/veranda-inne-efter-orebro-560.webp" alt="Inglasad veranda med nymålade vita partier, Örebro" width="560" height="700"><figcaption>Inglasad veranda, efter</figcaption></figure>
+  <figure class="sc"><video muted loop playsinline preload="none" poster="vid/sprutmalning-tak-orebro.jpg" data-src="vid/sprutmalning-tak-orebro.mp4" aria-label="Sprutmålning av tak"></video><figcaption>Sprutmålning av tak</figcaption></figure>
+  <figure class="sc"><img src="img/tapetsering-efter-oppen-spis-orebro-560.webp" alt="Ny tapet i vardagsrum med öppen spis, Örebro" width="560" height="700"><figcaption>Tapet och öppen spis</figcaption></figure>
+  <figure class="sc"><img src="img/malade-koksluckor-orebro-700.webp" alt="Nymålade köksluckor och skåp, Örebro" width="700" height="933"><figcaption>Målade köksluckor</figcaption></figure>
+  <figure class="sc l"><img src="img/vaggmalning-motiv-orebro-700.webp" alt="Handmålad väggmålning i barnmiljö, Örebro" width="700" height="525"><figcaption>Väggmålning i barnmiljö</figcaption></figure>
   <figure class="sc"><img src="img/malning-vaggar-tak-orebro-700.webp" alt="Nymålade väggar och tak i vardagsrum med grönt sideboard, Örebro" width="700" height="875"><figcaption>Vardagsrum, väggar och tak</figcaption></figure>
-  <figure class="sc l"><img src="img/fasadmalning-nybygge-orebro-800.webp" alt="Fasadmålning av nybyggt hus med grå panel, Örebro" width="800" height="569"><figcaption>Nybygge, fasad och garage</figcaption></figure>
-  <figure class="sc"><img src="img/malat-kok-orebro-700.webp" alt="Kök med nymålade väggar, Örebro" width="700" height="875"><figcaption>Kök, väggar och tak</figcaption></figure>
-  <figure class="sc"><img src="img/malning-trapphall-orebro-700.webp" alt="Nymålad trapphall med vitt trappräcke, Örebro" width="700" height="875"><figcaption>Trapphall och räcke</figcaption></figure>
-  <figure class="sc"><img src="img/invandig-malning-vardagsrum-orebro-700.webp" alt="Ljust nymålat vardagsrum, Örebro" width="700" height="875"><figcaption>Vardagsrum</figcaption></figure>
   <span class="slbl"><b>Utvalda jobb</b> i Örebro</span>
  </div>
  </div>
@@ -649,16 +697,47 @@ footer.ft{background:#0a0908;padding:clamp(50px,6vw,80px) 0 calc(28px + env(safe
    <p class="lede">Från ett enskilt rum till hela huset. Vi tar hand om allt från spackel till sista strykningen.</p>
   </div>
   <div class="sgrid">
-   <article class="svc rv"><img loading="lazy" src="img/invandig-malning-vardagsrum-orebro-700.webp" srcset="img/invandig-malning-vardagsrum-orebro-700.webp 700w, img/invandig-malning-vardagsrum-orebro-1200.webp 1200w" sizes="(max-width:640px) 90vw,(max-width:1000px) 45vw,400px" alt="Invändig målning av vardagsrum i Örebro" width="700" height="875"><span class="num">01</span><div class="in"><h3>Invändig målning</h3><p>Väggar, tak och snickerier i allt från ett rum till hela huset. Rätt färg, rätt glans och raka linjer.</p><div class="row"><a class="btn" href="tel:+4619121141"><svg class="i"><use href="#phone"/></svg>Ring</a><a class="btn ghost" href="#offert">Offert</a></div></div></article>
-   <article class="svc rv"><img loading="lazy" src="img/fasad-panel-malning-orebro-700.webp" srcset="img/fasad-panel-malning-orebro-700.webp 700w, img/fasad-panel-malning-orebro-1200.webp 1200w" sizes="(max-width:640px) 90vw,(max-width:1000px) 45vw,400px" alt="Nymålad grå träpanel på ett nybyggt hus i Örebro" width="700" height="522"><span class="num">02</span><div class="in"><h3>Fasadmålning</h3><p>Utvändig målning av fasad, panel och garage. Även nybyggen som ska få sin första behandling.</p><div class="row"><a class="btn" href="tel:+4619121141"><svg class="i"><use href="#phone"/></svg>Ring</a><a class="btn ghost" href="#offert">Offert</a></div></div></article>
-   <article class="svc rv"><img loading="lazy" src="img/tapetsering-tapet-orebro-700.webp" sizes="(max-width:640px) 90vw,400px" alt="Tapetsering med blommig tapet i ett hem i Örebro" width="691" height="1269"><span class="num">03</span><div class="in"><h3>Tapetsering</h3><p>Ny tapet i hall, kök eller sovrum. Väggen förbereds så att mönstret sitter rakt och skarvarna inte syns.</p><div class="row"><a class="btn" href="tel:+4619121141"><svg class="i"><use href="#phone"/></svg>Ring</a><a class="btn ghost" href="#offert">Offert</a></div></div></article>
-   <article class="svc rv"><img loading="lazy" src="img/spackling-vagg-orebro-700.webp" sizes="(max-width:640px) 90vw,400px" alt="Målare spacklar en vägg inför målning i Örebro" width="700" height="1194"><span class="num">04</span><div class="in"><h3>Spackling och puts</h3><p>En jämn yta att måla på, även på gamla tretexväggar och väggar med flera lager tapet.</p><div class="row"><a class="btn" href="tel:+4619121141"><svg class="i"><use href="#phone"/></svg>Ring</a><a class="btn ghost" href="#offert">Offert</a></div></div></article>
-   <article class="svc rv"><img loading="lazy" src="img/malning-snickerier-dorrar-orebro-700.webp" srcset="img/malning-snickerier-dorrar-orebro-700.webp 700w, img/malning-snickerier-dorrar-orebro-1200.webp 1200w" sizes="(max-width:640px) 90vw,(max-width:1000px) 45vw,400px" alt="Nymålade vita dörrar och foder i en hall i Örebro" width="700" height="875"><span class="num">05</span><div class="in"><h3>Målning av snickerier</h3><p>Dörrar, foder, lister och trappräcken som får en slät och hållbar finish.</p><div class="row"><a class="btn" href="tel:+4619121141"><svg class="i"><use href="#phone"/></svg>Ring</a><a class="btn ghost" href="#offert">Offert</a></div></div></article>
-   <article class="svc txt rv"><span class="ic"><svg><use href="#tools"/></svg></span><span class="num">06</span><div class="in"><h3>Mindre bygg- och snickeriarbeten</h3><p>Mindre bygg- och snickerijobb i samband med måleriet. Berätta vad du behöver när du begär offert.</p><div class="row"><a class="btn" href="tel:+4619121141"><svg class="i"><use href="#phone"/></svg>Ring</a><a class="btn ghost" href="#offert">Offert</a></div></div></article>
+   <article class="svc rv"><img loading="lazy" src="img/gron-vardagsrum-orebro-700.webp" alt="Vardagsrum målat i grönt med vita lister, Örebro" width="700" height="525"><span class="num">01</span><div class="in"><h3>Invändig målning</h3><p>Väggar, tak och snickerier i allt från ett rum till hela huset. Rätt färg, rätt glans och raka linjer.</p><div class="row"><a class="btn" href="tel:+4619121141"><svg class="i"><use href="#phone"/></svg>Ring</a><a class="btn ghost" href="#offert">Offert</a></div></div></article>
+   <article class="svc rv"><img loading="lazy" src="img/fasadmalning-stallning-orebro-700.webp" alt="Fasadmålning med ställning på trähus i Örebro" width="700" height="933"><span class="num">02</span><div class="in"><h3>Fasadmålning</h3><p>Utvändig målning av fasad, panel och garage. Även nybyggen som ska få sin första behandling.</p><div class="row"><a class="btn" href="tel:+4619121141"><svg class="i"><use href="#phone"/></svg>Ring</a><a class="btn ghost" href="#offert">Offert</a></div></div></article>
+   <article class="svc rv"><video muted loop playsinline preload="none" poster="vid/takmalning-svart-tak-orebro.jpg" data-src="vid/takmalning-svart-tak-orebro.mp4" aria-label="Takmålning med färgspruta på takplåt"></video><span class="num">03</span><div class="in"><h3>Takmålning</h3><p>Tak som får ny färg och nytt skydd. Vi sprutmålar jämnt och noggrant, ända ut i kanterna.</p><div class="row"><a class="btn" href="tel:+4619121141"><svg class="i"><use href="#phone"/></svg>Ring</a><a class="btn ghost" href="#offert">Offert</a></div></div></article>
+   <article class="svc rv"><img loading="lazy" src="img/tapetsering-efter-oppen-spis-orebro-560.webp" alt="Ny mönstrad tapet i vardagsrum med öppen spis, Örebro" width="560" height="700"><span class="num">04</span><div class="in"><h3>Tapetsering</h3><p>Ny tapet i hall, kök eller vardagsrum. Väggen förbereds så att mönstret sitter rakt och skarvarna inte syns.</p><div class="row"><a class="btn" href="tel:+4619121141"><svg class="i"><use href="#phone"/></svg>Ring</a><a class="btn ghost" href="#offert">Offert</a></div></div></article>
+   <article class="svc rv"><img loading="lazy" src="img/spackling-vagg-orebro-700.webp" alt="Målare spacklar en vägg inför målning i Örebro" width="700" height="1194"><span class="num">05</span><div class="in"><h3>Spackling och puts</h3><p>En jämn yta att måla på, även på gamla tretexväggar och väggar med flera lager tapet.</p><div class="row"><a class="btn" href="tel:+4619121141"><svg class="i"><use href="#phone"/></svg>Ring</a><a class="btn ghost" href="#offert">Offert</a></div></div></article>
+   <article class="svc rv"><img loading="lazy" src="img/malade-koksluckor-orebro-700.webp" alt="Nymålade köksluckor och skåp i Örebro" width="700" height="933"><span class="num">06</span><div class="in"><h3>Målning av snickerier</h3><p>Dörrar, köksluckor, foder, lister och trappräcken som får en slät och hållbar finish.</p><div class="row"><a class="btn" href="tel:+4619121141"><svg class="i"><use href="#phone"/></svg>Ring</a><a class="btn ghost" href="#offert">Offert</a></div></div></article>
+   <article class="svc rv"><img loading="lazy" src="img/vaggmalning-barnrum-orebro-700.webp" alt="Handmålad väggmålning med motiv i barnmiljö, Örebro" width="700" height="525"><span class="num">07</span><div class="in"><h3>Dekor och väggmålning</h3><p>Väggmålningar och dekoreffekter, som tegelmönster eller handmålade motiv i barnrum.</p><div class="row"><a class="btn" href="tel:+4619121141"><svg class="i"><use href="#phone"/></svg>Ring</a><a class="btn ghost" href="#offert">Offert</a></div></div></article>
+   <article class="svc txt rv"><span class="ic"><svg><use href="#tools"/></svg></span><span class="num">08</span><div class="in"><h3>Mindre bygg- och snickeriarbeten</h3><p>Mindre bygg- och snickerijobb i samband med måleriet. Berätta vad du behöver när du begär offert.</p><div class="row"><a class="btn" href="tel:+4619121141"><svg class="i"><use href="#phone"/></svg>Ring</a><a class="btn ghost" href="#offert">Offert</a></div></div></article>
   </div>
   <div class="sbar rv"><p>Osäker på vad jobbet kräver? <span>Ring och beskriv det, så hjälper vi dig vidare.</span></p><div class="ctas"><a class="btn" href="tel:+4619121141"><svg class="i"><use href="#phone"/></svg>019-12 11 41</a><a class="btn dark" href="#offert">Begär offert</a></div></div>
  </div>
 </section>
+<section id="fore-efter" aria-labelledby="bah">
+ <div class="wrap">
+  <div class="shead rv" style="margin-bottom:0"><div><span class="tape or">Före och efter</span><h2 class="h2" id="bah">Samma rum.<br><em>Helt ny känsla.</em></h2></div><p class="lede">Riktiga jobb, fotade före och efter. Så ser det ut när underarbetet är gjort ordentligt.</p></div>
+  <div class="bagrid">
+   <article class="ba rv"><div class="pair"><figure class="f"><img loading="lazy" src="img/veranda-inne-fore-orebro-560.webp" alt="Inglasad veranda med mörka träpartier före målning" width="560" height="700"><span class="lab">Före</span></figure><figure class="e"><img loading="lazy" src="img/veranda-inne-efter-orebro-900.webp" alt="Samma veranda med ljust målade partier efter målning" width="900" height="1125"><span class="lab">Efter</span></figure></div><h3>Inglasad veranda, inne</h3><p>Mörka träpartier målade i ljust. Rummet känns dubbelt så stort.</p></article>
+   <article class="ba rv"><div class="pair"><figure class="f"><img loading="lazy" src="img/veranda-fore-orebro-560.webp" alt="Verandans mörka fönsterpartier utifrån före målning" width="560" height="700"><span class="lab">Före</span></figure><figure class="e"><img loading="lazy" src="img/veranda-efter-orebro-900.webp" alt="Verandans vita fönsterpartier utifrån efter målning" width="900" height="1125"><span class="lab">Efter</span></figure></div><h3>Inglasad veranda, ute</h3><p>Fönsterpartier och stolpar som gick från mörkt trä till vitt.</p></article>
+   <article class="ba rv"><div class="pair"><figure class="f"><img loading="lazy" src="img/tapetsering-fore-orebro-560.webp" alt="Vardagsrum med spacklade väggar före tapetsering" width="560" height="700"><span class="lab">Före</span></figure><figure class="e"><img loading="lazy" src="img/tapetsering-efter-oppen-spis-orebro-900.webp" alt="Samma vardagsrum med ny mönstrad tapet efter tapetsering" width="900" height="1125"><span class="lab">Efter</span></figure></div><h3>Vardagsrum med öppen spis</h3><p>Väggarna spacklades och slipades, sedan kom den nya tapeten upp.</p></article>
+   <article class="ba rv"><div class="pair"><figure class="f"><img loading="lazy" src="img/tegeleffekt-fore-orebro-560.webp" alt="Slät grå vägg med de första tegelstenarna markerade" width="560" height="700"><span class="lab">Före</span></figure><figure class="e"><img loading="lazy" src="img/tegeleffekt-efter-orebro-900.webp" alt="Färdig vägg med målad tegeleffekt" width="900" height="1125"><span class="lab">Efter</span></figure></div><h3>Tegeleffekt på vägg</h3><p>En slät vägg som fick ett målat tegelmönster, sten för sten.</p></article>
+  </div>
+  <div class="bacta rv"><p>Har du ett rum som behöver samma lyft?</p><div class="ctas"><a class="btn" href="tel:+4619121141"><svg class="i"><use href="#phone"/></svg>Ring 019-12 11 41</a><a class="btn dark" href="#offert">Begär offert<svg class="i arrow"><use href="#arr"/></svg></a></div></div>
+ </div>
+</section>
+
+<section id="se-oss-jobba" class="grain" aria-labelledby="seh">
+ <div class="wrap">
+  <div class="shead rv" style="margin-bottom:0"><div><span class="tape">Se oss jobba</span><h2 class="h2" id="seh">Från taket<br><em>till sista listen.</em></h2></div><p class="lede">Korta klipp från riktiga jobb. Spruta, roller, pensel och tejp, alltid med samma noggrannhet.</p></div>
+ </div>
+ <div class="reel" id="reel">
+  <figure><video muted loop playsinline preload="none" poster="vid/takmalning-spruta-orebro.jpg" data-src="vid/takmalning-spruta-orebro.mp4" aria-label="Takmålning: Sprutmålning av tak"></video><figcaption>Takmålning<small>Sprutmålning av tak</small></figcaption></figure>
+  <figure><video muted loop playsinline preload="none" poster="vid/sprutmalning-vagg-orebro.jpg" data-src="vid/sprutmalning-vagg-orebro.mp4" aria-label="Sprutmålning: Väggar och tak inomhus"></video><figcaption>Sprutmålning<small>Väggar och tak inomhus</small></figcaption></figure>
+  <figure><video muted loop playsinline preload="none" poster="vid/dorrar-sprutmalning-orebro.jpg" data-src="vid/dorrar-sprutmalning-orebro.mp4" aria-label="Dörrar: Maskerat och sprutat"></video><figcaption>Dörrar<small>Maskerat och sprutat</small></figcaption></figure>
+  <figure><video muted loop playsinline preload="none" poster="vid/maskeringstejp-raka-linjer-orebro.jpg" data-src="vid/maskeringstejp-raka-linjer-orebro.mp4" aria-label="Raka linjer: Tejpen av, kanten kvar"></video><figcaption>Raka linjer<small>Tejpen av, kanten kvar</small></figcaption></figure>
+  <figure><video muted loop playsinline preload="none" poster="vid/spackling-yta-orebro.jpg" data-src="vid/spackling-yta-orebro.mp4" aria-label="Spackling: En jämn yta först"></video><figcaption>Spackling<small>En jämn yta först</small></figcaption></figure>
+  <figure><video muted loop playsinline preload="none" poster="vid/rollning-vagg-orebro.jpg" data-src="vid/rollning-vagg-orebro.mp4" aria-label="Rollning: Mörkt blir ljust"></video><figcaption>Rollning<small>Mörkt blir ljust</small></figcaption></figure>
+  <figure><video muted loop playsinline preload="none" poster="vid/pensel-kanter-orebro.jpg" data-src="vid/pensel-kanter-orebro.mp4" aria-label="Pensel: Kanter för hand"></video><figcaption>Pensel<small>Kanter för hand</small></figcaption></figure>
+ </div>
+ <div class="wrap reelcta rv"><p>Vill du ha samma noggrannhet hemma?</p><div class="ctas"><a class="btn" href="tel:+4619121141"><svg class="i"><use href="#phone"/></svg>Ring 019-12 11 41</a><a class="btn ghost" href="#offert">Begär offert<svg class="i arrow"><use href="#arr"/></svg></a></div></div>
+</section>
+
 
 <section id="sa-gar-det-till" aria-labelledby="pgh">
  <div class="wrap">
@@ -680,14 +759,23 @@ footer.ft{background:#0a0908;padding:clamp(50px,6vw,80px) 0 calc(28px + env(safe
 <section id="jobb" class="grain" aria-labelledby="jbh">
  <div class="wrap">
   <div class="shead rv"><div><span class="tape">Senaste jobben</span><h2 class="h2" id="jbh">Hem i Örebro.<br><em>Färdigmålade.</em></h2></div><p class="lede">Ett urval av jobb vi gjort, från nybyggd fasad till kök och hall.</p></div>
-  <div class="gal" id="gal">
-   <figure class="a rv"><img loading="lazy" src="img/malning-vaggar-tak-orebro-700.webp" data-full="img/malning-vaggar-tak-orebro-1200.webp" alt="Nymålade väggar och tak i ett vardagsrum med grönt sideboard i Örebro" width="700" height="875"><figcaption>Vardagsrum, väggar och tak</figcaption></figure>
-   <figure class="b rv"><img loading="lazy" src="img/fasadmalning-nybygge-orebro-800.webp" data-full="img/fasadmalning-nybygge-orebro-800.webp" alt="Fasadmålning av nybyggt hus med grå panel i Örebro" width="800" height="569"><figcaption>Nybygge, fasad</figcaption></figure>
-   <figure class="c rv"><img loading="lazy" src="img/malat-kok-orebro-700.webp" data-full="img/malat-kok-orebro-1200.webp" alt="Kök med nymålade väggar i ett hem i Örebro" width="700" height="875"><figcaption>Kök</figcaption></figure>
-   <figure class="d rv"><img loading="lazy" src="img/malning-trapphall-orebro-700.webp" data-full="img/malning-trapphall-orebro-1200.webp" alt="Nymålad trapphall med vitt trappräcke i Örebro" width="700" height="875"><figcaption>Trapphall och räcke</figcaption></figure>
-   <figure class="e rv"><img loading="lazy" src="img/fasad-kvall-nybygge-orebro-635.webp" data-full="img/fasad-kvall-nybygge-orebro-635.webp" alt="Nymålad fasad på nybyggt hus i kvällsljus i Örebro" width="635" height="407"><figcaption>Fasad i kvällsljus</figcaption></figure>
-   <figure class="f rv"><img loading="lazy" src="img/invandig-malning-vardagsrum-orebro-700.webp" data-full="img/invandig-malning-vardagsrum-orebro-1200.webp" alt="Ljust nymålat vardagsrum med soffa i Örebro" width="700" height="875"><figcaption>Vardagsrum</figcaption></figure>
-   <figure class="h rv"><img loading="lazy" src="img/fasad-panel-malning-orebro-1200.webp" data-full="img/fasad-panel-malning-orebro-1200.webp" alt="Nymålad grå träpanel och vindskiva på nybyggt hus i Örebro" width="1200" height="895" style="object-position:50% 40%"><figcaption>Panel och vindskivor</figcaption></figure>
+  <div class="mas" id="gal">
+   <figure class="rv"><img loading="lazy" src="img/veranda-inne-efter-orebro-900.webp" data-full="img/veranda-inne-efter-orebro-900.webp" alt="Inglasad veranda, inne, utfört av Lindhagens Måleri i Örebro" width="900" height="1125"><figcaption>Inglasad veranda, inne</figcaption></figure>
+   <figure class="rv w"><img loading="lazy" src="img/vaggmalning-motiv-orebro-700.webp" data-full="img/vaggmalning-motiv-orebro-1200.webp" alt="Väggmålning i barnmiljö, utfört av Lindhagens Måleri i Örebro" width="700" height="525"><figcaption>Väggmålning i barnmiljö</figcaption></figure>
+   <figure class="rv"><img loading="lazy" src="img/malade-koksluckor-orebro-700.webp" data-full="img/malade-koksluckor-orebro-1200.webp" alt="Målade köksluckor, utfört av Lindhagens Måleri i Örebro" width="700" height="933"><figcaption>Målade köksluckor</figcaption></figure>
+   <figure class="rv w"><img loading="lazy" src="img/fasad-kvall-nybygge-orebro-635.webp" data-full="img/fasad-kvall-nybygge-orebro-635.webp" alt="Nybygge, fasad, utfört av Lindhagens Måleri i Örebro" width="635" height="407"><figcaption>Nybygge, fasad</figcaption></figure>
+   <figure class="rv"><img loading="lazy" src="img/tegeleffekt-efter-orebro-560.webp" data-full="img/tegeleffekt-efter-orebro-560.webp" alt="Tegeleffekt på vägg, utfört av Lindhagens Måleri i Örebro" width="560" height="700"><figcaption>Tegeleffekt på vägg</figcaption></figure>
+   <figure class="rv"><img loading="lazy" src="img/vindsvaning-malning-orebro-700.webp" data-full="img/vindsvaning-malning-orebro-1200.webp" alt="Vindsvåning, utfört av Lindhagens Måleri i Örebro" width="700" height="1050"><figcaption>Vindsvåning</figcaption></figure>
+   <figure class="rv"><img loading="lazy" src="img/monstertapet-vagg-orebro-700.webp" data-full="img/monstertapet-vagg-orebro-1200.webp" alt="Mönstertapet, utfört av Lindhagens Måleri i Örebro" width="700" height="933"><figcaption>Mönstertapet</figcaption></figure>
+   <figure class="rv w"><img loading="lazy" src="img/gron-vardagsrum-orebro-700.webp" data-full="img/gron-vardagsrum-orebro-1200.webp" alt="Vardagsrum i grönt, utfört av Lindhagens Måleri i Örebro" width="700" height="525"><figcaption>Vardagsrum i grönt</figcaption></figure>
+   <figure class="rv"><img loading="lazy" src="img/malning-vaggar-tak-orebro-700.webp" data-full="img/malning-vaggar-tak-orebro-1200.webp" alt="Vardagsrum, väggar och tak, utfört av Lindhagens Måleri i Örebro" width="700" height="875"><figcaption>Vardagsrum, väggar och tak</figcaption></figure>
+   <figure class="rv"><img loading="lazy" src="img/veranda-vita-fonster-orebro-700.webp" data-full="img/veranda-vita-fonster-orebro-1200.webp" alt="Veranda, vita fönsterpartier, utfört av Lindhagens Måleri i Örebro" width="700" height="933"><figcaption>Veranda, vita fönsterpartier</figcaption></figure>
+   <figure class="rv"><img loading="lazy" src="img/fasadmalning-stallning-orebro-700.webp" data-full="img/fasadmalning-stallning-orebro-1200.webp" alt="Fasad på trähus, utfört av Lindhagens Måleri i Örebro" width="700" height="933"><figcaption>Fasad på trähus</figcaption></figure>
+   <figure class="rv w"><img loading="lazy" src="img/vindsvaning-kok-orebro-700.webp" data-full="img/vindsvaning-kok-orebro-1200.webp" alt="Vindsvåning, kök, utfört av Lindhagens Måleri i Örebro" width="700" height="467"><figcaption>Vindsvåning, kök</figcaption></figure>
+   <figure class="rv"><img loading="lazy" src="img/blommig-tapet-orebro-700.webp" data-full="img/blommig-tapet-orebro-1200.webp" alt="Blommig tapet, utfört av Lindhagens Måleri i Örebro" width="700" height="525"><figcaption>Blommig tapet</figcaption></figure>
+   <figure class="rv"><img loading="lazy" src="img/tapet-och-panel-orebro-700.webp" data-full="img/tapet-och-panel-orebro-1200.webp" alt="Tapet och panel, utfört av Lindhagens Måleri i Örebro" width="700" height="933"><figcaption>Tapet och panel</figcaption></figure>
+   <figure class="rv"><img loading="lazy" src="img/malning-trapphall-orebro-700.webp" data-full="img/malning-trapphall-orebro-1200.webp" alt="Trapphall och räcke, utfört av Lindhagens Måleri i Örebro" width="700" height="875"><figcaption>Trapphall och räcke</figcaption></figure>
+   <figure class="rv"><img loading="lazy" src="img/matplats-kok-orebro-700.webp" data-full="img/matplats-kok-orebro-1200.webp" alt="Kök och matplats, utfört av Lindhagens Måleri i Örebro" width="700" height="933"><figcaption>Kök och matplats</figcaption></figure>
   </div>
   <div class="galcta rv"><p>Vill du se ditt hem här nästa gång?</p><div class="ctas"><a class="btn" href="tel:+4619121141"><svg class="i"><use href="#phone"/></svg>Ring 019-12 11 41</a><a class="btn ghost" href="#offert">Begär offert<svg class="i arrow"><use href="#arr"/></svg></a></div></div>
  </div>
@@ -698,6 +786,7 @@ footer.ft{background:#0a0908;padding:clamp(50px,6vw,80px) 0 calc(28px + env(safe
  <div class="wrap ab">
   <div class="abimg rv">
    <span class="ring" aria-hidden="true"></span>
+   <div class="vin"><video muted loop playsinline preload="none" poster="vid/sprutmalning-vagg-orebro.jpg" data-src="vid/sprutmalning-vagg-orebro.mp4" aria-label="Sprutmålning i arbetskläder med Lindhagens logga"></video></div>
    <div class="ph"><img loading="lazy" src="img/lindhagens-maleri-servicebilar-orebro-800.webp" srcset="img/lindhagens-maleri-servicebilar-orebro-800.webp 800w, img/lindhagens-maleri-servicebilar-orebro-1600.webp 1600w" sizes="(max-width:1000px) 90vw,560px" alt="Lindhagens Målers två svarta servicebilar med logotyp, parkerade i Örebro" width="800" height="600"></div>
    <div class="tag">Ni känner igen oss på de svarta bilarna med den orangea penseln.</div>
   </div>
@@ -711,6 +800,7 @@ footer.ft{background:#0a0908;padding:clamp(50px,6vw,80px) 0 calc(28px + env(safe
     <div><dt>Telefon</dt><dd><a href="tel:+4619121141">019-12 11 41</a></dd></div>
     <div><dt>Öppettider</dt><dd>Mån&ndash;fre 07:30&ndash;16:00</dd></div>
     <div><dt>Google</dt><dd>5,0 från 25 recensioner</dd></div>
+    <div style="grid-column:1/-1"><dt>E-post</dt><dd><a href="mailto:kontakt@lindhagensmaleriab.se">kontakt@lindhagensmaleriab.se</a></dd></div>
    </dl>
    <div class="ctas"><a class="btn" href="tel:+4619121141"><svg class="i"><use href="#phone"/></svg>Ring oss</a><a class="btn ghost" href="#offert">Begär offert<svg class="i arrow"><use href="#arr"/></svg></a></div>
   </div>
@@ -731,7 +821,7 @@ footer.ft{background:#0a0908;padding:clamp(50px,6vw,80px) 0 calc(28px + env(safe
   <div class="form rv" id="formbox">
    <form id="qf" novalidate>
     <h3>Begär offert</h3>
-    <p class="sub">Vi svarar på vardagar mellan 07:30 och 16:00.</p>
+    <p class="sub">Vi svarar på vardagar mellan 07:30 och 16:00. Hellre mejl? <a href="mailto:kontakt@lindhagensmaleriab.se" style="color:var(--ord);font-weight:800">kontakt@lindhagensmaleriab.se</a></p>
     <div class="fg">
      <div class="fl"><input id="f1" name="namn" placeholder=" " autocomplete="name" required><label for="f1">Namn</label></div>
      <div class="fl"><input id="f2" name="tel" type="tel" placeholder=" " autocomplete="tel" required><label for="f2">Telefon</label></div>
@@ -743,6 +833,8 @@ footer.ft{background:#0a0908;padding:clamp(50px,6vw,80px) 0 calc(28px + env(safe
       <label class="tile"><input type="checkbox" name="t" value="Tapetsering"><span>Tapetsering</span></label>
       <label class="tile"><input type="checkbox" name="t" value="Spackling och puts"><span>Spackling och puts</span></label>
       <label class="tile"><input type="checkbox" name="t" value="Snickerier"><span>Snickerier</span></label>
+      <label class="tile"><input type="checkbox" name="t" value="Takmålning"><span>Takmålning</span></label>
+      <label class="tile"><input type="checkbox" name="t" value="Dekor och väggmålning"><span>Dekor och väggmålning</span></label>
       <label class="tile"><input type="checkbox" name="t" value="Annat"><span>Bygg och annat</span></label>
      </fieldset></div>
      <div class="fl full"><textarea id="f5" name="text" placeholder=" "></textarea><label for="f5">Beskriv jobbet (rum, ytor, önskemål)</label></div>
@@ -778,9 +870,9 @@ footer.ft{background:#0a0908;padding:clamp(50px,6vw,80px) 0 calc(28px + env(safe
    <div class="ctas"><a class="btn" href="tel:+4619121141"><svg class="i"><use href="#phone"/></svg>Ring oss</a><a class="btn dark" href="#offert">Begär offert</a></div>
   </div>
   <div class="rv">
-   <details open><summary>Hur får jag en offert?<span class="pm">+</span></summary><div class="ans">Ring oss på <a href="tel:+4619121141">019-12 11 41</a> eller fyll i <a href="#offert">formuläret</a>. Beskriv jobbet kort och bifoga gärna några bilder.</div></details>
+   <details open><summary>Hur får jag en offert?<span class="pm">+</span></summary><div class="ans">Ring oss på <a href="tel:+4619121141">019-12 11 41</a> eller fyll i <a href="#offert">formuläret</a>. Du kan också mejla <a href="mailto:kontakt@lindhagensmaleriab.se">kontakt@lindhagensmaleriab.se</a>. Beskriv jobbet kort och bifoga gärna några bilder.</div></details>
    <details><summary>Vilka tider jobbar ni?<span class="pm">+</span></summary><div class="ans">Måndag till fredag 07:30 till 16:00.</div></details>
-   <details><summary>Målar ni både inne och ute?<span class="pm">+</span></summary><div class="ans">Ja. Vi gör invändig målning, fasadmålning, tapetsering, spackling och putsning, målning av snickerier samt mindre bygg- och snickeriarbeten.</div></details>
+   <details><summary>Målar ni både inne och ute?<span class="pm">+</span></summary><div class="ans">Ja. Vi gör invändig målning, fasadmålning, takmålning, tapetsering, spackling och putsning, målning av snickerier, dekor och väggmålning samt mindre bygg- och snickeriarbeten.</div></details>
    <details><summary>Kan jag få hjälp med färgval?<span class="pm">+</span></summary><div class="ans">Ja. Vi ger gärna råd om kulör, glans och upplägg när vi går igenom jobbet med dig.</div></details>
    <details><summary>Städar ni efter er?<span class="pm">+</span></summary><div class="ans">Ja. Arbetsplatsen lämnas städad när jobbet är klart.</div></details>
    <details><summary>Gäller ROT-avdrag för måleri?<span class="pm">+</span></summary><div class="ans">Måleriarbete i ditt hem kan ge rätt till ROT-avdrag på arbetskostnaden. Fråga oss när du begär offert.</div></details>
@@ -804,9 +896,9 @@ footer.ft{background:#0a0908;padding:clamp(50px,6vw,80px) 0 calc(28px + env(safe
     <p>Målare i Örebro. Invändig målning, fasad, tapet och spackel med noggrant underarbete.</p>
     <a class="fgb" href="https://www.google.com/maps?cid=3916673546922900607" target="_blank" rel="noopener"><span class="gcirc"><svg><use href="#g"/></svg></span><span><b>5,0</b> <span class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span><br><small>25 recensioner på Google</small></span></a>
    </div>
-   <div><p class="fh">Tjänster</p><ul class="sq"><li><a href="#tjanster">Invändig målning</a></li><li><a href="#tjanster">Fasadmålning</a></li><li><a href="#tjanster">Tapetsering</a></li><li><a href="#tjanster">Spackling och puts</a></li><li><a href="#tjanster">Snickerier</a></li></ul></div>
-   <div><p class="fh">Sidan</p><ul class="sq"><li><a href="#omdomen">Omdömen</a></li><li><a href="#jobb">Senaste jobben</a></li><li><a href="#om-oss">Om oss</a></li><li><a href="#fragor">Vanliga frågor</a></li><li><a href="#offert">Begär offert</a></li></ul></div>
-   <div><p class="fh">Kontakt</p><ul><li><a href="tel:+4619121141">019-12 11 41</a></li><li>Mobil <a href="tel:+46737713377">073-771 33 77</a></li><li>Mån&ndash;fre 07:30&ndash;16:00</li><li>Örebro</li><li><a href="https://www.google.com/maps?cid=3916673546922900607" target="_blank" rel="noopener">Hitta oss på Google</a></li></ul></div>
+   <div><p class="fh">Tjänster</p><ul class="sq"><li><a href="#tjanster">Invändig målning</a></li><li><a href="#tjanster">Fasadmålning</a></li><li><a href="#tjanster">Tapetsering</a></li><li><a href="#tjanster">Spackling och puts</a></li><li><a href="#tjanster">Snickerier</a></li><li><a href="#tjanster">Takmålning</a></li><li><a href="#tjanster">Dekor och väggmålning</a></li></ul></div>
+   <div><p class="fh">Sidan</p><ul class="sq"><li><a href="#omdomen">Omdömen</a></li><li><a href="#fore-efter">Före och efter</a></li><li><a href="#se-oss-jobba">Se oss jobba</a></li><li><a href="#jobb">Senaste jobben</a></li><li><a href="#om-oss">Om oss</a></li><li><a href="#fragor">Vanliga frågor</a></li><li><a href="#offert">Begär offert</a></li></ul></div>
+   <div><p class="fh">Kontakt</p><ul><li><a href="tel:+4619121141">019-12 11 41</a></li><li>Mobil <a href="tel:+46737713377">073-771 33 77</a></li><li><a href="mailto:kontakt@lindhagensmaleriab.se">kontakt@lindhagensmaleriab.se</a></li><li>Mån&ndash;fre 07:30&ndash;16:00</li><li>Örebro</li><li><a href="https://www.google.com/maps?cid=3916673546922900607" target="_blank" rel="noopener">Hitta oss på Google</a></li></ul></div>
   </div>
   <div class="fbot"><span>&copy; <span id="yr">2026</span> Lindhagens Måleri AB</span><span>Webbplatsdemo</span></div>
  </div>
@@ -822,7 +914,7 @@ requestAnimationFrame(function(){hero.classList.add('go')});
 var pics=[].slice.call(d.querySelectorAll('#slides picture')),cur=0,mcap=d.getElementById('mcap'),mob=w.matchMedia('(max-width:1000px)');
 if(!rm&&pics.length>1&&mob.matches){w.addEventListener('load',function(){pics.slice(1).forEach(function(p){p.querySelector('img').src=p.dataset.m});setInterval(function(){pics[cur].classList.remove('on');cur=(cur+1)%pics.length;pics[cur].classList.add('on');if(mcap){mcap.style.opacity=0;setTimeout(function(){mcap.textContent=pics[cur].dataset.cap||'Våra servicebilar';mcap.style.opacity=1},400)}},4800);});}
 var sc=[].slice.call(d.querySelectorAll('#show .sc')),si=0;
-function place(){sc.forEach(function(c,i){var k=(i-si+sc.length)%sc.length;c.className=c.className.replace(/\s?p\d/g,'')+(k<4?' p'+k:'')})}
+function place(){sc.forEach(function(c,i){var k=(i-si+sc.length)%sc.length;c.className=c.className.replace(/\s?p\d/g,'')+(k<4?' p'+k:'');var v=c.querySelector('video');if(v&&!rm){if(k===0){if(v.dataset.src){v.src=v.dataset.src;delete v.dataset.src}var p=v.play();p&&p.catch(function(){})}else v.pause()}})}
 place();if(!rm&&sc.length)setInterval(function(){si=(si+1)%sc.length;place()},4200);
 /* fly emblem */
 var S={};
@@ -862,6 +954,11 @@ function loadMap(){if(mapDone)return;mapDone=true;var l=d.createElement('link');
  L.circleMarker(c,{radius:9,color:'#fff',weight:3,fillColor:'#e8683a',fillOpacity:1}).addTo(m).bindTooltip('Örebro',{permanent:true,direction:'top',offset:[0,-12],className:'mlabel'});
  setTimeout(function(){m.invalidateSize()},200);};d.body.appendChild(s);}
 var mio=new IntersectionObserver(function(es){if(es[0].isIntersecting){loadMap();mio.disconnect()}},{rootMargin:'600px'});mio.observe(mapEl);
+/* videos: load + play only while visible */
+var vids=[].slice.call(d.querySelectorAll('video[data-src]'));
+function vload(v){if(v.dataset.src){v.src=v.dataset.src;delete v.dataset.src}}
+if(!rm){var vio=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(v.closest('.sc'))return;if(e.isIntersecting){vload(v);var p=v.play();p&&p.catch(function(){})}else{v.pause()}})},{threshold:.35});
+vids.forEach(function(v){vio.observe(v)});}
 d.getElementById('yr').textContent=new Date().getFullYear();
 })();
 </script>
