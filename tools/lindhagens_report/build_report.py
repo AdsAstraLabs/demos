@@ -46,7 +46,8 @@ DEMAND = [('målare örebro', 390, 17, 'Chrome'), ('målerifirma örebro', 30, C
           ('måleriföretag örebro', 20, None, None), ('tapetsering örebro', 10, CENTRE['tapetsering'], None), ('takmålning örebro', 10, CENTRE['takmålning'], None),
           ('måla köksluckor örebro', 10, None, None), ('sprutmålning örebro', 10, None, None), ('målare karlskoga', 50, None, None), ('målare kumla', 30, None, None)]
 BASE = 680; TOWN = 150
-lo = BASE * 0.11 * 0.22 * 0.40; hi = BASE * 0.18 * 0.22 * 0.40; JOB = 8000  # Rasmus 12-17: small jobs 2-3k kr, full summer exterior 10-20k kr; ~4 in 10 jobs exteriors -> ~8k avg
+lo = BASE * 0.11 * 0.22 * 0.40; hi = BASE * 0.18 * 0.22 * 0.40; JOB = 15000  # Luke 12-17: target avg as SEO brings bigger jobs; Rasmus today ~4-5k
+JOB_NOW = 4500
 REV = [('Krafft Måleri AB', 67), ('EBL Måleri AB', 21), ('Sandå Örebro AB', 16), ('TH:s Måleri AB', 15), ('Kaefer måleri', 9), ('Örebro Måleri', 7), ('MG Måleri i Örebro', 7)]
 ORGANIC = [('orebromaleri.se', 1), ('krafft-maleri.se', 2), ('sanda.se', 3), ('thsmaleri.se', 4), ('zebra-maleri.se', 5), ('hitta.se', 7), ('maleriorebro.se', 8)]
 IG = 'https://www.instagram.com/lindhagensmaleri/'
@@ -104,7 +105,7 @@ L['sv'] = dict(
  costh='Vad det <em>kostar</em> dig', costp='Vi räknar försiktigt, med samma modell som vi använder för alla våra kunder. Andelarna kommer från riktiga förfrågningar och jobb hos våra kunder.',
  calc=[(f'{BASE}', 'köpsökningar i månaden i Örebro'), ('11–18 %', 'väljer någon av de 3 första på kartan'), ('22 %', 'av dem hör av sig'), ('40 %', 'av förfrågningarna blir jobb')],
  res=[(f'{lo:.0f}–{hi:.0f}', 'extra jobb i månaden'), (f'{nb(round(lo*JOB,-3))}–{nb(round(hi*JOB,-3))} kr', 'i månaden'), (f'{lo*JOB*12/1e6:.1f}–{hi*JOB*12/1e6:.1f} miljoner kr'.replace('.', ','), 'om året')],
- costnote=f'Räknat på dina egna siffror: 2 000–3 000 kr för mindre jobb och 10 000–20 000 kr för en hel fasad på sommaren. Med ungefär 4 av 10 jobb som fasader över året blir snittet runt {nb(JOB)} kr per jobb. Grannorterna ({TOWN} sökningar i månaden till) ingår inte, och inte heller att större fasadjobb ofta leder till fler jobb genom rekommendationer.',
+ costnote=f'Räknat på {nb(JOB)} kr per jobb: snittet när synligheten och recensionerna ger dig fler fasader och större jobb, och priserna kan följa med. Med ditt snitt idag (4 000–5 000 kr) är det redan {nb(round(lo*JOB_NOW,-3))}–{nb(round(hi*JOB_NOW,-3))} kr i månaden. Grannorterna ({TOWN} sökningar i månaden till) ingår inte.',
  proofh='Resultat hos <em>våra kunder</em>', proofp='Riktiga före- och eftersiffror från Googles Search Console, samma kartkontroller som ovan och förfrågningsspårningen på webbplatserna. Kunderna är trädfirmor i Kanada och visas utan namn.',
  pcols=['Kund', 'Vad vi mätte', 'Före', 'Efter'],
  prows=[('Häckfirma, Ottawa', 'Punkter där de är bland de 3 första på kartan för ”cedar hedge trimming”', '0 av 8', '8 av 8'),
@@ -181,7 +182,7 @@ L['en'] = dict(
  costh='What it <em>costs</em> you', costp='We count conservatively, with the same model we use for all our clients. The shares come from real enquiries and jobs at our clients.',
  calc=[(f'{BASE}', 'buyer searches a month in Örebro'), ('11–18%', 'pick one of the map’s top 3'), ('22%', 'of them get in touch'), ('40%', 'of enquiries become jobs')],
  res=[(f'{lo:.0f}–{hi:.0f}', 'extra jobs a month'), (f'{nb(round(lo*JOB,-3))}–{nb(round(hi*JOB,-3))} SEK', 'a month'), (f'{lo*JOB*12/1e6:.1f}–{hi*JOB*12/1e6:.1f} million SEK', 'a year')],
- costnote=f'Based on your own numbers: 2,000–3,000 SEK for smaller jobs and 10,000–20,000 SEK for a full exterior in summer. With about 4 in 10 jobs being exteriors over the year, the average comes to around {nb(JOB)} SEK a job. The nearby towns ({TOWN} more searches a month) are not included, nor are the referrals bigger exterior jobs often bring.',
+ costnote=f'Based on {nb(JOB)} SEK a job: the average once the visibility and reviews bring you more facades and bigger jobs, with prices that can follow. At your average today (4,000–5,000 SEK) it is already {nb(round(lo*JOB_NOW,-3))}–{nb(round(hi*JOB_NOW,-3))} SEK a month. The nearby towns ({TOWN} more searches a month) are not included.',
  proofh='Results at <em>our clients</em>', proofp='Real before-and-after numbers from Google’s Search Console, the same map checks as above and the enquiry tracking on each website. The clients are tree companies in Canada and are shown without their names.',
  pcols=['Client', 'What we measured', 'Before', 'After'],
  prows=[('Hedge company, Ottawa', 'Spots in the map’s top 3 for “cedar hedge trimming”', '0 of 8', '8 of 8'),
