@@ -50,6 +50,7 @@ lo = BASE * 0.11 * 0.22 * 0.40; hi = BASE * 0.18 * 0.22 * 0.40; JOB = 15000
 REV = [('Krafft Måleri AB', 67), ('EBL Måleri AB', 21), ('Sandå Örebro AB', 16), ('TH:s Måleri AB', 15), ('Kaefer måleri', 9), ('Örebro Måleri', 7), ('MG Måleri i Örebro', 7)]
 ORGANIC = [('orebromaleri.se', 1), ('krafft-maleri.se', 2), ('sanda.se', 3), ('thsmaleri.se', 4), ('zebra-maleri.se', 5), ('hitta.se', 7), ('maleriorebro.se', 8)]
 IG = 'https://www.instagram.com/lindhagensmaleri/'
+SITE_LINK = False  # Luke 12-17: hide website links until he says; set True to restore
 def nb(n): return f'{int(n):,}'.replace(',', ' ')
 
 # ---------- copy ----------
@@ -274,7 +275,7 @@ def page(t):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Manrope:wght@400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><style>{CSS}</style></head><body>
-<header class="top"><div class="wrap"><a class="brand" href="../"><span class="em">{LOGO}</span><span>LINDHAGENS <b>MÅLERI</b></span></a><a class="lng" href="{t['other']}">{e(t['otherlbl'])}</a></div></header>
+<header class="top"><div class="wrap">{('<a class="brand" href="../">' if SITE_LINK else '<span class="brand">')}<span class="em">{LOGO}</span><span>LINDHAGENS <b>MÅLERI</b></span>{('</a>' if SITE_LINK else '</span>')}<a class="lng" href="{t['other']}">{e(t['otherlbl'])}</a></div></header>
 <section class="hero"><div class="wrap"><p class="kick">{e(t['eyebrow'])}</p><h1>{e(t['h1a'])} <span>{e(t['h1b'])}</span></h1><p class="sub">{t['sub']}</p><p class="lede">{e(t['lede'])}</p><p class="when">{e(t['when'])}</p><nav class="steps">{steps}</nav></div></section>
 <section id="s1" class="sec dark"><div class="wrap"><p class="num">1 · {e(t['steps'][0])}</p><h2>{e(t['scoreh'])}</h2><p class="lede">{e(t['scorep'])}</p><div class="meters">{meters}</div><p class="verdict">{e(t['verdict'])}</p></div></section>
 <section id="s2" class="sec"><div class="wrap"><p class="num">2 · {e(t['steps'][1])}</p><h2>{t['dh']}</h2><p class="lede d">{e(t['dp'])}</p>
@@ -288,7 +289,7 @@ def page(t):
 <div class="aitake"><p>{t['aitake']}</p><div><h4>{e(t['airiv'])}</h4><ul class="riv">{airiv}</ul></div></div></div></section>
 <section id="s5" class="sec green"><div class="wrap"><p class="num">5 · {e(t['steps'][4])}</p><h2>{t['strh']}</h2><p class="lede d">{e(t['strp'])}</p>
 <div class="str"><div class="card"><span class="bigv">25</span><h3>{e(t['str1h'])}</h3><p>{e(t['str1p'])}</p><h4>{e(t['revh'])}</h4>{revbars}</div>
-<div class="card"><span class="bigv">94</span><h3>{e(t['str2h'])}</h3><p>{e(t['str2p'])}</p><h4>{e(t['speedlbl'])}</h4>{speed}<ul class="ticks">{done}</ul><a class="btn" href="../">{e(t['seesite'])} →</a></div>
+<div class="card"><span class="bigv">94</span><h3>{e(t['str2h'])}</h3><p>{e(t['str2p'])}</p><h4>{e(t['speedlbl'])}</h4>{speed}<ul class="ticks">{done}</ul>{(f'<a class="btn" href="../">{e(t["seesite"])} →</a>' if SITE_LINK else '')}</div>
 <div class="card wide"><span class="bigv">60+</span><h3>{e(t['str3h'])}</h3><p>{e(t['str3p'])}</p><div class="thumbs"><img src="../img/veranda-inne-efter-orebro-560.webp" alt="" loading="lazy"><img src="../img/malade-koksluckor-orebro-700.webp" alt="" loading="lazy"><img src="../img/vaggmalning-motiv-orebro-700.webp" alt="" loading="lazy"><img src="../img/tapetsering-efter-oppen-spis-orebro-560.webp" alt="" loading="lazy"><img src="../vid/takmalning-svart-tak-orebro.jpg" alt="" loading="lazy"></div><a class="iglink" href="{IG}" target="_blank" rel="noopener">@lindhagensmaleri</a></div></div></div></section>
 <section id="s6" class="sec"><div class="wrap"><p class="num">6 · {e(t['steps'][5])}</p><h2>{t['gaph']}</h2><p class="lede d">{e(t['gapp'])}</p><div class="gaps">{gaps}</div>
 <div class="serp"><h4>{'Sida 1 för ”målare örebro” idag' if t['lang']=='sv' else 'Page 1 for “målare örebro” today'}</h4><ol>{org}</ol><p class="miss">{'Lindhagens Måleri: inte bland de 100 första' if t['lang']=='sv' else 'Lindhagens Måleri: not in the first 100'}</p></div></div></section>
@@ -296,7 +297,7 @@ def page(t):
 <section id="s8" class="sec"><div class="wrap"><p class="num">8 · {e(t['steps'][7])}</p><h2>{t['proofh']}</h2><p class="lede d">{e(t['proofp'])}</p><div class="tbl"><table><thead><tr>{''.join(f'<th>{e(c)}</th>' for c in t['pcols'])}</tr></thead><tbody>{prows}</tbody></table></div></div></section>
 <section id="s9" class="sec dark"><div class="wrap"><p class="num">9 · {e(t['steps'][8])}</p><h2>{t['planh']}</h2><p class="lede">{e(t['planp'])}</p><div class="phases">{phases}</div>
 <div class="two2"><div class="meas"><h3>{e(t['meash'])}</h3><p>{e(t['measp'])}</p><ul>{meas}</ul></div><div class="need"><h4>{e(t['need'])}</h4><ul>{need}</ul></div></div></div></section>
-<section class="cta"><div class="wrap"><span class="em big">{LOGO}</span><h2>{e(t['finalh'])}<br><span>{e(t['finalh2'])}</span></h2><p>{e(t['finalp'])}</p><a class="btn" href="../">{e(t['finalbtn'])} →</a><p class="fn">{e(t['finalnote'])}</p></div></section>
+<section class="cta"><div class="wrap"><span class="em big">{LOGO}</span><h2>{e(t['finalh'])}<br><span>{e(t['finalh2'])}</span></h2><p>{e(t['finalp'])}</p>{(f'<a class="btn" href="../">{e(t["finalbtn"])} →</a>' if SITE_LINK else '')}<p class="fn">{e(t['finalnote'])}</p></div></section>
 <section class="srcs"><div class="wrap"><h3>{e(t['srch'])}</h3><ol>{srcs}</ol></div></section>
 <footer class="ft"><div class="wrap"><p>{e(t['foot'])}</p></div></footer>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script>
