@@ -1,11 +1,12 @@
 // 7x7 DataForSEO Maps grid for Lindhagens Maleri, Orebro (Swedish results)
 const fs = require('fs');
 const path = require('path');
-process.chdir(path.join(process.env.USERPROFILE, 'ads-astra-app'));
+
 const mg = require(path.join(process.env.USERPROFILE, 'ads-astra-app', 'map_grid'));
 const C = { lat: 59.2741, lng: 15.2066 };
 const N = 7, STEP_KM = 1.4, ZOOM = 14;
 const KW = process.argv[2] || 'målare';
+const OUTDIR = path.join(process.env.USERPROFILE, 'demos', 'tools', 'lindhagens_report');
 const dLat = STEP_KM / 111.32, dLng = STEP_KM / (111.32 * Math.cos(C.lat * Math.PI / 180));
 const pts = [];
 for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) pts.push({ r, c, lat: +(C.lat + (3 - r) * dLat).toFixed(5), lng: +(C.lng + (c - 3) * dLng).toFixed(5) });
@@ -31,7 +32,7 @@ async function one(p) {
   const freq = {};
   out.forEach(o => (o.top || []).forEach(x => { freq[x.t] = (freq[x.t] || 0) + 1; }));
   const summary = { kw: KW, cost: +cost.toFixed(4), points: out.length, found: found.length, top3, avg: found.length ? +(found.reduce((a, b) => a + b, 0) / found.length).toFixed(1) : null, best: found.length ? Math.min(...found) : null, competitorsTop3: Object.entries(freq).sort((a, b) => b[1] - a[1]).slice(0, 6) };
-  const file = path.join(process.env.USERPROFILE, 'Downloads', 'lindhagens-media', `grid-${KW.replace(/\s+/g, '-')}.json`);
+  const file = path.join(OUTDIR, 'grid-' + KW.replace(/ +/g, '-') + '.json');
   fs.writeFileSync(file, JSON.stringify({ summary, points: out }, null, 1));
   console.log(JSON.stringify(summary));
   for (let r = 0; r < N; r++) console.log(out.filter(o => o.r === r).map(o => o.err ? ' E' : (o.rank == null ? ' -' : String(o.rank).padStart(2))).join(' '));

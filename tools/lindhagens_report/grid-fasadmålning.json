@@ -1,0 +1,877 @@
+{
+ "summary": {
+  "kw": "fasadmålning",
+  "cost": 0.086,
+  "points": 49,
+  "found": 0,
+  "top3": 0,
+  "avg": null,
+  "best": null,
+  "competitorsTop3": [
+   [
+    "Örebro Fasadbyte & Fasadmålning i Närke",
+    19
+   ],
+   [
+    "EBL Måleri AB",
+    13
+   ],
+   [
+    "TH:s Måleri AB",
+    12
+   ],
+   [
+    "Örebro Måleri",
+    9
+   ],
+   [
+    "MG Måleri i Örebro",
+    9
+   ],
+   [
+    "Sandå Örebro AB",
+    5
+   ]
+  ]
+ },
+ "points": [
+  {
+   "r": 0,
+   "c": 0,
+   "lat": 59.31183,
+   "lng": 15.13276,
+   "rank": null,
+   "top": [
+    {
+     "t": "Örebro Fasadbyte & Fasadmålning i Närke",
+     "r": 5,
+     "n": 1
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 0,
+   "c": 1,
+   "lat": 59.31183,
+   "lng": 15.15737,
+   "rank": null,
+   "top": [
+    {
+     "t": "Örebro Fasadbyte & Fasadmålning i Närke",
+     "r": 5,
+     "n": 1
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 0,
+   "c": 2,
+   "lat": 59.31183,
+   "lng": 15.18199,
+   "rank": null,
+   "top": [
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 0,
+   "c": 3,
+   "lat": 59.31183,
+   "lng": 15.2066,
+   "rank": null,
+   "top": [
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 0,
+   "c": 4,
+   "lat": 59.31183,
+   "lng": 15.23121,
+   "rank": null,
+   "top": [
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 0,
+   "c": 5,
+   "lat": 59.31183,
+   "lng": 15.25583,
+   "rank": null,
+   "top": [
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 0,
+   "c": 6,
+   "lat": 59.31183,
+   "lng": 15.28044,
+   "rank": null,
+   "top": [
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "lat": 59.29925,
+   "lng": 15.13276,
+   "rank": null,
+   "top": [
+    {
+     "t": "Örebro Fasadbyte & Fasadmålning i Närke",
+     "r": 5,
+     "n": 1
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 1,
+   "c": 1,
+   "lat": 59.29925,
+   "lng": 15.15737,
+   "rank": null,
+   "top": [
+    {
+     "t": "Örebro Måleri",
+     "r": 4.9,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 1,
+   "c": 2,
+   "lat": 59.29925,
+   "lng": 15.18199,
+   "rank": null,
+   "top": [
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    },
+    {
+     "t": "Örebro Måleri",
+     "r": 4.9,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 1,
+   "c": 3,
+   "lat": 59.29925,
+   "lng": 15.2066,
+   "rank": null,
+   "top": [
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    },
+    {
+     "t": "Örebro Måleri",
+     "r": 4.9,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 1,
+   "c": 4,
+   "lat": 59.29925,
+   "lng": 15.23121,
+   "rank": null,
+   "top": [
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    },
+    {
+     "t": "Örebro Måleri",
+     "r": 4.9,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 1,
+   "c": 5,
+   "lat": 59.29925,
+   "lng": 15.25583,
+   "rank": null,
+   "top": [
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    },
+    {
+     "t": "Örebro Måleri",
+     "r": 4.9,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 1,
+   "c": 6,
+   "lat": 59.29925,
+   "lng": 15.28044,
+   "rank": null,
+   "top": [
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "lat": 59.28668,
+   "lng": 15.13276,
+   "rank": null,
+   "top": [
+    {
+     "t": "Örebro Fasadbyte & Fasadmålning i Närke",
+     "r": 5,
+     "n": 1
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "lat": 59.28668,
+   "lng": 15.15737,
+   "rank": null,
+   "top": [
+    {
+     "t": "Örebro Fasadbyte & Fasadmålning i Närke",
+     "r": 5,
+     "n": 1
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 2,
+   "c": 2,
+   "lat": 59.28668,
+   "lng": 15.18199,
+   "rank": null,
+   "top": [
+    {
+     "t": "Örebro Fasadbyte & Fasadmålning i Närke",
+     "r": 5,
+     "n": 1
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 2,
+   "c": 3,
+   "lat": 59.28668,
+   "lng": 15.2066,
+   "rank": null,
+   "top": [
+    {
+     "t": "Örebro Fasadbyte & Fasadmålning i Närke",
+     "r": 5,
+     "n": 1
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 2,
+   "c": 4,
+   "lat": 59.28668,
+   "lng": 15.23121,
+   "rank": null,
+   "top": [
+    {
+     "t": "Örebro Måleri",
+     "r": 4.9,
+     "n": 7
+    },
+    {
+     "t": "Örebro Fasadbyte & Fasadmålning i Närke",
+     "r": 5,
+     "n": 1
+    },
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 2,
+   "c": 5,
+   "lat": 59.28668,
+   "lng": 15.25583,
+   "rank": null,
+   "top": [
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    },
+    {
+     "t": "Örebro Måleri",
+     "r": 4.9,
+     "n": 7
+    },
+    {
+     "t": "Hedström Måleri AB",
+     "r": 5,
+     "n": 3
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 2,
+   "c": 6,
+   "lat": 59.28668,
+   "lng": 15.28044,
+   "rank": null,
+   "top": [
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "lat": 59.2741,
+   "lng": 15.13276,
+   "rank": null,
+   "top": [
+    {
+     "t": "Örebro Fasadbyte & Fasadmålning i Närke",
+     "r": 5,
+     "n": 1
+    },
+    {
+     "t": "TH:s Måleri AB",
+     "r": 4.5,
+     "n": 15
+    },
+    {
+     "t": "MG Måleri i Örebro",
+     "r": 5,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "lat": 59.2741,
+   "lng": 15.15737,
+   "rank": null,
+   "top": [
+    {
+     "t": "TH:s Måleri AB",
+     "r": 4.5,
+     "n": 15
+    },
+    {
+     "t": "Örebro Fasadbyte & Fasadmålning i Närke",
+     "r": 5,
+     "n": 1
+    },
+    {
+     "t": "Sandå Örebro AB",
+     "r": 4,
+     "n": 16
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 3,
+   "c": 2,
+   "lat": 59.2741,
+   "lng": 15.18199,
+   "rank": null,
+   "top": [
+    {
+     "t": "Örebro Fasadbyte & Fasadmålning i Närke",
+     "r": 5,
+     "n": 1
+    },
+    {
+     "t": "TH:s Måleri AB",
+     "r": 4.5,
+     "n": 15
+    },
+    {
+     "t": "MG Måleri i Örebro",
+     "r": 5,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 3,
+   "c": 3,
+   "lat": 59.2741,
+   "lng": 15.2066,
+   "rank": null,
+   "top": [
+    {
+     "t": "Örebro Fasadbyte & Fasadmålning i Närke",
+     "r": 5,
+     "n": 1
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 3,
+   "c": 4,
+   "lat": 59.2741,
+   "lng": 15.23121,
+   "rank": null,
+   "top": [
+    {
+     "t": "Hedström Måleri AB",
+     "r": 5,
+     "n": 3
+    },
+    {
+     "t": "Örebro Fasadbyte & Fasadmålning i Närke",
+     "r": 5,
+     "n": 1
+    },
+    {
+     "t": "Örebro Måleri",
+     "r": 4.9,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 3,
+   "c": 5,
+   "lat": 59.2741,
+   "lng": 15.25583,
+   "rank": null,
+   "top": [
+    {
+     "t": "Hedström Måleri AB",
+     "r": 5,
+     "n": 3
+    },
+    {
+     "t": "Örebro Måleri",
+     "r": 4.9,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 3,
+   "c": 6,
+   "lat": 59.2741,
+   "lng": 15.28044,
+   "err": "No Search Results.",
+   "cost": 0
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "lat": 59.26152,
+   "lng": 15.13276,
+   "rank": null,
+   "top": [
+    {
+     "t": "TH:s Måleri AB",
+     "r": 4.5,
+     "n": 15
+    },
+    {
+     "t": "Örebro Fasadbyte & Fasadmålning i Närke",
+     "r": 5,
+     "n": 1
+    },
+    {
+     "t": "MG Måleri i Örebro",
+     "r": 5,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "lat": 59.26152,
+   "lng": 15.15737,
+   "rank": null,
+   "top": [
+    {
+     "t": "TH:s Måleri AB",
+     "r": 4.5,
+     "n": 15
+    },
+    {
+     "t": "Sandå Örebro AB",
+     "r": 4,
+     "n": 16
+    },
+    {
+     "t": "Örebro Fasadbyte & Fasadmålning i Närke",
+     "r": 5,
+     "n": 1
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 4,
+   "c": 2,
+   "lat": 59.26152,
+   "lng": 15.18199,
+   "rank": null,
+   "top": [
+    {
+     "t": "MG Måleri i Örebro",
+     "r": 5,
+     "n": 7
+    },
+    {
+     "t": "Örebro Fasadbyte & Fasadmålning i Närke",
+     "r": 5,
+     "n": 1
+    },
+    {
+     "t": "TH:s Måleri AB",
+     "r": 4.5,
+     "n": 15
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 4,
+   "c": 3,
+   "lat": 59.26152,
+   "lng": 15.2066,
+   "rank": null,
+   "top": [
+    {
+     "t": "Örebro Fasadbyte & Fasadmålning i Närke",
+     "r": 5,
+     "n": 1
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 4,
+   "c": 4,
+   "lat": 59.26152,
+   "lng": 15.23121,
+   "rank": null,
+   "top": [
+    {
+     "t": "Örebro Fasadbyte & Fasadmålning i Närke",
+     "r": 5,
+     "n": 1
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 4,
+   "c": 5,
+   "lat": 59.26152,
+   "lng": 15.25583,
+   "rank": null,
+   "top": [
+    {
+     "t": "Hedström Måleri AB",
+     "r": 5,
+     "n": 3
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 4,
+   "c": 6,
+   "lat": 59.26152,
+   "lng": 15.28044,
+   "err": "No Search Results.",
+   "cost": 0
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "lat": 59.24895,
+   "lng": 15.13276,
+   "rank": null,
+   "top": [
+    {
+     "t": "TH:s Måleri AB",
+     "r": 4.5,
+     "n": 15
+    },
+    {
+     "t": "MG Måleri i Örebro",
+     "r": 5,
+     "n": 7
+    },
+    {
+     "t": "Sandå Örebro AB",
+     "r": 4,
+     "n": 16
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "lat": 59.24895,
+   "lng": 15.15737,
+   "rank": null,
+   "top": [
+    {
+     "t": "TH:s Måleri AB",
+     "r": 4.5,
+     "n": 15
+    },
+    {
+     "t": "MG Måleri i Örebro",
+     "r": 5,
+     "n": 7
+    },
+    {
+     "t": "Sandå Örebro AB",
+     "r": 4,
+     "n": 16
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 5,
+   "c": 2,
+   "lat": 59.24895,
+   "lng": 15.18199,
+   "rank": null,
+   "top": [
+    {
+     "t": "TH:s Måleri AB",
+     "r": 4.5,
+     "n": 15
+    },
+    {
+     "t": "MG Måleri i Örebro",
+     "r": 5,
+     "n": 7
+    },
+    {
+     "t": "Sandå Örebro AB",
+     "r": 4,
+     "n": 16
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 5,
+   "c": 3,
+   "lat": 59.24895,
+   "lng": 15.2066,
+   "rank": null,
+   "top": [
+    {
+     "t": "MG Måleri i Örebro",
+     "r": 5,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 5,
+   "c": 4,
+   "lat": 59.24895,
+   "lng": 15.23121,
+   "rank": null,
+   "top": [
+    {
+     "t": "MG Måleri i Örebro",
+     "r": 5,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 5,
+   "c": 5,
+   "lat": 59.24895,
+   "lng": 15.25583,
+   "rank": null,
+   "top": [
+    {
+     "t": "Örebro Fasadbyte & Fasadmålning i Närke",
+     "r": 5,
+     "n": 1
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 5,
+   "c": 6,
+   "lat": 59.24895,
+   "lng": 15.28044,
+   "rank": null,
+   "top": [
+    {
+     "t": "Fors Måleri Örebro AB",
+     "r": 5,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 6,
+   "c": 0,
+   "lat": 59.23637,
+   "lng": 15.13276,
+   "rank": null,
+   "top": [
+    {
+     "t": "TH:s Måleri AB",
+     "r": 4.5,
+     "n": 15
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 6,
+   "c": 1,
+   "lat": 59.23637,
+   "lng": 15.15737,
+   "rank": null,
+   "top": [
+    {
+     "t": "TH:s Måleri AB",
+     "r": 4.5,
+     "n": 15
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 6,
+   "c": 2,
+   "lat": 59.23637,
+   "lng": 15.18199,
+   "rank": null,
+   "top": [
+    {
+     "t": "TH:s Måleri AB",
+     "r": 4.5,
+     "n": 15
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 6,
+   "c": 3,
+   "lat": 59.23637,
+   "lng": 15.2066,
+   "err": "No Search Results.",
+   "cost": 0
+  },
+  {
+   "r": 6,
+   "c": 4,
+   "lat": 59.23637,
+   "lng": 15.23121,
+   "err": "No Search Results.",
+   "cost": 0
+  },
+  {
+   "r": 6,
+   "c": 5,
+   "lat": 59.23637,
+   "lng": 15.25583,
+   "err": "No Search Results.",
+   "cost": 0
+  },
+  {
+   "r": 6,
+   "c": 6,
+   "lat": 59.23637,
+   "lng": 15.28044,
+   "err": "No Search Results.",
+   "cost": 0
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+import os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
+p = 'build_report.py'; s = open(p, encoding='utf8').read()
+def R(a, b, n=1):
+    global s
+    assert s.count(a) == n, ('MISS', s.count(a), a[:70]); s = s.replace(a, b)
+R("def nb(n): return f'{n:,}'", "def nb(n): return f'{int(n):,}'")
+R("('680 sökningar/mån',", "('680 i mån',")
+R("('680 searches/mo',", "('680 a month',")
+R("<td>★ {dec(str(r))}</td>", "<td>★ {dec(f'{r:.1f}')}</td>")
+R("{round(TOP3/TOT*100)}{\"%\" if t[\"lang\"]==\"en\" else \" %\"}</td></tr>'", "{dec(f'{TOP3/TOT*100:.1f}')}{\"%\" if t[\"lang\"]==\"en\" else \" %\"}</td></tr>'")
+R("airiv = ''.join(f'<li><b>{n}</b>{e(x.title() if x != \"th:s\" else \"TH:s\")}</li>' for x, n in AI_RIVAL.most_common(7) if x != 'lindhagen')",
+  "NM = {'krafft': 'Krafft', 'örebro måleri': 'Örebro Måleri', 'sandå': 'Sandå', 'th:s': 'TH:s', 'zebra': 'Zebra', 'ebl': 'EBL', 'mg måleri': 'MG Måleri', 'hedström': 'Hedström', 'forsberg': 'Forsberg', 'kaefer': 'Kaefer'}\n    airiv = ''.join(f'<li><b>{n}</b>{e(NM.get(x, x))}</li>' for x, n in AI_RIVAL.most_common(7) if x != 'lindhagen')")
+R("'100 %', '186 % (+86 %)'", "'Samma period i fjol', '+86 %'")
+R("'100 %', '148 % (+48 %)'", "'Samma period i fjol', '+48 %'")
+R("första 11 dagarna mot senaste 30', '1x', '5x'", "första 11 dagarna mot senaste 30', 'Första 11 dagarna', '5 gånger fler'")
+R("'100 %', '183 % (+83 %)'", "'30 dagarna innan', '+83 %'")
+R("'100%', '186% (+86%)'", "'Same period last year', '+86%'")
+R("'100%', '148% (+48%)'", "'Same period last year', '+48%'")
+R("first 11 days vs last 30', '1x', '5x'", "first 11 days vs last 30', 'First 11 days', '5 times more'")
+R("'100%', '183% (+83%)'", "'The 30 days before', '+83%'")
+open(p, 'w', encoding='utf8').write(s)
+c = open('report2.css', encoding='utf8').read()
+c = c.replace(".gp{display:grid;grid-template-columns:150px 1fr;", ".gp{display:grid;grid-template-columns:170px 1fr;").replace(".gp .cost{font:900 26px/1.1 var(--fb);", ".gp .cost{font:900 25px/1.1 var(--fb);")
+open('report2.css', 'w', encoding='utf8').write(c)
+print('patched')

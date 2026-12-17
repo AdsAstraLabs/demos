@@ -1,0 +1,1016 @@
+{
+ "summary": {
+  "kw": "takmålning",
+  "cost": 0.09,
+  "points": 49,
+  "found": 0,
+  "top3": 0,
+  "avg": null,
+  "best": null,
+  "competitorsTop3": [
+   [
+    "Decatak AB",
+    15
+   ],
+   [
+    "EBL Måleri AB",
+    15
+   ],
+   [
+    "Hedström Måleri AB",
+    12
+   ],
+   [
+    "Taktvätt Novatak AB",
+    12
+   ],
+   [
+    "Fors Måleri Örebro AB",
+    12
+   ],
+   [
+    "Kaefer måleri",
+    9
+   ]
+  ]
+ },
+ "points": [
+  {
+   "r": 0,
+   "c": 0,
+   "lat": 59.31183,
+   "lng": 15.13276,
+   "rank": null,
+   "top": [
+    {
+     "t": "Kaefer måleri",
+     "r": 5,
+     "n": 9
+    },
+    {
+     "t": "Decatak AB",
+     "r": 3.3,
+     "n": 7
+    },
+    {
+     "t": "Almgren Måleri",
+     "r": null,
+     "n": null
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 0,
+   "c": 1,
+   "lat": 59.31183,
+   "lng": 15.15737,
+   "rank": null,
+   "top": [
+    {
+     "t": "Kaefer måleri",
+     "r": 5,
+     "n": 9
+    },
+    {
+     "t": "Decatak AB",
+     "r": 3.3,
+     "n": 7
+    },
+    {
+     "t": "Almgren Måleri",
+     "r": null,
+     "n": null
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 0,
+   "c": 2,
+   "lat": 59.31183,
+   "lng": 15.18199,
+   "rank": null,
+   "top": [
+    {
+     "t": "Decatak AB",
+     "r": 3.3,
+     "n": 7
+    },
+    {
+     "t": "Kaefer måleri",
+     "r": 5,
+     "n": 9
+    },
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 0,
+   "c": 3,
+   "lat": 59.31183,
+   "lng": 15.2066,
+   "rank": null,
+   "top": [
+    {
+     "t": "Decatak AB",
+     "r": 3.3,
+     "n": 7
+    },
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    },
+    {
+     "t": "Almgren Måleri",
+     "r": null,
+     "n": null
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 0,
+   "c": 4,
+   "lat": 59.31183,
+   "lng": 15.23121,
+   "rank": null,
+   "top": [
+    {
+     "t": "Decatak AB",
+     "r": 3.3,
+     "n": 7
+    },
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 0,
+   "c": 5,
+   "lat": 59.31183,
+   "lng": 15.25583,
+   "rank": null,
+   "top": [
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 0,
+   "c": 6,
+   "lat": 59.31183,
+   "lng": 15.28044,
+   "rank": null,
+   "top": [
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "lat": 59.29925,
+   "lng": 15.13276,
+   "rank": null,
+   "top": [
+    {
+     "t": "Kaefer måleri",
+     "r": 5,
+     "n": 9
+    },
+    {
+     "t": "Decatak AB",
+     "r": 3.3,
+     "n": 7
+    },
+    {
+     "t": "Almgren Måleri",
+     "r": null,
+     "n": null
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 1,
+   "c": 1,
+   "lat": 59.29925,
+   "lng": 15.15737,
+   "rank": null,
+   "top": [
+    {
+     "t": "Kaefer måleri",
+     "r": 5,
+     "n": 9
+    },
+    {
+     "t": "Decatak AB",
+     "r": 3.3,
+     "n": 7
+    },
+    {
+     "t": "Almgren Måleri",
+     "r": null,
+     "n": null
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 1,
+   "c": 2,
+   "lat": 59.29925,
+   "lng": 15.18199,
+   "rank": null,
+   "top": [
+    {
+     "t": "Decatak AB",
+     "r": 3.3,
+     "n": 7
+    },
+    {
+     "t": "Kaefer måleri",
+     "r": 5,
+     "n": 9
+    },
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 1,
+   "c": 3,
+   "lat": 59.29925,
+   "lng": 15.2066,
+   "rank": null,
+   "top": [
+    {
+     "t": "Decatak AB",
+     "r": 3.3,
+     "n": 7
+    },
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    },
+    {
+     "t": "Almgren Måleri",
+     "r": null,
+     "n": null
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 1,
+   "c": 4,
+   "lat": 59.29925,
+   "lng": 15.23121,
+   "rank": null,
+   "top": [
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    },
+    {
+     "t": "Decatak AB",
+     "r": 3.3,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 1,
+   "c": 5,
+   "lat": 59.29925,
+   "lng": 15.25583,
+   "rank": null,
+   "top": [
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 1,
+   "c": 6,
+   "lat": 59.29925,
+   "lng": 15.28044,
+   "rank": null,
+   "top": [
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "lat": 59.28668,
+   "lng": 15.13276,
+   "rank": null,
+   "top": [
+    {
+     "t": "Decatak AB",
+     "r": 3.3,
+     "n": 7
+    },
+    {
+     "t": "Kaefer måleri",
+     "r": 5,
+     "n": 9
+    },
+    {
+     "t": "Almgren Måleri",
+     "r": null,
+     "n": null
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "lat": 59.28668,
+   "lng": 15.15737,
+   "rank": null,
+   "top": [
+    {
+     "t": "Decatak AB",
+     "r": 3.3,
+     "n": 7
+    },
+    {
+     "t": "Kaefer måleri",
+     "r": 5,
+     "n": 9
+    },
+    {
+     "t": "Hedström Måleri AB",
+     "r": 5,
+     "n": 3
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 2,
+   "c": 2,
+   "lat": 59.28668,
+   "lng": 15.18199,
+   "rank": null,
+   "top": [
+    {
+     "t": "Decatak AB",
+     "r": 3.3,
+     "n": 7
+    },
+    {
+     "t": "Kaefer måleri",
+     "r": 5,
+     "n": 9
+    },
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 2,
+   "c": 3,
+   "lat": 59.28668,
+   "lng": 15.2066,
+   "rank": null,
+   "top": [
+    {
+     "t": "Decatak AB",
+     "r": 3.3,
+     "n": 7
+    },
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    },
+    {
+     "t": "Hedström Måleri AB",
+     "r": 5,
+     "n": 3
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 2,
+   "c": 4,
+   "lat": 59.28668,
+   "lng": 15.23121,
+   "rank": null,
+   "top": [
+    {
+     "t": "Decatak AB",
+     "r": 3.3,
+     "n": 7
+    },
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    },
+    {
+     "t": "Hedström Måleri AB",
+     "r": 5,
+     "n": 3
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 2,
+   "c": 5,
+   "lat": 59.28668,
+   "lng": 15.25583,
+   "rank": null,
+   "top": [
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    },
+    {
+     "t": "Hedström Måleri AB",
+     "r": 5,
+     "n": 3
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 2,
+   "c": 6,
+   "lat": 59.28668,
+   "lng": 15.28044,
+   "rank": null,
+   "top": [
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "lat": 59.2741,
+   "lng": 15.13276,
+   "rank": null,
+   "top": [
+    {
+     "t": "Tak ock Fasadtvätt",
+     "r": null,
+     "n": null
+    },
+    {
+     "t": "Taktvätt Novatak AB",
+     "r": 1,
+     "n": 1
+    },
+    {
+     "t": "Ångtvättbilen Örebro",
+     "r": 4.9,
+     "n": 10
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "lat": 59.2741,
+   "lng": 15.15737,
+   "rank": null,
+   "top": [
+    {
+     "t": "Taktvätt Novatak AB",
+     "r": 1,
+     "n": 1
+    },
+    {
+     "t": "Ångtvättbilen Örebro",
+     "r": 4.9,
+     "n": 10
+    },
+    {
+     "t": "Hedström Måleri AB",
+     "r": 5,
+     "n": 3
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 3,
+   "c": 2,
+   "lat": 59.2741,
+   "lng": 15.18199,
+   "rank": null,
+   "top": [
+    {
+     "t": "Taktvätt Novatak AB",
+     "r": 1,
+     "n": 1
+    },
+    {
+     "t": "Hedström Måleri AB",
+     "r": 5,
+     "n": 3
+    },
+    {
+     "t": "Ångtvättbilen Örebro",
+     "r": 4.9,
+     "n": 10
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 3,
+   "c": 3,
+   "lat": 59.2741,
+   "lng": 15.2066,
+   "rank": null,
+   "top": [
+    {
+     "t": "Hedström Måleri AB",
+     "r": 5,
+     "n": 3
+    },
+    {
+     "t": "Taktvätt Novatak AB",
+     "r": 1,
+     "n": 1
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 3,
+   "c": 4,
+   "lat": 59.2741,
+   "lng": 15.23121,
+   "rank": null,
+   "top": [
+    {
+     "t": "Hedström Måleri AB",
+     "r": 5,
+     "n": 3
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 3,
+   "c": 5,
+   "lat": 59.2741,
+   "lng": 15.25583,
+   "rank": null,
+   "top": [
+    {
+     "t": "Hedström Måleri AB",
+     "r": 5,
+     "n": 3
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 3,
+   "c": 6,
+   "lat": 59.2741,
+   "lng": 15.28044,
+   "err": "No Search Results.",
+   "cost": 0
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "lat": 59.26152,
+   "lng": 15.13276,
+   "rank": null,
+   "top": [
+    {
+     "t": "Tak ock Fasadtvätt",
+     "r": null,
+     "n": null
+    },
+    {
+     "t": "Taktvätt Novatak AB",
+     "r": 1,
+     "n": 1
+    },
+    {
+     "t": "Ångtvättbilen Örebro",
+     "r": 4.9,
+     "n": 10
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "lat": 59.26152,
+   "lng": 15.15737,
+   "rank": null,
+   "top": [
+    {
+     "t": "Tak ock Fasadtvätt",
+     "r": null,
+     "n": null
+    },
+    {
+     "t": "Taktvätt Novatak AB",
+     "r": 1,
+     "n": 1
+    },
+    {
+     "t": "Ångtvättbilen Örebro",
+     "r": 4.9,
+     "n": 10
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 4,
+   "c": 2,
+   "lat": 59.26152,
+   "lng": 15.18199,
+   "rank": null,
+   "top": [
+    {
+     "t": "Tak ock Fasadtvätt",
+     "r": null,
+     "n": null
+    },
+    {
+     "t": "Taktvätt Novatak AB",
+     "r": 1,
+     "n": 1
+    },
+    {
+     "t": "Ångtvättbilen Örebro",
+     "r": 4.9,
+     "n": 10
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 4,
+   "c": 3,
+   "lat": 59.26152,
+   "lng": 15.2066,
+   "rank": null,
+   "top": [
+    {
+     "t": "Taktvätt Novatak AB",
+     "r": 1,
+     "n": 1
+    },
+    {
+     "t": "Hedström Måleri AB",
+     "r": 5,
+     "n": 3
+    },
+    {
+     "t": "Fors Måleri Örebro AB",
+     "r": 5,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 4,
+   "c": 4,
+   "lat": 59.26152,
+   "lng": 15.23121,
+   "rank": null,
+   "top": [
+    {
+     "t": "Hedström Måleri AB",
+     "r": 5,
+     "n": 3
+    },
+    {
+     "t": "Fors Måleri Örebro AB",
+     "r": 5,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 4,
+   "c": 5,
+   "lat": 59.26152,
+   "lng": 15.25583,
+   "rank": null,
+   "top": [
+    {
+     "t": "Fors Måleri Örebro AB",
+     "r": 5,
+     "n": 7
+    },
+    {
+     "t": "Hedström Måleri AB",
+     "r": 5,
+     "n": 3
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 4,
+   "c": 6,
+   "lat": 59.26152,
+   "lng": 15.28044,
+   "rank": null,
+   "top": [
+    {
+     "t": "Fors Måleri Örebro AB",
+     "r": 5,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "lat": 59.24895,
+   "lng": 15.13276,
+   "rank": null,
+   "top": [
+    {
+     "t": "Taktvätt Novatak AB",
+     "r": 1,
+     "n": 1
+    },
+    {
+     "t": "Tak ock Fasadtvätt",
+     "r": null,
+     "n": null
+    },
+    {
+     "t": "Ångtvättbilen Örebro",
+     "r": 4.9,
+     "n": 10
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "lat": 59.24895,
+   "lng": 15.15737,
+   "rank": null,
+   "top": [
+    {
+     "t": "Tak ock Fasadtvätt",
+     "r": null,
+     "n": null
+    },
+    {
+     "t": "Taktvätt Novatak AB",
+     "r": 1,
+     "n": 1
+    },
+    {
+     "t": "Ångtvättbilen Örebro",
+     "r": 4.9,
+     "n": 10
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 5,
+   "c": 2,
+   "lat": 59.24895,
+   "lng": 15.18199,
+   "rank": null,
+   "top": [
+    {
+     "t": "Tak ock Fasadtvätt",
+     "r": null,
+     "n": null
+    },
+    {
+     "t": "Taktvätt Novatak AB",
+     "r": 1,
+     "n": 1
+    },
+    {
+     "t": "Ångtvättbilen Örebro",
+     "r": 4.9,
+     "n": 10
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 5,
+   "c": 3,
+   "lat": 59.24895,
+   "lng": 15.2066,
+   "rank": null,
+   "top": [
+    {
+     "t": "Taktvätt Novatak AB",
+     "r": 1,
+     "n": 1
+    },
+    {
+     "t": "Tak ock Fasadtvätt",
+     "r": null,
+     "n": null
+    },
+    {
+     "t": "Fors Måleri Örebro AB",
+     "r": 5,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 5,
+   "c": 4,
+   "lat": 59.24895,
+   "lng": 15.23121,
+   "rank": null,
+   "top": [
+    {
+     "t": "Fors Måleri Örebro AB",
+     "r": 5,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 5,
+   "c": 5,
+   "lat": 59.24895,
+   "lng": 15.25583,
+   "rank": null,
+   "top": [
+    {
+     "t": "Fors Måleri Örebro AB",
+     "r": 5,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 5,
+   "c": 6,
+   "lat": 59.24895,
+   "lng": 15.28044,
+   "rank": null,
+   "top": [
+    {
+     "t": "Fors Måleri Örebro AB",
+     "r": 5,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 6,
+   "c": 0,
+   "lat": 59.23637,
+   "lng": 15.13276,
+   "err": "No Search Results.",
+   "cost": 0
+  },
+  {
+   "r": 6,
+   "c": 1,
+   "lat": 59.23637,
+   "lng": 15.15737,
+   "err": "No Search Results.",
+   "cost": 0
+  },
+  {
+   "r": 6,
+   "c": 2,
+   "lat": 59.23637,
+   "lng": 15.18199,
+   "err": "No Search Results.",
+   "cost": 0
+  },
+  {
+   "r": 6,
+   "c": 3,
+   "lat": 59.23637,
+   "lng": 15.2066,
+   "rank": null,
+   "top": [
+    {
+     "t": "Fors Måleri Örebro AB",
+     "r": 5,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 6,
+   "c": 4,
+   "lat": 59.23637,
+   "lng": 15.23121,
+   "rank": null,
+   "top": [
+    {
+     "t": "Fors Måleri Örebro AB",
+     "r": 5,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 6,
+   "c": 5,
+   "lat": 59.23637,
+   "lng": 15.25583,
+   "rank": null,
+   "top": [
+    {
+     "t": "Fors Måleri Örebro AB",
+     "r": 5,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 6,
+   "c": 6,
+   "lat": 59.23637,
+   "lng": 15.28044,
+   "rank": null,
+   "top": [
+    {
+     "t": "Fors Måleri Örebro AB",
+     "r": 5,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  }
+ ]
+}

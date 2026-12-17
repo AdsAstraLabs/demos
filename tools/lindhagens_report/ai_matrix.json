@@ -1,0 +1,425 @@
+{
+ "when": "2026-12-17T19:08:38.706Z",
+ "cost": 0.551137,
+ "rows": [
+  {
+   "query": "målare i Örebro",
+   "cells": [
+    {
+     "engine": "ChatGPT",
+     "a": {
+      "cost": 0.027254,
+      "L": false,
+      "named": [
+       "krafft",
+       "sandå",
+       "th:s",
+       "ebl",
+       "mg måleri",
+       "forsberg"
+      ]
+     },
+     "b": {
+      "cost": 0.027217,
+      "L": false,
+      "named": [
+       "krafft",
+       "örebro måleri",
+       "sandå",
+       "th:s",
+       "ebl"
+      ]
+     }
+    },
+    {
+     "engine": "Gemini",
+     "a": {
+      "cost": 0.03231,
+      "L": false,
+      "named": [
+       "krafft",
+       "örebro måleri",
+       "sandå",
+       "zebra",
+       "forsberg"
+      ]
+     },
+     "b": {
+      "cost": 0.031308,
+      "L": false,
+      "named": [
+       "krafft",
+       "ebl"
+      ]
+     }
+    },
+    {
+     "engine": "Perplexity",
+     "a": {
+      "cost": 0.006045,
+      "L": false,
+      "named": [
+       "krafft",
+       "örebro måleri",
+       "th:s",
+       "ebl",
+       "mg måleri",
+       "forsberg",
+       "kaefer"
+      ]
+     },
+     "b": {
+      "cost": 0.006109,
+      "L": false,
+      "named": [
+       "krafft",
+       "örebro måleri",
+       "th:s",
+       "ebl",
+       "mg måleri",
+       "forsberg",
+       "kaefer"
+      ]
+     }
+    },
+    {
+     "engine": "Google AI Mode",
+     "a": {
+      "cost": 0.004,
+      "L": true,
+      "named": [
+       "lindhagen",
+       "krafft",
+       "örebro måleri",
+       "ebl"
+      ]
+     },
+     "b": {
+      "cost": 0.004,
+      "L": false,
+      "named": [
+       "krafft",
+       "örebro måleri",
+       "th:s",
+       "ebl",
+       "forsberg"
+      ]
+     }
+    },
+    {
+     "engine": "Google AI Overview",
+     "a": {
+      "cost": 0.004,
+      "L": false,
+      "named": [
+       "krafft",
+       "örebro måleri",
+       "mg måleri"
+      ]
+     },
+     "b": null
+    }
+   ]
+  },
+  {
+   "query": "fasadmålning i Örebro",
+   "cells": [
+    {
+     "engine": "ChatGPT",
+     "a": {
+      "cost": 0.027143,
+      "L": false,
+      "named": [
+       "sandå",
+       "ebl"
+      ]
+     },
+     "b": {
+      "cost": 0.027208,
+      "L": false,
+      "named": [
+       "sandå",
+       "ebl",
+       "mg måleri"
+      ]
+     }
+    },
+    {
+     "engine": "Gemini",
+     "a": {
+      "cost": 0.031325,
+      "L": false,
+      "named": [
+       "sandå",
+       "zebra",
+       "ebl",
+       "mg måleri",
+       "hedström"
+      ]
+     },
+     "b": {
+      "cost": 0.031242,
+      "L": false,
+      "named": [
+       "krafft",
+       "örebro måleri",
+       "sandå",
+       "zebra"
+      ]
+     }
+    },
+    {
+     "engine": "Perplexity",
+     "a": {
+      "cost": 0.006054,
+      "L": false,
+      "named": [
+       "krafft",
+       "sandå",
+       "zebra",
+       "ebl",
+       "mg måleri"
+      ]
+     },
+     "b": {
+      "cost": 0.006063,
+      "L": false,
+      "named": [
+       "krafft",
+       "sandå",
+       "zebra",
+       "ebl",
+       "mg måleri"
+      ]
+     }
+    },
+    {
+     "engine": "Google AI Mode",
+     "a": {
+      "cost": 0.004,
+      "L": false,
+      "named": [
+       "krafft",
+       "sandå",
+       "hedström"
+      ]
+     },
+     "b": {
+      "cost": 0.004,
+      "L": false,
+      "named": [
+       "krafft",
+       "örebro måleri",
+       "sandå",
+       "zebra"
+      ]
+     }
+    },
+    {
+     "engine": "Google AI Overview",
+     "a": {
+      "cost": 0.002,
+      "L": false,
+      "named": [
+       "sandå",
+       "zebra",
+       "ebl",
+       "mg måleri",
+       "hedström"
+      ]
+     },
+     "b": null
+    }
+   ]
+  },
+  {
+   "query": "takmålning i Örebro",
+   "cells": [
+    {
+     "engine": "ChatGPT",
+     "a": {
+      "cost": 0.027219,
+      "L": false,
+      "named": [
+       "krafft",
+       "örebro måleri",
+       "ebl"
+      ]
+     },
+     "b": {
+      "cost": 0.027208,
+      "L": false,
+      "named": [
+       "ebl"
+      ]
+     }
+    },
+    {
+     "engine": "Gemini",
+     "a": {
+      "cost": 0.032566,
+      "L": false,
+      "named": []
+     },
+     "b": {
+      "cost": 0.032544,
+      "L": false,
+      "named": []
+     }
+    },
+    {
+     "engine": "Perplexity",
+     "a": {
+      "cost": 0.006145,
+      "L": false,
+      "named": [
+       "krafft",
+       "sandå",
+       "ebl"
+      ]
+     },
+     "b": {
+      "cost": 0.006124,
+      "L": false,
+      "named": [
+       "krafft",
+       "sandå",
+       "ebl"
+      ]
+     }
+    },
+    {
+     "engine": "Google AI Mode",
+     "a": {
+      "cost": 0.004,
+      "L": false,
+      "named": []
+     },
+     "b": {
+      "cost": 0.004,
+      "L": false,
+      "named": []
+     }
+    },
+    {
+     "engine": "Google AI Overview",
+     "a": {
+      "cost": 0.004,
+      "L": false,
+      "named": [
+       "ebl"
+      ]
+     },
+     "b": null
+    }
+   ]
+  },
+  {
+   "query": "tapetsering i Örebro",
+   "cells": [
+    {
+     "engine": "ChatGPT",
+     "a": {
+      "cost": 0.027165,
+      "L": false,
+      "named": [
+       "sandå"
+      ]
+     },
+     "b": {
+      "cost": 0.027267,
+      "L": false,
+      "named": [
+       "krafft",
+       "sandå",
+       "th:s",
+       "ebl"
+      ]
+     }
+    },
+    {
+     "engine": "Gemini",
+     "a": {
+      "cost": 0.018176,
+      "L": false,
+      "named": [
+       "krafft",
+       "sandå",
+       "zebra"
+      ]
+     },
+     "b": {
+      "cost": 0.031284,
+      "L": false,
+      "named": [
+       "krafft",
+       "örebro måleri",
+       "sandå",
+       "th:s"
+      ]
+     }
+    },
+    {
+     "engine": "Perplexity",
+     "a": {
+      "cost": 0.006056,
+      "L": false,
+      "named": [
+       "krafft",
+       "örebro måleri",
+       "sandå",
+       "ebl",
+       "forsberg"
+      ]
+     },
+     "b": {
+      "cost": 0.006105,
+      "L": false,
+      "named": [
+       "krafft",
+       "örebro måleri",
+       "sandå",
+       "th:s",
+       "ebl",
+       "forsberg"
+      ]
+     }
+    },
+    {
+     "engine": "Google AI Mode",
+     "a": {
+      "cost": 0.004,
+      "L": true,
+      "named": [
+       "lindhagen",
+       "ebl",
+       "kaefer"
+      ]
+     },
+     "b": {
+      "cost": 0.004,
+      "L": true,
+      "named": [
+       "lindhagen",
+       "sandå",
+       "ebl",
+       "mg måleri",
+       "kaefer"
+      ]
+     }
+    },
+    {
+     "engine": "Google AI Overview",
+     "a": {
+      "cost": 0.002,
+      "L": false,
+      "named": [
+       "sandå"
+      ]
+     },
+     "b": null
+    }
+   ]
+  }
+ ]
+}

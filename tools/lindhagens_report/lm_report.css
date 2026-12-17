@@ -110,3 +110,16 @@ tr.you td:first-child{color:var(--red);font-size:20px}
 .ft{background:#0a0908;color:#9a8f83;font-size:13.5px;padding:26px 0}.ft p{margin:.3rem 0}
 @media (max-width:900px){.stats{grid-template-columns:1fr 1fr}.demand{grid-template-columns:1fr}.demand .big{grid-row:auto}.grp.soft{grid-column:auto}.two,.plan{grid-template-columns:1fr}.res{grid-template-columns:1fr}.calc em{display:none}}
 @media (max-width:560px){.stats.three{grid-template-columns:1fr}.top .brand span:last-child{font-size:15px}.pb h3{padding-right:0;padding-top:26px}.bar{grid-template-columns:120px 1fr 30px;font-size:13.5px}}
+
+.mon{margin-top:34px;background:#fff;border-radius:14px;padding:22px 22px 18px;box-shadow:0 18px 40px -20px rgba(40,30,20,.35)}
+.mon h3{font-size:clamp(22px,2.2vw,28px)}.mon>p{margin:.4rem 0 0;color:#5a5148;font-size:15.5px}
+.mt{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0 8px}
+.mt div{background:#f7f2ea;border-radius:10px;padding:12px 14px}.mt b{display:block;font:900 26px/1 var(--fb);color:var(--ink)}.mt span{display:block;margin-top:.3rem;font:700 14px var(--fb);color:#5a5148}
+.chart{position:relative}.chart svg{width:100%;height:auto;display:block;overflow:visible}
+.chart .gl{stroke:#ece5da;stroke-width:1}.chart .ax{font:600 12.5px var(--fb);fill:#7a7066}.chart .vl{font:800 13.5px var(--fb);fill:var(--ink)}
+.chart .b{fill:var(--or)}.chart .b.pk{fill:var(--ord)}.chart .hit{fill:transparent;cursor:pointer}
+.chart .bg{transition:opacity .2s}.chart .bg.dim{opacity:.35}
+.tip{position:absolute;top:0;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:8px;padding:8px 12px;font:600 13.5px/1.4 var(--fb);pointer-events:none;box-shadow:0 10px 24px -8px rgba(0,0,0,.5);white-space:nowrap}
+.tip b{display:block;font-weight:900}.tip span{display:block;color:#ddd4c7}.tip .tt{color:#fff;font-weight:800}
+.tv{margin-top:10px}.tv summary{cursor:pointer;font:700 14px var(--fb);color:var(--ord)}.tv table{min-width:0;margin-top:8px;font-size:14px}.tv td,.tv th{padding:6px 10px}
+@media (max-width:560px){.mt{grid-template-columns:1fr 1fr 1fr}.mt b{font-size:20px}.mon{padding:16px 14px}}

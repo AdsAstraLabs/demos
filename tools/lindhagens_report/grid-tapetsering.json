@@ -1,0 +1,1135 @@
+{
+ "summary": {
+  "kw": "tapetsering",
+  "cost": 0.094,
+  "points": 49,
+  "found": 14,
+  "top3": 1,
+  "avg": 8.2,
+  "best": 3,
+  "competitorsTop3": [
+   [
+    "Krafft Måleri AB",
+    19
+   ],
+   [
+    "Tapetserare H Gustavssons Eftr AB",
+    12
+   ],
+   [
+    "EBL Måleri AB",
+    11
+   ],
+   [
+    "MG Måleri i Örebro",
+    10
+   ],
+   [
+    "Fors Måleri Örebro AB",
+    10
+   ],
+   [
+    "GOX Måleri & Golv",
+    10
+   ]
+  ]
+ },
+ "points": [
+  {
+   "r": 0,
+   "c": 0,
+   "lat": 59.31183,
+   "lng": 15.13276,
+   "rank": null,
+   "top": [
+    {
+     "t": "Kaefer måleri",
+     "r": 5,
+     "n": 9
+    },
+    {
+     "t": "Krafft Måleri AB",
+     "r": 4.4,
+     "n": 67
+    },
+    {
+     "t": "Svealands Bygg & Entreprenad Ab",
+     "r": null,
+     "n": null
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 0,
+   "c": 1,
+   "lat": 59.31183,
+   "lng": 15.15737,
+   "rank": null,
+   "top": [
+    {
+     "t": "Kaefer måleri",
+     "r": 5,
+     "n": 9
+    },
+    {
+     "t": "Krafft Måleri AB",
+     "r": 4.4,
+     "n": 67
+    },
+    {
+     "t": "Ab:s Sprutmaleri",
+     "r": 4.7,
+     "n": 3
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 0,
+   "c": 2,
+   "lat": 59.31183,
+   "lng": 15.18199,
+   "rank": null,
+   "top": [
+    {
+     "t": "Kaefer måleri",
+     "r": 5,
+     "n": 9
+    },
+    {
+     "t": "Krafft Måleri AB",
+     "r": 4.4,
+     "n": 67
+    },
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 0,
+   "c": 3,
+   "lat": 59.31183,
+   "lng": 15.2066,
+   "rank": null,
+   "top": [
+    {
+     "t": "Krafft Måleri AB",
+     "r": 4.4,
+     "n": 67
+    },
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    },
+    {
+     "t": "Ab:s Sprutmaleri",
+     "r": 4.7,
+     "n": 3
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 0,
+   "c": 4,
+   "lat": 59.31183,
+   "lng": 15.23121,
+   "rank": null,
+   "top": [
+    {
+     "t": "Ab:s Sprutmaleri",
+     "r": 4.7,
+     "n": 3
+    },
+    {
+     "t": "Krafft Måleri AB",
+     "r": 4.4,
+     "n": 67
+    },
+    {
+     "t": "Proffsbyggarna AB",
+     "r": 5,
+     "n": 27
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 0,
+   "c": 5,
+   "lat": 59.31183,
+   "lng": 15.25583,
+   "rank": null,
+   "top": [
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    },
+    {
+     "t": "Ab:s Sprutmaleri",
+     "r": 4.7,
+     "n": 3
+    },
+    {
+     "t": "Proffsbyggarna AB",
+     "r": 5,
+     "n": 27
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 0,
+   "c": 6,
+   "lat": 59.31183,
+   "lng": 15.28044,
+   "rank": null,
+   "top": [
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    },
+    {
+     "t": "Götavi Måleri AB",
+     "r": 4.9,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "lat": 59.29925,
+   "lng": 15.13276,
+   "rank": null,
+   "top": [
+    {
+     "t": "Kaefer måleri",
+     "r": 5,
+     "n": 9
+    },
+    {
+     "t": "Krafft Måleri AB",
+     "r": 4.4,
+     "n": 67
+    },
+    {
+     "t": "Svealands Bygg & Entreprenad Ab",
+     "r": null,
+     "n": null
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 1,
+   "c": 1,
+   "lat": 59.29925,
+   "lng": 15.15737,
+   "rank": null,
+   "top": [
+    {
+     "t": "Kaefer måleri",
+     "r": 5,
+     "n": 9
+    },
+    {
+     "t": "Krafft Måleri AB",
+     "r": 4.4,
+     "n": 67
+    },
+    {
+     "t": "Örebro Måleri",
+     "r": 4.9,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 1,
+   "c": 2,
+   "lat": 59.29925,
+   "lng": 15.18199,
+   "rank": null,
+   "top": [
+    {
+     "t": "Kaefer måleri",
+     "r": 5,
+     "n": 9
+    },
+    {
+     "t": "Krafft Måleri AB",
+     "r": 4.4,
+     "n": 67
+    },
+    {
+     "t": "Svealands Bygg & Entreprenad Ab",
+     "r": null,
+     "n": null
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 1,
+   "c": 3,
+   "lat": 59.29925,
+   "lng": 15.2066,
+   "rank": null,
+   "top": [
+    {
+     "t": "Krafft Måleri AB",
+     "r": 4.4,
+     "n": 67
+    },
+    {
+     "t": "Örebro Måleri",
+     "r": 4.9,
+     "n": 7
+    },
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 1,
+   "c": 4,
+   "lat": 59.29925,
+   "lng": 15.23121,
+   "rank": null,
+   "top": [
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    },
+    {
+     "t": "Krafft Måleri AB",
+     "r": 4.4,
+     "n": 67
+    },
+    {
+     "t": "Proffsbyggarna AB",
+     "r": 5,
+     "n": 27
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 1,
+   "c": 5,
+   "lat": 59.29925,
+   "lng": 15.25583,
+   "rank": null,
+   "top": [
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    },
+    {
+     "t": "Örebro Måleri",
+     "r": 4.9,
+     "n": 7
+    },
+    {
+     "t": "Proffsbyggarna AB",
+     "r": 5,
+     "n": 27
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 1,
+   "c": 6,
+   "lat": 59.29925,
+   "lng": 15.28044,
+   "rank": null,
+   "top": [
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "lat": 59.28668,
+   "lng": 15.13276,
+   "rank": null,
+   "top": [
+    {
+     "t": "Kaefer måleri",
+     "r": 5,
+     "n": 9
+    },
+    {
+     "t": "Krafft Måleri AB",
+     "r": 4.4,
+     "n": 67
+    },
+    {
+     "t": "Tapetserare H Gustavssons Eftr AB",
+     "r": 5,
+     "n": 3
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "lat": 59.28668,
+   "lng": 15.15737,
+   "rank": 9,
+   "top": [
+    {
+     "t": "Kaefer måleri",
+     "r": 5,
+     "n": 9
+    },
+    {
+     "t": "Krafft Måleri AB",
+     "r": 4.4,
+     "n": 67
+    },
+    {
+     "t": "Tapetserare H Gustavssons Eftr AB",
+     "r": 5,
+     "n": 3
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 2,
+   "c": 2,
+   "lat": 59.28668,
+   "lng": 15.18199,
+   "rank": 10,
+   "top": [
+    {
+     "t": "Krafft Måleri AB",
+     "r": 4.4,
+     "n": 67
+    },
+    {
+     "t": "Kaefer måleri",
+     "r": 5,
+     "n": 9
+    },
+    {
+     "t": "Tapetserare H Gustavssons Eftr AB",
+     "r": 5,
+     "n": 3
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 2,
+   "c": 3,
+   "lat": 59.28668,
+   "lng": 15.2066,
+   "rank": 9,
+   "top": [
+    {
+     "t": "Krafft Måleri AB",
+     "r": 4.4,
+     "n": 67
+    },
+    {
+     "t": "Örebro Måleri",
+     "r": 4.9,
+     "n": 7
+    },
+    {
+     "t": "Tapetserare H Gustavssons Eftr AB",
+     "r": 5,
+     "n": 3
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 2,
+   "c": 4,
+   "lat": 59.28668,
+   "lng": 15.23121,
+   "rank": 8,
+   "top": [
+    {
+     "t": "Örebro Måleri",
+     "r": 4.9,
+     "n": 7
+    },
+    {
+     "t": "Krafft Måleri AB",
+     "r": 4.4,
+     "n": 67
+    },
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 2,
+   "c": 5,
+   "lat": 59.28668,
+   "lng": 15.25583,
+   "rank": 5,
+   "top": [
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    },
+    {
+     "t": "Örebro Måleri",
+     "r": 4.9,
+     "n": 7
+    },
+    {
+     "t": "Hedström Måleri AB",
+     "r": 5,
+     "n": 3
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 2,
+   "c": 6,
+   "lat": 59.28668,
+   "lng": 15.28044,
+   "rank": null,
+   "top": [
+    {
+     "t": "EBL Måleri AB",
+     "r": 5,
+     "n": 21
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "lat": 59.2741,
+   "lng": 15.13276,
+   "rank": null,
+   "top": [
+    {
+     "t": "Krafft Måleri AB",
+     "r": 4.4,
+     "n": 67
+    },
+    {
+     "t": "Sandå Örebro AB",
+     "r": 4,
+     "n": 16
+    },
+    {
+     "t": "Tapetserare H Gustavssons Eftr AB",
+     "r": 5,
+     "n": 3
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "lat": 59.2741,
+   "lng": 15.15737,
+   "rank": 10,
+   "top": [
+    {
+     "t": "Sandå Örebro AB",
+     "r": 4,
+     "n": 16
+    },
+    {
+     "t": "Krafft Måleri AB",
+     "r": 4.4,
+     "n": 67
+    },
+    {
+     "t": "MG Måleri i Örebro",
+     "r": 5,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 3,
+   "c": 2,
+   "lat": 59.2741,
+   "lng": 15.18199,
+   "rank": 10,
+   "top": [
+    {
+     "t": "Krafft Måleri AB",
+     "r": 4.4,
+     "n": 67
+    },
+    {
+     "t": "Tapetserare H Gustavssons Eftr AB",
+     "r": 5,
+     "n": 3
+    },
+    {
+     "t": "MG Måleri i Örebro",
+     "r": 5,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 3,
+   "c": 3,
+   "lat": 59.2741,
+   "lng": 15.2066,
+   "rank": 8,
+   "top": [
+    {
+     "t": "Tapetserare H Gustavssons Eftr AB",
+     "r": 5,
+     "n": 3
+    },
+    {
+     "t": "Hedström Måleri AB",
+     "r": 5,
+     "n": 3
+    },
+    {
+     "t": "Krafft Måleri AB",
+     "r": 4.4,
+     "n": 67
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 3,
+   "c": 4,
+   "lat": 59.2741,
+   "lng": 15.23121,
+   "rank": 8,
+   "top": [
+    {
+     "t": "Hedström Måleri AB",
+     "r": 5,
+     "n": 3
+    },
+    {
+     "t": "Tapetserare H Gustavssons Eftr AB",
+     "r": 5,
+     "n": 3
+    },
+    {
+     "t": "Örebro Måleri",
+     "r": 4.9,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 3,
+   "c": 5,
+   "lat": 59.2741,
+   "lng": 15.25583,
+   "rank": 3,
+   "top": [
+    {
+     "t": "Hedström Måleri AB",
+     "r": 5,
+     "n": 3
+    },
+    {
+     "t": "Örebro Måleri",
+     "r": 4.9,
+     "n": 7
+    },
+    {
+     "t": "Lindhagens Måleri AB",
+     "r": 5,
+     "n": 25
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 3,
+   "c": 6,
+   "lat": 59.2741,
+   "lng": 15.28044,
+   "err": "No Search Results.",
+   "cost": 0
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "lat": 59.26152,
+   "lng": 15.13276,
+   "rank": null,
+   "top": [
+    {
+     "t": "Sandå Örebro AB",
+     "r": 4,
+     "n": 16
+    },
+    {
+     "t": "MG Måleri i Örebro",
+     "r": 5,
+     "n": 7
+    },
+    {
+     "t": "Tapetserare H Gustavssons Eftr AB",
+     "r": 5,
+     "n": 3
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "lat": 59.26152,
+   "lng": 15.15737,
+   "rank": 9,
+   "top": [
+    {
+     "t": "Sandå Örebro AB",
+     "r": 4,
+     "n": 16
+    },
+    {
+     "t": "MG Måleri i Örebro",
+     "r": 5,
+     "n": 7
+    },
+    {
+     "t": "Forsberg Måleri AB",
+     "r": 3.9,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 4,
+   "c": 2,
+   "lat": 59.26152,
+   "lng": 15.18199,
+   "rank": 9,
+   "top": [
+    {
+     "t": "MG Måleri i Örebro",
+     "r": 5,
+     "n": 7
+    },
+    {
+     "t": "Forsberg Måleri AB",
+     "r": 3.9,
+     "n": 7
+    },
+    {
+     "t": "Tapetserare H Gustavssons Eftr AB",
+     "r": 5,
+     "n": 3
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 4,
+   "c": 3,
+   "lat": 59.26152,
+   "lng": 15.2066,
+   "rank": 9,
+   "top": [
+    {
+     "t": "Forsberg Måleri AB",
+     "r": 3.9,
+     "n": 7
+    },
+    {
+     "t": "MG Måleri i Örebro",
+     "r": 5,
+     "n": 7
+    },
+    {
+     "t": "Tapetserare H Gustavssons Eftr AB",
+     "r": 5,
+     "n": 3
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 4,
+   "c": 4,
+   "lat": 59.26152,
+   "lng": 15.23121,
+   "rank": 8,
+   "top": [
+    {
+     "t": "Hedström Måleri AB",
+     "r": 5,
+     "n": 3
+    },
+    {
+     "t": "Tapetserare H Gustavssons Eftr AB",
+     "r": 5,
+     "n": 3
+    },
+    {
+     "t": "Fors Måleri Örebro AB",
+     "r": 5,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 4,
+   "c": 5,
+   "lat": 59.26152,
+   "lng": 15.25583,
+   "rank": null,
+   "top": [
+    {
+     "t": "Fors Måleri Örebro AB",
+     "r": 5,
+     "n": 7
+    },
+    {
+     "t": "Hedström Måleri AB",
+     "r": 5,
+     "n": 3
+    },
+    {
+     "t": "GOX Måleri & Golv",
+     "r": null,
+     "n": null
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 4,
+   "c": 6,
+   "lat": 59.26152,
+   "lng": 15.28044,
+   "rank": null,
+   "top": [
+    {
+     "t": "Fors Måleri Örebro AB",
+     "r": 5,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "lat": 59.24895,
+   "lng": 15.13276,
+   "rank": null,
+   "top": [
+    {
+     "t": "MG Måleri i Örebro",
+     "r": 5,
+     "n": 7
+    },
+    {
+     "t": "Sandå Örebro AB",
+     "r": 4,
+     "n": 16
+    },
+    {
+     "t": "Forsberg Måleri AB",
+     "r": 3.9,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "lat": 59.24895,
+   "lng": 15.15737,
+   "rank": null,
+   "top": [
+    {
+     "t": "MG Måleri i Örebro",
+     "r": 5,
+     "n": 7
+    },
+    {
+     "t": "Forsberg Måleri AB",
+     "r": 3.9,
+     "n": 7
+    },
+    {
+     "t": "Sandå Örebro AB",
+     "r": 4,
+     "n": 16
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 5,
+   "c": 2,
+   "lat": 59.24895,
+   "lng": 15.18199,
+   "rank": null,
+   "top": [
+    {
+     "t": "MG Måleri i Örebro",
+     "r": 5,
+     "n": 7
+    },
+    {
+     "t": "Forsberg Måleri AB",
+     "r": 3.9,
+     "n": 7
+    },
+    {
+     "t": "GOX Måleri & Golv",
+     "r": null,
+     "n": null
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 5,
+   "c": 3,
+   "lat": 59.24895,
+   "lng": 15.2066,
+   "rank": null,
+   "top": [
+    {
+     "t": "Forsberg Måleri AB",
+     "r": 3.9,
+     "n": 7
+    },
+    {
+     "t": "MG Måleri i Örebro",
+     "r": 5,
+     "n": 7
+    },
+    {
+     "t": "GOX Måleri & Golv",
+     "r": null,
+     "n": null
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 5,
+   "c": 4,
+   "lat": 59.24895,
+   "lng": 15.23121,
+   "rank": null,
+   "top": [
+    {
+     "t": "GOX Måleri & Golv",
+     "r": null,
+     "n": null
+    },
+    {
+     "t": "Fors Måleri Örebro AB",
+     "r": 5,
+     "n": 7
+    },
+    {
+     "t": "Forsberg Måleri AB",
+     "r": 3.9,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 5,
+   "c": 5,
+   "lat": 59.24895,
+   "lng": 15.25583,
+   "rank": null,
+   "top": [
+    {
+     "t": "Fors Måleri Örebro AB",
+     "r": 5,
+     "n": 7
+    },
+    {
+     "t": "GOX Måleri & Golv",
+     "r": null,
+     "n": null
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 5,
+   "c": 6,
+   "lat": 59.24895,
+   "lng": 15.28044,
+   "rank": null,
+   "top": [
+    {
+     "t": "Fors Måleri Örebro AB",
+     "r": 5,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 6,
+   "c": 0,
+   "lat": 59.23637,
+   "lng": 15.13276,
+   "err": "No Search Results.",
+   "cost": 0
+  },
+  {
+   "r": 6,
+   "c": 1,
+   "lat": 59.23637,
+   "lng": 15.15737,
+   "rank": null,
+   "top": [
+    {
+     "t": "GOX Måleri & Golv",
+     "r": null,
+     "n": null
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 6,
+   "c": 2,
+   "lat": 59.23637,
+   "lng": 15.18199,
+   "rank": null,
+   "top": [
+    {
+     "t": "GOX Måleri & Golv",
+     "r": null,
+     "n": null
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 6,
+   "c": 3,
+   "lat": 59.23637,
+   "lng": 15.2066,
+   "rank": null,
+   "top": [
+    {
+     "t": "Fors Måleri Örebro AB",
+     "r": 5,
+     "n": 7
+    },
+    {
+     "t": "GOX Måleri & Golv",
+     "r": null,
+     "n": null
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 6,
+   "c": 4,
+   "lat": 59.23637,
+   "lng": 15.23121,
+   "rank": null,
+   "top": [
+    {
+     "t": "Fors Måleri Örebro AB",
+     "r": 5,
+     "n": 7
+    },
+    {
+     "t": "GOX Måleri & Golv",
+     "r": null,
+     "n": null
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 6,
+   "c": 5,
+   "lat": 59.23637,
+   "lng": 15.25583,
+   "rank": null,
+   "top": [
+    {
+     "t": "Fors Måleri Örebro AB",
+     "r": 5,
+     "n": 7
+    },
+    {
+     "t": "GOX Måleri & Golv",
+     "r": null,
+     "n": null
+    }
+   ],
+   "cost": 0.002
+  },
+  {
+   "r": 6,
+   "c": 6,
+   "lat": 59.23637,
+   "lng": 15.28044,
+   "rank": null,
+   "top": [
+    {
+     "t": "Fors Måleri Örebro AB",
+     "r": 5,
+     "n": 7
+    }
+   ],
+   "cost": 0.002
+  }
+ ]
+}

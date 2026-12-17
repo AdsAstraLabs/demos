@@ -441,6 +441,10 @@ footer.ft{background:#0a0908;padding:clamp(50px,6vw,80px) 0 calc(28px + env(safe
 .fgb:hover{box-shadow:0 0 0 1.5px var(--or) inset}
 .fgb .gcirc{width:30px;height:30px}.fgb .gcirc svg{width:18px;height:18px}
 .fgb .stars svg{width:14px;height:14px}
+.soc{display:flex;gap:.6rem;margin-top:.9rem;flex-wrap:wrap}
+.soc a{display:inline-flex;align-items:center;gap:.5rem;padding:.55rem .85rem;border-radius:8px;background:#141210;box-shadow:0 0 0 1px rgba(255,255,255,.12) inset;font:700 14.5px var(--fb);transition:box-shadow .2s,transform .2s,color .2s}
+.soc a:hover{box-shadow:0 0 0 1.5px var(--or) inset;color:var(--or);transform:translateY(-2px)}
+.soc svg{width:18px;height:18px}
 .fbot{margin-top:2.6rem;padding-top:1.4rem;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:14px;color:#8f857a}
 
 /* sticky mobile bar */
@@ -520,7 +524,7 @@ footer.ft{background:#0a0908;padding:clamp(50px,6vw,80px) 0 calc(28px + env(safe
 {"@type":"HousePainter","@id":"#biz","name":"Lindhagens Måleri AB","image":"img/og-lindhagens-maleri-orebro.jpg","telephone":"+46 19 12 11 41","email":"kontakt@lindhagensmaleriab.se","priceRange":"Offert","address":{"@type":"PostalAddress","addressLocality":"Örebro","addressCountry":"SE"},"areaServed":{"@type":"City","name":"Örebro"},
 "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:30","closes":"16:00"}],
 "aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"25","bestRating":"5"},
-"hasMap":"https://www.google.com/maps?cid=3916673546922900607","sameAs":["https://www.google.com/maps?cid=3916673546922900607"],
+"hasMap":"https://www.google.com/maps?cid=3916673546922900607","sameAs":["https://www.google.com/maps?cid=3916673546922900607","https://www.instagram.com/lindhagensmaleri/","https://www.facebook.com/profile.php?id=61595927851113"],
 "knowsAbout":["Invändig målning","Fasadmålning","Takmålning","Tapetsering","Spackling","Putsning","Målning av snickerier","Dekormålning","Väggmålning"],
 "hasOfferCatalog":{"@type":"OfferCatalog","name":"Måleritjänster","itemListElement":[
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Invändig målning"}},
@@ -554,6 +558,8 @@ footer.ft{background:#0a0908;padding:clamp(50px,6vw,80px) 0 calc(28px + env(safe
   <symbol id="pinI" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
   <symbol id="doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></g></symbol>
   <symbol id="tools" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0 5 5l-9.4 9.4a2.1 2.1 0 0 1-3-3z"/><path d="M3 5l3-3 4 4-3 3zM6 8l5 5"/></g></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r=".9" fill="currentColor" stroke="none"/></g></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4A21 21 0 0 0 14.3 4.3c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z"/></symbol>
   <symbol id="menu" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
   <symbol id="emb" viewBox="0 0 1000 1000">
 <circle cx="500" cy="500" r="500" fill="#0f0e0d"/>
@@ -735,7 +741,7 @@ footer.ft{background:#0a0908;padding:clamp(50px,6vw,80px) 0 calc(28px + env(safe
   <figure><video muted loop playsinline preload="none" poster="vid/rollning-vagg-orebro.jpg" data-src="vid/rollning-vagg-orebro.mp4" aria-label="Rollning: Mörkt blir ljust"></video><figcaption>Rollning<small>Mörkt blir ljust</small></figcaption></figure>
   <figure><video muted loop playsinline preload="none" poster="vid/pensel-kanter-orebro.jpg" data-src="vid/pensel-kanter-orebro.mp4" aria-label="Pensel: Kanter för hand"></video><figcaption>Pensel<small>Kanter för hand</small></figcaption></figure>
  </div>
- <div class="wrap reelcta rv"><p>Vill du ha samma noggrannhet hemma?</p><div class="ctas"><a class="btn" href="tel:+4619121141"><svg class="i"><use href="#phone"/></svg>Ring 019-12 11 41</a><a class="btn ghost" href="#offert">Begär offert<svg class="i arrow"><use href="#arr"/></svg></a></div></div>
+ <div class="wrap reelcta rv"><p>Vill du ha samma noggrannhet hemma? <a href="https://www.instagram.com/lindhagensmaleri/" target="_blank" rel="noopener" style="color:var(--or);font-weight:800;text-decoration:none">Följ oss på Instagram</a></p><div class="ctas"><a class="btn" href="tel:+4619121141"><svg class="i"><use href="#phone"/></svg>Ring 019-12 11 41</a><a class="btn ghost" href="#offert">Begär offert<svg class="i arrow"><use href="#arr"/></svg></a></div></div>
 </section>
 
 
@@ -800,6 +806,7 @@ footer.ft{background:#0a0908;padding:clamp(50px,6vw,80px) 0 calc(28px + env(safe
     <div><dt>Telefon</dt><dd><a href="tel:+4619121141">019-12 11 41</a></dd></div>
     <div><dt>Öppettider</dt><dd>Mån&ndash;fre 07:30&ndash;16:00</dd></div>
     <div><dt>Google</dt><dd>5,0 från 25 recensioner</dd></div>
+    <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/lindhagensmaleri/" target="_blank" rel="noopener">@lindhagensmaleri</a></dd></div><div><dt>Facebook</dt><dd><a href="https://www.facebook.com/profile.php?id=61595927851113" target="_blank" rel="noopener">Lindhagens Måleri AB</a></dd></div>
     <div style="grid-column:1/-1"><dt>E-post</dt><dd><a href="mailto:kontakt@lindhagensmaleriab.se">kontakt@lindhagensmaleriab.se</a></dd></div>
    </dl>
    <div class="ctas"><a class="btn" href="tel:+4619121141"><svg class="i"><use href="#phone"/></svg>Ring oss</a><a class="btn ghost" href="#offert">Begär offert<svg class="i arrow"><use href="#arr"/></svg></a></div>
@@ -895,6 +902,7 @@ footer.ft{background:#0a0908;padding:clamp(50px,6vw,80px) 0 calc(28px + env(safe
     <div class="fbrand"><svg aria-hidden="true"><use href="#emb"/></svg><div class="wm"><span class="a">LINDHAGENS</span><span class="b">MÅLERI</span></div></div>
     <p>Målare i Örebro. Invändig målning, fasad, tapet och spackel med noggrant underarbete.</p>
     <a class="fgb" href="https://www.google.com/maps?cid=3916673546922900607" target="_blank" rel="noopener"><span class="gcirc"><svg><use href="#g"/></svg></span><span><b>5,0</b> <span class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span><br><small>25 recensioner på Google</small></span></a>
+    <div class="soc"><a href="https://www.instagram.com/lindhagensmaleri/" target="_blank" rel="noopener" aria-label="Lindhagens Måleri på Instagram"><svg><use href="#ig"/></svg>Instagram</a><a href="https://www.facebook.com/profile.php?id=61595927851113" target="_blank" rel="noopener" aria-label="Lindhagens Måleri på Facebook"><svg><use href="#fb"/></svg>Facebook</a></div>
    </div>
    <div><p class="fh">Tjänster</p><ul class="sq"><li><a href="#tjanster">Invändig målning</a></li><li><a href="#tjanster">Fasadmålning</a></li><li><a href="#tjanster">Tapetsering</a></li><li><a href="#tjanster">Spackling och puts</a></li><li><a href="#tjanster">Snickerier</a></li><li><a href="#tjanster">Takmålning</a></li><li><a href="#tjanster">Dekor och väggmålning</a></li></ul></div>
    <div><p class="fh">Sidan</p><ul class="sq"><li><a href="#omdomen">Omdömen</a></li><li><a href="#fore-efter">Före och efter</a></li><li><a href="#se-oss-jobba">Se oss jobba</a></li><li><a href="#jobb">Senaste jobben</a></li><li><a href="#om-oss">Om oss</a></li><li><a href="#fragor">Vanliga frågor</a></li><li><a href="#offert">Begär offert</a></li></ul></div>

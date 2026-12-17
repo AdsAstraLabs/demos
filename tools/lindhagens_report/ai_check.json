@@ -1,0 +1,184 @@
+{
+ "when": "2026-12-17T19:03:19.595Z",
+ "cost": 0.115505,
+ "serp": [
+  {
+   "k": "målare örebro",
+   "cost": 0.004,
+   "ai": true,
+   "aiNames": [
+    "krafft",
+    "örebro måleri",
+    "sandå",
+    "sanda",
+    "th:s",
+    "zebra",
+    "ebl",
+    "mg måleri",
+    "maleriorebro",
+    "hedström"
+   ],
+   "lindhagens": false,
+   "types": [
+    "ai_overview",
+    "local_pack",
+    "compare_sites",
+    "organic",
+    "people_also_ask",
+    "images"
+   ]
+  },
+  {
+   "k": "målerifirma örebro",
+   "cost": 0.004,
+   "ai": true,
+   "aiNames": [
+    "krafft",
+    "örebro måleri",
+    "sandå",
+    "th:s",
+    "mg måleri",
+    "maleriorebro"
+   ],
+   "lindhagens": false,
+   "types": [
+    "local_pack",
+    "compare_sites",
+    "ai_overview",
+    "organic",
+    "people_also_ask",
+    "images"
+   ]
+  },
+  {
+   "k": "bästa målare i örebro",
+   "err": "Internal SE Server Error.",
+   "cost": 0
+  },
+  {
+   "k": "fasadmålning örebro",
+   "cost": 0.006,
+   "ai": true,
+   "aiNames": [
+    "sandå",
+    "th:s",
+    "zebra",
+    "ebl",
+    "mg måleri",
+    "maleriorebro",
+    "hedström"
+   ],
+   "lindhagens": false,
+   "types": [
+    "ai_overview",
+    "organic",
+    "people_also_ask",
+    "knowledge_graph",
+    "google_reviews",
+    "people_also_search",
+    "images"
+   ]
+  },
+  {
+   "k": "takmålning örebro",
+   "cost": 0.006,
+   "ai": true,
+   "aiNames": [
+    "hitta"
+   ],
+   "lindhagens": false,
+   "types": [
+    "ai_overview",
+    "organic",
+    "people_also_ask",
+    "knowledge_graph",
+    "google_reviews"
+   ]
+  },
+  {
+   "k": "tapetsering örebro",
+   "cost": 0.004,
+   "ai": true,
+   "aiNames": [
+    "sandå",
+    "sanda",
+    "hitta"
+   ],
+   "lindhagens": false,
+   "types": [
+    "ai_overview",
+    "local_pack",
+    "compare_sites",
+    "organic",
+    "people_also_ask"
+   ]
+  },
+  {
+   "k": "måla köksluckor örebro",
+   "cost": 0.006,
+   "ai": true,
+   "aiNames": [
+    "örebro måleri",
+    "th:s",
+    "hitta"
+   ],
+   "lindhagens": false,
+   "types": [
+    "ai_overview",
+    "local_pack",
+    "organic",
+    "people_also_ask",
+    "images"
+   ]
+  },
+  {
+   "k": "målare kumla",
+   "cost": 0.004,
+   "ai": true,
+   "aiNames": [
+    "örebro måleri",
+    "hitta"
+   ],
+   "lindhagens": false,
+   "types": [
+    "local_pack",
+    "ai_overview",
+    "organic",
+    "people_also_ask",
+    "people_also_search"
+   ]
+  }
+ ],
+ "chatgpt": [
+  {
+   "q": "Vilken målare ska jag anlita i Örebro?",
+   "cost": 0.027263,
+   "named": [
+    "krafft",
+    "örebro måleri",
+    "sandå",
+    "ebl"
+   ],
+   "lindhagens": false,
+   "answer": "Att välja rätt målare i Örebro är avgörande för att säkerställa ett professionellt och hållbart resultat. Här är några rekommenderade måleriföretag i Örebro:\n\n**[EBL Måleri](https://www.google.com/maps/search/EBL+M%C3%A5leri%2C+%C3%96rebro%2C+Sverige?utm_source=openai)**\n_Örebro, Sverige_\nHögt betyg med 5,0 på Google och 20 omdömen. Kända för snabb och perfekt målning av nybyggda garage.\n\n**[Thales Bygg Örebro](https://www.google.com/maps/search/Thales+Bygg+%C3%96rebro%2C+%C3%96rebro%2C+Sverige?utm_source=openai)**\n_Örebro, Sverige_\nFår 4,6 i betyg med 11 omdömen. Erbjuder ett brett utbud av b"
+  },
+  {
+   "q": "Rekommendera en bra målerifirma i Örebro",
+   "cost": 0.026916,
+   "named": [],
+   "lindhagens": false,
+   "answer": "Jag har tyvärr inte funnit specifika rekommendationer för målerifirmor i Örebro. För att hitta en pålitlig målerifirma rekommenderar jag att du söker efter lokala företag med goda kundomdömen och erfarenhet inom det arbete du behöver hjälp med. Du kan använda webbplatser som Hantverkare.se eller Offerta.se för att jämföra olika firmor och läsa recensioner från tidigare kunder. Det kan också vara värdefullt att be om referenser från vänner, familj eller kollegor som har anlitat målerifirmor i området. "
+  },
+  {
+   "q": "Which painter should I hire in Örebro, Sweden?",
+   "cost": 0.027326,
+   "named": [
+    "örebro måleri",
+    "ebl",
+    "mg måleri"
+   ],
+   "lindhagens": false,
+   "answer": "Att välja rätt målare i Örebro är avgörande för att säkerställa ett professionellt och hållbart resultat. Här är några rekommenderade målare i Örebro som du kan överväga:\n\n**[Örebro Måleri AB](https://www.google.com/maps/search/%C3%96rebro+M%C3%A5leri+AB%2C+%C3%96rebro%2C+Sverige?utm_source=openai)**\n_Örebro, Sverige_\nMed över 40 års erfarenhet erbjuder de tjänster inom lägenhetsrenoveringar, nybyggnation och industrimålning. Företaget betonar kundfokus och hög kvalitet.\n\n**[Efterträdare Ströms Måleri AB](https://www.google.com/maps/search/Eftertr%C3%A4dare+Str%C3%B6ms+M%C3%A5leri+AB%2C+%C3%96"
+  }
+ ]
+}

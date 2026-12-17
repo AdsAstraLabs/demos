@@ -12,6 +12,10 @@ TOWNS = [('målare karlskoga', 50), ('målare kumla', 30), ('målare nora', 20),
 CORE = sum(v for _, v in SEARCH_CORE); BUY = sum(v for _, v in SEARCH_BUY); TOWN = sum(v for _, v in TOWNS); BASE = CORE + BUY
 lo = BASE * 0.11 * 0.22 * 0.40; hi = BASE * 0.18 * 0.22 * 0.40
 JOB = 15000
+MON = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'monthly.json'), encoding='utf8'))
+MO = [sum(v[i] for v in MON['orebro'].values()) for i in range(12)]
+MT = [sum(v[i] for v in MON['towns'].values()) for i in range(12)]
+MALL = [a + b for a, b in zip(MO, MT)]
 COMP = [('Krafft Måleri AB', '4,4', 67, True), ('Örebro Måleri', '4,9', 7, True), ('EBL Måleri AB', '5,0', 21, True), ('TH:s Måleri AB', '4,5', 15, True),
         ('Hedström Måleri AB', '5,0', 3, True), ('MG Måleri i Örebro', '5,0', 7, True), ('Kaefer måleri', '5,0', 9, True), ('Björks Måleritjänst', '5,0', 1, False),
         ('Forsberg Måleri AB', '3,9', 7, True), ('Sandå Örebro AB', '4,0', 16, True)]
@@ -40,6 +44,7 @@ T = {
   s3h='Folk letar efter dig varje dag.', s3p=f'Siffrorna kommer från Googles sökordsplanerare för Örebro län. Det här är sökningar från folk som vill anlita en målare, inte gör det själv-frågor.',
   g1='Sökningar med Örebro i', g2='Pris- och offertsökningar i länet', g3='Grannorterna (om du tar jobb där)', permonth='i månaden', total='Totalt, Örebro',
   s3note='Googles sökordsplanerare, Örebro län, snitt per månad. Små sökord avrundas till 10. ”Tapetserare örebro” (70 i månaden) räknas inte in, eftersom det oftast gäller möbeltapetsering.',
+  mh='Månad för månad', mp='Alla köpsökningar ihop, Örebro och grannorterna, de senaste 12 månaderna. Håll muspekaren eller fingret över en stapel för att se fördelningen.', mnames=['dec','jan','feb','mar','apr','maj','jun','jul','aug','sep','okt','nov'], mo='Örebro', mt='Grannorter', mtot='Totalt', mpeak='Toppmånad', mlow='Lägst', mavg='Snitt per månad', mnote='Googles sökordsplanerare, Örebro län, december 2025 till november 2026. Hösten 2026 sökte fler än någonsin efter målare i Örebro.',
   s4h='Det här går du miste om varje månad.', s4p='Vi räknar försiktigt, med samma modell som vi använder för alla våra kunder. Andelarna kommer från riktiga förfrågningar och jobb hos våra kunder.',
   calc=[(f'{BASE}', 'köpsökningar i månaden i Örebro'), ('11–18 %', 'väljer någon av de 3 första på kartan'), ('22 %', 'av dem hör av sig'), ('40 %', 'av förfrågningarna blir jobb')],
   result=f'{lo:.0f}–{hi:.0f}', resultlbl='extra jobb i månaden', money=f'{kr(lo*JOB)}–{kr(hi*JOB)} kr', moneylbl='i månaden', year=f'{lo*JOB*12/1e6:.1f}–{hi*JOB*12/1e6:.1f} miljoner kr'.replace('.',','), yearlbl='om året',
@@ -89,6 +94,7 @@ T = {
   s3h='People look for you every day.', s3p='These numbers come from Google’s Keyword Planner for Örebro County. These are searches from people looking to hire a painter, not do-it-yourself questions.',
   g1='Searches that name Örebro', g2='Price and quote searches in the county', g3='Nearby towns (if you take jobs there)', permonth='a month', total='Total, Örebro',
   s3note='Google Keyword Planner, Örebro County, monthly average. Small terms are rounded to 10. “Tapetserare örebro” (70 a month) is left out, since it mostly means furniture upholstery.',
+  mh='Month by month', mp='All buyer searches combined, Örebro and the nearby towns, over the last 12 months. Hover or tap a bar to see the split.', mnames=['Dec','Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov'], mo='Örebro', mt='Nearby towns', mtot='Total', mpeak='Peak month', mlow='Lowest', mavg='Average a month', mnote='Google Keyword Planner, Örebro County, December 2025 to November 2026. Autumn 2026 saw more people than ever searching for a painter in Örebro.',
   s4h='This is what you miss every month.', s4p='We count conservatively, with the same model we use for all our clients. The shares come from real enquiries and jobs at our clients.',
   calc=[(f'{BASE}', 'buyer searches a month in Örebro'), ('11–18%', 'pick one of the map’s top 3'), ('22%', 'of them get in touch'), ('40%', 'of enquiries become jobs')],
   result=f'{lo:.0f}–{hi:.0f}', resultlbl='extra jobs a month', money=f'{kr(lo*JOB)}–{kr(hi*JOB)} SEK', moneylbl='a month', year=f'{lo*JOB*12/1e6:.1f}–{hi*JOB*12/1e6:.1f} million SEK', yearlbl='a year',
@@ -122,6 +128,29 @@ T = {
 
 CSS = open(os.path.join(os.path.dirname(__file__), 'lm_report.css'), encoding='utf8').read()
 LOGO = open(os.path.join(ROOT, 'favicon.svg'), encoding='utf8').read()
+
+def chart(t):
+    W, H, PL, PR, PT, PB = 760, 300, 46, 10, 26, 34
+    mx = max(MALL); top = 2500 if mx <= 2500 else ((mx // 500) + 1) * 500
+    cw = (W - PL - PR) / 12; bw = cw * 0.56
+    y = lambda v: PT + (H - PT - PB) * (1 - v / top)
+    g = ''
+    for tv in range(0, top + 1, 500):
+        g += f'<line x1="{PL}" x2="{W-PR}" y1="{y(tv):.1f}" y2="{y(tv):.1f}" class="gl"/><text x="{PL-8}" y="{y(tv)+4:.1f}" class="ax" text-anchor="end">{tv:,}</text>'.replace(',', '\u00a0')
+    bars = ''
+    ip = MALL.index(max(MALL)); il = MALL.index(min(MALL))
+    for i, v in enumerate(MALL):
+        x = PL + i * cw + (cw - bw) / 2; yy = y(v); h = (H - PB) - yy
+        r = min(4, h / 2)
+        path = f'M{x:.1f},{H-PB} V{yy+r:.1f} Q{x:.1f},{yy:.1f} {x+r:.1f},{yy:.1f} H{x+bw-r:.1f} Q{x+bw:.1f},{yy:.1f} {x+bw:.1f},{yy+r:.1f} V{H-PB} Z'
+        cls = 'b pk' if i == ip else 'b'
+        bars += f'<g class="bg" data-m="{t["mnames"][i]}" data-o="{MO[i]}" data-t="{MT[i]}" data-a="{v}"><rect x="{PL+i*cw:.1f}" y="{PT}" width="{cw:.1f}" height="{H-PT-PB}" class="hit"/><path d="{path}" class="{cls}"/></g>'
+        bars += f'<text x="{PL+i*cw+cw/2:.1f}" y="{H-PB+20}" class="ax" text-anchor="middle">{t["mnames"][i]}</text>'
+        if i in (ip, il):
+            bars += f'<text x="{PL+i*cw+cw/2:.1f}" y="{yy-8:.1f}" class="vl" text-anchor="middle">{v:,}</text>'.replace(',', '\u00a0')
+    avg = round(sum(MALL) / 12)
+    tiles = f'<div class="mt"><div><b>{MALL[ip]:,}</b><span>{t["mpeak"]} ({t["mnames"][ip]})</span></div><div><b>{avg:,}</b><span>{t["mavg"]}</span></div><div><b>{MALL[il]:,}</b><span>{t["mlow"]} ({t["mnames"][il]})</span></div></div>'.replace(',', '\u00a0')
+    return f'<div class="mon"><h3>{t["mh"]}</h3><p>{t["mp"]}</p>{tiles}<div class="chart" data-lo="{t["mo"]}" data-lt="{t["mt"]}" data-ltot="{t["mtot"]}"><svg viewBox="0 0 {W} {H}" role="img" aria-label="{t["mh"]}">{g}{bars}</svg><div class="tip" hidden></div></div><details class="tv"><summary>{"Visa som tabell" if t["lang"]=="sv" else "Show as table"}</summary><table><thead><tr><th></th><th>{t["mo"]}</th><th>{t["mt"]}</th><th>{t["mtot"]}</th></tr></thead><tbody>' + ''.join(f'<tr><td>{t["mnames"][i]}</td><td>{MO[i]}</td><td>{MT[i]}</td><td><b>{MALL[i]}</b></td></tr>' for i in range(12)) + f'</tbody></table></details><p class="note">{t["mnote"]}</p></div>'
 
 def page(t):
     e = html.escape
@@ -160,7 +189,7 @@ def page(t):
 <div class="demand"><div class="big"><b>{BASE}</b><span>{e(t['total'])} · {e(t['permonth'])}</span></div>
 <div class="grp"><h4>{e(t['g1'])} <em>{CORE}</em></h4>{bars(SEARCH_CORE)}</div>
 <div class="grp"><h4>{e(t['g2'])} <em>{BUY}</em></h4>{bars(SEARCH_BUY)}</div>
-<div class="grp soft"><h4>{e(t['g3'])} <em>+{TOWN}</em></h4>{bars(TOWNS)}</div></div><p class="note">{e(t['s3note'])}</p></div></section>
+<div class="grp soft"><h4>{e(t['g3'])} <em>+{TOWN}</em></h4>{bars(TOWNS)}</div></div><p class="note">{e(t['s3note'])}</p>{chart(t)}</div></section>
 <section id="s4" class="sec dark"><div class="wrap"><p class="num">4 · {e(t['steps'][3])}</p><h2>{e(t['s4h'])}</h2><p class="lede">{e(t['s4p'])}</p>
 <div class="calc">{calc}</div><div class="res"><div><b>{e(t['result'])}</b><span>{e(t['resultlbl'])}</span></div><div><b>{e(t['money'])}</b><span>{e(t['moneylbl'])}</span></div><div><b>{e(t['year'])}</b><span>{e(t['yearlbl'])}</span></div></div><p class="note">{e(t['s4note'])}</p></div></section>
 <section id="s5" class="sec"><div class="wrap"><p class="num">5 · {e(t['steps'][4])}</p><h2>{e(t['s5h'])}</h2><p class="lede d">{e(t['s5p'])}</p><div class="probs">{probs}</div>
@@ -172,6 +201,7 @@ def page(t):
 <section class="cta"><div class="wrap"><span class="em big">{LOGO}</span><h2>{e(t['ctah'])}</h2><p>{e(t['ctap'])}</p><a class="btn" href="../">{e(t['cta1'])} →</a></div></section>
 <footer class="ft"><div class="wrap"><p>{e(t['sources'])}</p><p>Ads Astra Labs · {'för' if t['lang']=='sv' else 'for'} Lindhagens Måleri AB</p></div></footer>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script>
+document.querySelectorAll('.chart').forEach(function(c){{var tip=c.querySelector('.tip');c.querySelectorAll('.bg').forEach(function(g){{function show(){{var r=g.getBoundingClientRect(),cr=c.getBoundingClientRect();tip.innerHTML='<b>'+g.dataset.m+'</b><span>'+c.dataset.lo+': '+g.dataset.o+'</span><span>'+c.dataset.lt+': '+g.dataset.t+'</span><span class="tt">'+c.dataset.ltot+': '+g.dataset.a+'</span>';tip.hidden=false;var x=r.left-cr.left+r.width/2;tip.style.left=Math.min(Math.max(x,70),cr.width-70)+'px';c.querySelectorAll('.bg').forEach(function(o){{o.classList.toggle('dim',o!==g)}})}}function hide(){{tip.hidden=true;c.querySelectorAll('.bg').forEach(function(o){{o.classList.remove('dim')}})}}g.addEventListener('mouseenter',show);g.addEventListener('mouseleave',hide);g.addEventListener('click',show)}})}});
 var P={json.dumps(pts)};var m=L.map('map',{{scrollWheelZoom:false}}).setView([59.2741,15.2066],12);
 L.tileLayer('https://{{s}}.tile.openstreetmap.org/{{z}}/{{x}}/{{y}}.png',{{maxZoom:18,attribution:'&copy; OpenStreetMap'}}).addTo(m);
 var b=[];P.forEach(function(p){{var r=p.r,c=r==null?'#6b6460':r<=3?'#2fae5a':r<=10?'#e8a23a':'#d9482b';var t=r==null?'20+':String(r);
