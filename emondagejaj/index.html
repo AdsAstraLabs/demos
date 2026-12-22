@@ -627,7 +627,7 @@ function frame(){var y=w.scrollY,t=Math.min(1,Math.max(0,y/S.end)),e=ease(t),b=s
 var tick=false;function onS(){if(!tick){tick=true;requestAnimationFrame(function(){frame();tick=false})}}
 function init(){measure();frame();}
 init();w.addEventListener('scroll',onS,{passive:true});w.addEventListener('resize',init);
-if(d.fonts&&d.fonts.ready)d.fonts.ready.then(init);w.addEventListener('load',init);
+if(d.fonts&&d.fonts.ready)d.fonts.ready.then(init);w.addEventListener('load',function(){init();setTimeout(init,1300)});setTimeout(init,1300);
 /* reveals */
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:.06});
 d.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
