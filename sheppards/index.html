@@ -139,6 +139,15 @@ nav.nv a:hover::after{right:0}
 .js .hero.go .rv0:nth-child(2){transition-delay:.08s}.js .hero.go .rv0:nth-child(3){transition-delay:.16s}.js .hero.go .rv0:nth-child(4){transition-delay:.24s}.js .hero.go .rv0:nth-child(5){transition-delay:.32s}.js .hero.go .rv0:nth-child(6){transition-delay:.4s}
 .js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
 .js .rv.in{opacity:1;transform:none}
+/* hero video */
+.hero .wrap.hasv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(24px,4vw,64px);align-items:center}
+.hvid{width:clamp(230px,min(21vw,36vh),340px);aspect-ratio:9/16;margin:0;position:relative;clip-path:var(--cclip,none);border-radius:var(--cr,4px);background:#000;box-shadow:0 30px 60px -20px rgba(0,0,0,.8);outline:3px solid rgba(255,255,255,.85);outline-offset:-3px}
+.hvid video{width:100%;height:100%;object-fit:cover;display:block}
+.hvid figcaption{position:absolute;left:12px;bottom:14px;font:800 13px/1 var(--fb);color:#fff;background:rgba(0,0,0,.65);padding:.5em .75em;backdrop-filter:blur(4px);box-shadow:0 0 0 1px var(--hl) inset}
+.mvid{display:none;position:absolute;inset:0;z-index:0}
+.mvid video{width:100%;height:100%;object-fit:cover}
+@media (max-width:1000px){.hero .wrap.hasv{grid-template-columns:1fr}.hvid{display:none}}
+@media (max-width:699px){.mvid{display:block}}
 /* reviews */
 #reviews{background:var(--revbg);padding:clamp(56px,6.5vw,92px) 0 clamp(56px,6vw,84px)}
 .rvtop{display:grid;grid-template-columns:1.25fr .9fr;gap:clamp(28px,5vw,70px);align-items:start}
@@ -164,6 +173,8 @@ nav.nv a:hover::after{right:0}
 .rcol .mt .g{width:20px;height:20px}
 .rcol .stars svg{width:16px;height:16px}
 .rcol p{color:#e6dfd4;font-size:16.5px;line-height:1.6}
+.rcol.stat b{display:block;font:var(--fdw,800) clamp(44px,4.4vw,64px)/1 var(--fd);color:var(--hl);margin-bottom:.6rem}
+.rcol.stat{border-left:3px solid var(--hl);padding-left:1.2rem}
 .rcol .nm{margin-top:.9rem;font:800 16px var(--fb);color:#fff}
 .rcol .nm small{display:block;font:600 13.5px var(--fb);color:var(--mut);margin-top:.15rem}
 .rmore{margin-top:clamp(30px,4vw,44px);display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:var(--line);border-block:1px solid var(--line)}
@@ -284,8 +295,8 @@ dialog.lb button:hover{border-color:var(--hl);color:var(--hl)}
 .fcta .btn.ghost{background:rgba(255,255,255,.14);color:var(--fctatx);box-shadow:0 0 0 2px currentColor inset}
 footer.ft{background:var(--bg0);padding:clamp(50px,6vw,80px) 0 calc(28px + env(safe-area-inset-bottom));color:var(--mut);font-size:15.5px}
 .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
-.fbrand{display:flex;gap:1rem;align-items:center;margin-bottom:1rem}
-.fbrand svg{height:74px;width:auto;flex:none}
+.fbrand{display:flex;gap:.6rem 1rem;align-items:center;margin-bottom:1rem;flex-wrap:wrap}
+.fbrand svg{height:74px;width:auto;max-width:100%;flex:none}
 .wm.sm .a{font-size:26px}.wm.sm .b{font-size:14px;letter-spacing:.12em}.wm.sm .b::after,.wm.sm .c{display:none}
 .fh{font:800 13px var(--fb);letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:.9rem}
 .ft ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
@@ -437,7 +448,8 @@ footer.ft{background:var(--bg0);padding:clamp(50px,6vw,80px) 0 calc(28px + env(s
 <main id="top">
 <section class="hero grain" id="hero" aria-label="Sheppard&#x27;s Tree Services Ltd.">
  <div class="slides" id="slides"><picture class="on"><source media="(max-width:699px)" srcset="img/sheppards-truck-chipper-spaniards-bay-m-900.webp"><img src="img/sheppards-truck-chipper-spaniards-bay-1920.webp" srcset="img/sheppards-truck-chipper-spaniards-bay-1280.webp 1280w, img/sheppards-truck-chipper-spaniards-bay-1920.webp 1920w" sizes="100vw" alt="Sheppard&#x27;s red pickup and chipper set up with cones on a residential street" width="1920" height="1080" fetchpriority="high"></picture><picture data-d="img/bucket-truck-snow-avalon-1920.webp" data-ds="img/bucket-truck-snow-avalon-1280.webp 1280w, img/bucket-truck-snow-avalon-1920.webp 1920w" data-m="img/bucket-truck-snow-avalon-m-900.webp"><img alt="Bucket truck working on a tree beside a snowy road on the Avalon" width="1920" height="1080"></picture><picture data-d="img/winter-tree-removal-chipper-crew-1920.webp" data-ds="img/winter-tree-removal-chipper-crew-1280.webp 1280w, img/winter-tree-removal-chipper-crew-1920.webp 1920w" data-m="img/winter-tree-removal-chipper-crew-m-900.webp"><img alt="Crew feeding branches into the chipper during a winter tree removal" width="1920" height="1080"></picture><picture data-d="img/sheppards-crew-truck-chipper-1920.webp" data-ds="img/sheppards-crew-truck-chipper-1280.webp 1280w, img/sheppards-crew-truck-chipper-1920.webp 1920w" data-m="img/sheppards-crew-truck-chipper-m-900.webp"><img alt="Two Sheppard&#x27;s crew members in hard hats beside the chipper and truck" width="1920" height="1080"></picture></div>
- <div class="wrap">
+ 
+ <div class="wrap"><div class="hl">
   <a class="gbadge rv0" href="https://www.google.com/maps?cid=5761021441281741051" target="_blank" rel="noopener" aria-label="Rated 4.5/5, 8 Google reviews">
    <span class="gcirc"><svg><use href="#g"/></svg></span>
    <span class="laur"><svg class="lr"><use href="#laurel"/></svg><span class="gnum">4.5</span><svg class="lr" style="transform:scaleX(-1)"><use href="#laurel"/></svg></span>
@@ -451,6 +463,7 @@ footer.ft{background:var(--bg0);padding:clamp(50px,6vw,80px) 0 calc(28px + env(s
   <p class="pop rv0">Bucket truck, climbers, chipper and stump grinder. Careful work in tight yards, and the mess goes with us.</p>
   <div class="ctas rv0"><a class="btn call" href="tel:+17093279528"><svg class="i"><use href="#phone"/></svg>Call (709) 327-9528</a><a class="btn ghost" href="#quote">Get a quote<svg class="i arrow"><use href="#arr"/></svg></a></div>
   <div class="hmeta rv0"><span><svg class="i"><use href="#chk"/></svg>Residential, commercial and municipal</span><span><svg class="i"><use href="#chk"/></svg>On-site quotes</span><span><svg class="i"><use href="#chk"/></svg>Full cleanup</span></div>
+ </div>
  </div>
  <div class="hdots" id="hdots"><i></i><i></i><i></i><i></i></div>
 </section>
@@ -584,6 +597,10 @@ dot();
 if(!rm&&pics.length>1){w.addEventListener('load',function(){
  pics.slice(1).forEach(function(p){var im=p.querySelector('img');if(mob){im.src=p.dataset.m}else{im.srcset=p.dataset.ds;im.sizes='100vw';im.src=p.dataset.d}});
  setInterval(function(){pics[cur].classList.remove('on');cur=(cur+1)%pics.length;pics[cur].classList.add('on');dot()},5000);});}
+/* hero video */
+function vplay(v){if(!v||rm)return;if(v.dataset.src){v.src=v.dataset.src;delete v.dataset.src}var p=v.play();p&&p.catch(function(){})}
+var conn=navigator.connection||{};var slow=conn.saveData||/(^|-)2g|3g/.test(conn.effectiveType||'');
+if(!slow)w.addEventListener('load',function(){setTimeout(function(){var W=w.innerWidth;if(W<700)vplay(d.getElementById('mv'));else if(W>1000)vplay(d.getElementById('hv'))},600)});
 /* fly logo */
 var S={};
 function measure(){var y=w.scrollY,a=hold.getBoundingClientRect();S={sx:a.left,sy:a.top+y,sw:a.width,sh:a.height,end:Math.max(160,hero.offsetHeight*.42)};fly.style.width=S.sw+'px';fly.style.height=S.sh+'px';}
