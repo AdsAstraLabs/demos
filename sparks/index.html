@@ -554,10 +554,10 @@ d.getElementById('lbx').addEventListener('click',function(){lb.close()});lb.addE
 d.getElementById('qf').addEventListener('submit',function(e){e.preventDefault();var f=e.target;if(!f.nm.value.trim()||!f.ph.value.trim()){(f.nm.value.trim()?f.ph:f.nm).focus();return;}d.getElementById('formbox').classList.add('sent')});
 var mapEl=d.getElementById('map'),mapDone=false;
 function loadMap(){if(mapDone)return;mapDone=true;var l=d.createElement('link');l.rel='stylesheet';l.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';d.head.appendChild(l);var s=d.createElement('script');s.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';s.onload=function(){
- var M={"c": [44.8, -73.44], "z": 10, "r": 24000, "col": "#f26a1b", "p": [["Chazy", 44.8881, -73.4362], ["Plattsburgh", 44.6995, -73.4529], ["Cumberland Head", 44.7206, -73.3982]], "fit": false},m=L.map(mapEl,{scrollWheelZoom:false}).setView(M.c,M.z);
+ var M={"c": [44.8, -73.44], "z": 10, "r": 24000, "col": "#f26a1b", "p": [["Chazy", 44.8881, -73.4362], ["Plattsburgh", 44.6995, -73.4529, "bottom"], ["Cumberland Head", 44.7206, -73.3982, "right"]], "fit": false},m=L.map(mapEl,{scrollWheelZoom:false}).setView(M.c,M.z);
  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap contributors'}).addTo(m);
  if(M.r)L.circle(M.c,{radius:M.r,color:M.col,weight:2,fillColor:M.col,fillOpacity:.14,dashArray:'6 6'}).addTo(m);
- M.p.forEach(function(p,i){L.circleMarker([p[1],p[2]],{radius:i?6:9,color:'#fff',weight:i?2:3,fillColor:M.col,fillOpacity:1}).addTo(m).bindTooltip(p[0],{permanent:true,direction:'top',offset:[0,-10],className:'mlabel'})});
+ M.p.forEach(function(p,i){L.circleMarker([p[1],p[2]],{radius:i?6:9,color:'#fff',weight:i?2:3,fillColor:M.col,fillOpacity:1}).addTo(m).bindTooltip(p[0],{permanent:true,direction:p[3]||'top',offset:p[3]==='right'?[10,0]:p[3]==='bottom'?[0,10]:[0,-10],className:'mlabel'})});
  if(M.fit&&M.p.length>1)m.fitBounds(M.p.map(function(p){return [p[1],p[2]]}),{padding:[50,50]});
  setTimeout(function(){m.invalidateSize()},250);};d.body.appendChild(s);}
 var mio=new IntersectionObserver(function(es){if(es[0].isIntersecting){loadMap();mio.disconnect()}},{rootMargin:'600px'});mio.observe(mapEl);
