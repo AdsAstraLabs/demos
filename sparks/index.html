@@ -568,10 +568,10 @@ vids.forEach(function(v){vio.observe(v)});}
 d.getElementById('yr').textContent=new Date().getFullYear();
 
 var trk=d.getElementById('track'),bc=d.getElementById('bc'),bg=d.getElementById('bg');
-if(trk&&bc){var L=bc.getTotalLength();[bc,bg].forEach(function(p){p.style.strokeDasharray=L;p.style.strokeDashoffset=L});
+if(trk&&bc){var BL=bc.getTotalLength();[bc,bg].forEach(function(p){p.style.strokeDasharray=BL;p.style.strokeDashoffset=BL});
 var nodes=[].slice.call(trk.querySelectorAll('.node')),stps=[].slice.call(trk.querySelectorAll('.stp'));
 w.__sig=function(rm){var r=trk.getBoundingClientRect(),vh=w.innerHeight,p=rm?1:Math.min(1,Math.max(0,(vh*.85-r.top)/(r.height*.9)));
- var off=L*(1-p);bc.style.strokeDashoffset=off;bg.style.strokeDashoffset=off;
+ var off=BL*(1-p);bc.style.strokeDashoffset=off;bg.style.strokeDashoffset=off;
  nodes.forEach(function(n,i){var on=p>=(i*.25+.125);n.classList.toggle('lit',on);stps[i]&&stps[i].classList.toggle('lit',on)})};}
 
 })();
